@@ -1,0 +1,571 @@
+{
+  "status": "pass",
+  "kernel_sha256": "40293e8a65f414a42ae3c38d72ceac1e02aea7c8db28fe2eddb7b29fe8458f45",
+  "initialization_cases": [
+    {
+      "base": "0x400000",
+      "options": "",
+      "CiInitialize_flags": 6,
+      "g_CiEnabled": 1
+    },
+    {
+      "base": "0x400000",
+      "options": "NUMPROC=1",
+      "CiInitialize_flags": 6,
+      "g_CiEnabled": 1
+    },
+    {
+      "base": "0x400000",
+      "options": "/DISABLE_INTEGRITY_CHECKS",
+      "CiInitialize_flags": 0,
+      "g_CiEnabled": 0
+    },
+    {
+      "base": "0x400000",
+      "options": "/TESTSIGNING",
+      "CiInitialize_flags": 14,
+      "g_CiEnabled": 1
+    },
+    {
+      "base": "0x400000",
+      "options": "/DISABLE_INTEGRITY_CHECKS /TESTSIGNING",
+      "CiInitialize_flags": 8,
+      "g_CiEnabled": 0
+    },
+    {
+      "base": "0x400000",
+      "options": "DISABLE_INTEGRITY_CHECKS",
+      "CiInitialize_flags": 6,
+      "g_CiEnabled": 1
+    },
+    {
+      "base": "0x400000",
+      "options": "TESTSIGNING",
+      "CiInitialize_flags": 6,
+      "g_CiEnabled": 1
+    },
+    {
+      "base": "0x400000",
+      "options": "VISTA_486_CI_OFF",
+      "CiInitialize_flags": 0,
+      "g_CiEnabled": 0
+    },
+    {
+      "base": "0x400000",
+      "options": "VISTA_486_CI_OFF /TESTSIGNING",
+      "CiInitialize_flags": 8,
+      "g_CiEnabled": 0
+    },
+    {
+      "base": "0x400000",
+      "options": "/VISTA_486_CI_OFF",
+      "CiInitialize_flags": 0,
+      "g_CiEnabled": 0
+    },
+    {
+      "base": "0x400000",
+      "options": "/VISTA_486_CI_OFF /TESTSIGNING",
+      "CiInitialize_flags": 8,
+      "g_CiEnabled": 0
+    },
+    {
+      "base": "0x400000",
+      "options": "XVISTA_486_CI_OFF",
+      "CiInitialize_flags": 6,
+      "g_CiEnabled": 1
+    },
+    {
+      "base": "0x400000",
+      "options": "VISTA_486_CI_OFF=0",
+      "CiInitialize_flags": 6,
+      "g_CiEnabled": 1
+    },
+    {
+      "base": "0x400000",
+      "options": "/VISTA_486_CI_OFF=0",
+      "CiInitialize_flags": 6,
+      "g_CiEnabled": 1
+    },
+    {
+      "base": "0x8140e000",
+      "options": "",
+      "CiInitialize_flags": 6,
+      "g_CiEnabled": 1
+    },
+    {
+      "base": "0x8140e000",
+      "options": "NUMPROC=1",
+      "CiInitialize_flags": 6,
+      "g_CiEnabled": 1
+    },
+    {
+      "base": "0x8140e000",
+      "options": "/DISABLE_INTEGRITY_CHECKS",
+      "CiInitialize_flags": 0,
+      "g_CiEnabled": 0
+    },
+    {
+      "base": "0x8140e000",
+      "options": "/TESTSIGNING",
+      "CiInitialize_flags": 14,
+      "g_CiEnabled": 1
+    },
+    {
+      "base": "0x8140e000",
+      "options": "/DISABLE_INTEGRITY_CHECKS /TESTSIGNING",
+      "CiInitialize_flags": 8,
+      "g_CiEnabled": 0
+    },
+    {
+      "base": "0x8140e000",
+      "options": "DISABLE_INTEGRITY_CHECKS",
+      "CiInitialize_flags": 6,
+      "g_CiEnabled": 1
+    },
+    {
+      "base": "0x8140e000",
+      "options": "TESTSIGNING",
+      "CiInitialize_flags": 6,
+      "g_CiEnabled": 1
+    },
+    {
+      "base": "0x8140e000",
+      "options": "VISTA_486_CI_OFF",
+      "CiInitialize_flags": 0,
+      "g_CiEnabled": 0
+    },
+    {
+      "base": "0x8140e000",
+      "options": "VISTA_486_CI_OFF /TESTSIGNING",
+      "CiInitialize_flags": 8,
+      "g_CiEnabled": 0
+    },
+    {
+      "base": "0x8140e000",
+      "options": "/VISTA_486_CI_OFF",
+      "CiInitialize_flags": 0,
+      "g_CiEnabled": 0
+    },
+    {
+      "base": "0x8140e000",
+      "options": "/VISTA_486_CI_OFF /TESTSIGNING",
+      "CiInitialize_flags": 8,
+      "g_CiEnabled": 0
+    },
+    {
+      "base": "0x8140e000",
+      "options": "XVISTA_486_CI_OFF",
+      "CiInitialize_flags": 6,
+      "g_CiEnabled": 1
+    },
+    {
+      "base": "0x8140e000",
+      "options": "VISTA_486_CI_OFF=0",
+      "CiInitialize_flags": 6,
+      "g_CiEnabled": 1
+    },
+    {
+      "base": "0x8140e000",
+      "options": "/VISTA_486_CI_OFF=0",
+      "CiInitialize_flags": 6,
+      "g_CiEnabled": 1
+    }
+  ],
+  "header_validation_cases": [
+    {
+      "base": "0x400000",
+      "options": "",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "native_context_path_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "options": "",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "native_context_path_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "options": "NUMPROC=1",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "native_context_path_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "options": "NUMPROC=1",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "native_context_path_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "options": "/DISABLE_INTEGRITY_CHECKS",
+      "allocation_succeeds": true,
+      "status": "0x0",
+      "native_context_path_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "options": "/DISABLE_INTEGRITY_CHECKS",
+      "allocation_succeeds": false,
+      "status": "0xc0000017",
+      "native_context_path_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "options": "/TESTSIGNING",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "native_context_path_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "options": "/TESTSIGNING",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "native_context_path_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "options": "/DISABLE_INTEGRITY_CHECKS /TESTSIGNING",
+      "allocation_succeeds": true,
+      "status": "0x0",
+      "native_context_path_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "options": "/DISABLE_INTEGRITY_CHECKS /TESTSIGNING",
+      "allocation_succeeds": false,
+      "status": "0xc0000017",
+      "native_context_path_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "options": "DISABLE_INTEGRITY_CHECKS",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "native_context_path_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "options": "DISABLE_INTEGRITY_CHECKS",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "native_context_path_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "options": "TESTSIGNING",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "native_context_path_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "options": "TESTSIGNING",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "native_context_path_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "options": "VISTA_486_CI_OFF",
+      "allocation_succeeds": true,
+      "status": "0x0",
+      "native_context_path_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "options": "VISTA_486_CI_OFF",
+      "allocation_succeeds": false,
+      "status": "0xc0000017",
+      "native_context_path_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "options": "VISTA_486_CI_OFF /TESTSIGNING",
+      "allocation_succeeds": true,
+      "status": "0x0",
+      "native_context_path_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "options": "VISTA_486_CI_OFF /TESTSIGNING",
+      "allocation_succeeds": false,
+      "status": "0xc0000017",
+      "native_context_path_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "options": "/VISTA_486_CI_OFF",
+      "allocation_succeeds": true,
+      "status": "0x0",
+      "native_context_path_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "options": "/VISTA_486_CI_OFF",
+      "allocation_succeeds": false,
+      "status": "0xc0000017",
+      "native_context_path_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "options": "/VISTA_486_CI_OFF /TESTSIGNING",
+      "allocation_succeeds": true,
+      "status": "0x0",
+      "native_context_path_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "options": "/VISTA_486_CI_OFF /TESTSIGNING",
+      "allocation_succeeds": false,
+      "status": "0xc0000017",
+      "native_context_path_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "options": "XVISTA_486_CI_OFF",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "native_context_path_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "options": "XVISTA_486_CI_OFF",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "native_context_path_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "options": "VISTA_486_CI_OFF=0",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "native_context_path_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "options": "VISTA_486_CI_OFF=0",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "native_context_path_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "options": "/VISTA_486_CI_OFF=0",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "native_context_path_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "options": "/VISTA_486_CI_OFF=0",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "native_context_path_preserved": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "native_context_path_preserved": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "native_context_path_preserved": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "NUMPROC=1",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "native_context_path_preserved": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "NUMPROC=1",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "native_context_path_preserved": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "/DISABLE_INTEGRITY_CHECKS",
+      "allocation_succeeds": true,
+      "status": "0x0",
+      "native_context_path_preserved": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "/DISABLE_INTEGRITY_CHECKS",
+      "allocation_succeeds": false,
+      "status": "0xc0000017",
+      "native_context_path_preserved": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "/TESTSIGNING",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "native_context_path_preserved": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "/TESTSIGNING",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "native_context_path_preserved": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "/DISABLE_INTEGRITY_CHECKS /TESTSIGNING",
+      "allocation_succeeds": true,
+      "status": "0x0",
+      "native_context_path_preserved": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "/DISABLE_INTEGRITY_CHECKS /TESTSIGNING",
+      "allocation_succeeds": false,
+      "status": "0xc0000017",
+      "native_context_path_preserved": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "DISABLE_INTEGRITY_CHECKS",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "native_context_path_preserved": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "DISABLE_INTEGRITY_CHECKS",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "native_context_path_preserved": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "TESTSIGNING",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "native_context_path_preserved": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "TESTSIGNING",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "native_context_path_preserved": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "VISTA_486_CI_OFF",
+      "allocation_succeeds": true,
+      "status": "0x0",
+      "native_context_path_preserved": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "VISTA_486_CI_OFF",
+      "allocation_succeeds": false,
+      "status": "0xc0000017",
+      "native_context_path_preserved": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "VISTA_486_CI_OFF /TESTSIGNING",
+      "allocation_succeeds": true,
+      "status": "0x0",
+      "native_context_path_preserved": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "VISTA_486_CI_OFF /TESTSIGNING",
+      "allocation_succeeds": false,
+      "status": "0xc0000017",
+      "native_context_path_preserved": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "/VISTA_486_CI_OFF",
+      "allocation_succeeds": true,
+      "status": "0x0",
+      "native_context_path_preserved": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "/VISTA_486_CI_OFF",
+      "allocation_succeeds": false,
+      "status": "0xc0000017",
+      "native_context_path_preserved": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "/VISTA_486_CI_OFF /TESTSIGNING",
+      "allocation_succeeds": true,
+      "status": "0x0",
+      "native_context_path_preserved": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "/VISTA_486_CI_OFF /TESTSIGNING",
+      "allocation_succeeds": false,
+      "status": "0xc0000017",
+      "native_context_path_preserved": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "XVISTA_486_CI_OFF",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "native_context_path_preserved": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "XVISTA_486_CI_OFF",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "native_context_path_preserved": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "VISTA_486_CI_OFF=0",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "native_context_path_preserved": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "VISTA_486_CI_OFF=0",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "native_context_path_preserved": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "/VISTA_486_CI_OFF=0",
+      "allocation_succeeds": true,
+      "status": "0xc0000428",
+      "native_context_path_preserved": true
+    },
+    {
+      "base": "0x8140e000",
+      "options": "/VISTA_486_CI_OFF=0",
+      "allocation_succeeds": false,
+      "status": "0xc0000428",
+      "native_context_path_preserved": true
+    }
+  ],
+  "native_Vista_token_parser_executed": true,
+  "CI_callback_and_allocator_modeled": true,
+  "host_trust_modified": false
+}

@@ -1,0 +1,52 @@
+{
+  "scope": "Hashes of original DVD validator files and PID.TXT presence; no product keys printed; this is not a controlled timing benchmark",
+  "components": [
+    {
+      "OS": "Server 2008 SP2",
+      "source": "C:\\Users\\user\\Downloads\\server2008-486\\source\\dvd-files\\sources\\pidgenx.dll",
+      "PIDGENX_bytes": 1107968,
+      "PIDGENX_sha256": "a4a1054ff7335a55d8e05b8122fca8e7d9cf9029ad5c05a4fab81c1a0431de7f",
+      "boot_WIM_2_matches_DVD_PIDGENX": true
+    },
+    {
+      "OS": "Vista SP2",
+      "source_ISO": "C:\\Users\\user\\Downloads\\Windows-Vista-SP2-x86-486-Pentium-ACPI-r14-rc2-cpu-auto.iso",
+      "DVD_files": {
+        "/sources/pidgenx.dll": {
+          "bytes": 1107968,
+          "sha256": "a4a1054ff7335a55d8e05b8122fca8e7d9cf9029ad5c05a4fab81c1a0431de7f"
+        }
+      }
+    },
+    {
+      "OS": "Windows 7 SP1",
+      "source_ISO": "C:\\Users\\user\\Downloads\\Windows7-SP1-x86-486-Pentium-ACPI-r6-rc2-direct-drivers.iso",
+      "DVD_files": {
+        "/sources/pidgenx.dll": {
+          "bytes": 1234944,
+          "sha256": "a5dd38fc5342933b4588785253f227d0a38b788fa4308e123f7d1a807b77aa6a"
+        }
+      }
+    }
+  ],
+  "Vista_and_Server_PIDGENX_byte_identical": true,
+  "identical_PIDGENX_sha256": "a4a1054ff7335a55d8e05b8122fca8e7d9cf9029ad5c05a4fab81c1a0431de7f",
+  "conclusion_limit": "Identical file can take different paths for different inputs; this does not identify the cause of the timing difference.",
+  "Server_PID_TXT": {
+    "present": true,
+    "bytes": 46,
+    "sha256": "b85763fb99607b1de4be06b1ac3340a2b714e55f36064ea84bd0ec6ca98b9b0b",
+    "prepopulated_product_key_value": true,
+    "key_not_disclosed": true,
+    "runtime_observations": {
+      "p24t-sourcefix-interpreter": {
+        "PID_TXT_mentioned_in_log": true,
+        "media_PID_value_present_in_log": false
+      },
+      "p24t-legacyfix-sourcefix": {
+        "PID_TXT_mentioned_in_log": true,
+        "media_PID_value_present_in_log": false
+      }
+    }
+  }
+}

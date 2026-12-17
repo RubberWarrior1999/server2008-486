@@ -1,0 +1,1014 @@
+{
+  "generated_utc": "2026-11-29T02:17:09.940510+00:00",
+  "source_iso": "$WORKSPACE/Windows-Vista-SP2-x86-486-ACPI-r9.iso",
+  "source_iso_sha256": "a311b328356c33ed5859a5272c4c915ace82a1182ca4ec580a0e81bd17a30c08",
+  "wims": [
+    {
+      "wim": "boot",
+      "path": "$WORKSPACE/vista-486-plan-20261026\\ejecuciones\\20261128-I486-advanced-first\\media-r10\\boot.wim",
+      "sha256": "4e9c22d44d0e00a001182f0b6098eeba08afdf9d48cf965879d47e9a5598ad9d",
+      "bytes": 129892250,
+      "images": [
+        {
+          "image": "boot:1",
+          "operations_verified": 15,
+          "preserved_verified": 2,
+          "changed_paths": 4
+        },
+        {
+          "image": "boot:2",
+          "operations_verified": 16,
+          "preserved_verified": 2,
+          "changed_paths": 4
+        }
+      ],
+      "header": {
+        "image_count": 2,
+        "boot_index": 2
+      },
+      "integrity_verify": "pass"
+    },
+    {
+      "wim": "install",
+      "path": "$WORKSPACE/vista-486-plan-20261026\\ejecuciones\\20261128-I486-advanced-first\\media-r10\\install.wim",
+      "sha256": "e0421b851cb5c85dc7d88e944b065086928268f5eb3d7c96ac6100aa5e5ebebc",
+      "bytes": 2465209380,
+      "images": [
+        {
+          "image": "install:1",
+          "operations_verified": 26,
+          "preserved_verified": 240,
+          "changed_paths": 7
+        }
+      ],
+      "header": {
+        "image_count": 1,
+        "boot_index": 0
+      },
+      "integrity_verify": "pass"
+    }
+  ],
+  "replacements": [
+    {
+      "source": "$WORKSPACE/vista-486-plan-20261026\\candidatos-etapa7\\CI.486-stage7.experimental.dll",
+      "destination": "$WORKSPACE/vista-486-plan-20261026\\ejecuciones\\20261128-I486-advanced-first\\pe-normalized\\CI.486-stage7.experimental.dll",
+      "source_sha256": "f4df8f2d345d98a6ddd3709abe5fc8752433c0a20b562a88206b6d8c7af04d8e",
+      "sha256": "a4473ddbe7cfdb603178a25dc2eeb1f47ca16e97024911dfe63c30380d866e2c",
+      "before_bytes": 614912,
+      "after_bytes": 606208,
+      "gaps_removed": [
+        {
+          "offset": 605696,
+          "bytes": 8704,
+          "nonzero_bytes": 8458,
+          "sha256": "7e44d8341001a703b992ffbe12c938ab66301f6111ca13369465e23f556e0ff6"
+        }
+      ]
+    },
+    {
+      "source": "$WORKSPACE/vista-486-plan-20261026\\candidatos-etapa5\\ntdll.486-stage5.experimental.dll",
+      "destination": "$WORKSPACE/vista-486-plan-20261026\\ejecuciones\\20261128-I486-advanced-first\\pe-normalized\\ntdll.486-stage5.experimental.dll",
+      "source_sha256": "25dfa2670409ce8bcb72d3349529e606ef4658723d471c2babb0abb0b3e6461d",
+      "sha256": "cf7345884443eb6e43c42b97c049c9f1b2900af535a576321e342e3e90c4ba03",
+      "before_bytes": 1202688,
+      "after_bytes": 1188352,
+      "gaps_removed": [
+        {
+          "offset": 1187840,
+          "bytes": 14336,
+          "nonzero_bytes": 13483,
+          "sha256": "680b0ff5c4c65c1bc792528be16cf64da1e8077164edc89c47202dc739c2e1c6"
+        }
+      ]
+    },
+    {
+      "source": "$WORKSPACE/vista-486-plan-20261026\\candidatos-etapa7\\winload.paired-pit-stage7.experimental.exe",
+      "destination": "$WORKSPACE/vista-486-plan-20261026\\ejecuciones\\20261128-I486-advanced-first\\winload.pit-r10.exe",
+      "source_sha256": "35cebd2f62bacfa104170703487b01839d0729e1b2e561ebe263135586d71d77",
+      "sha256": "20a55137d10345b470c19054174414ac6a9499be719b76e487fefac17e6c77e0",
+      "before_bytes": 1051136,
+      "after_bytes": 1042432,
+      "gaps_removed": [
+        {
+          "offset": 978432,
+          "bytes": 8704,
+          "nonzero_bytes": 8457,
+          "sha256": "ca5e9e1047dc21c5186464adc73f119c1e21f879f9a37b53ba22b02bf306dae5"
+        }
+      ],
+      "loader_checksum_before": 1093673,
+      "stored_checksum_before": 1067389,
+      "loader_checksum_after": 1050153,
+      "stored_checksum_after": 1050153,
+      "negative_corruption_test": "rejected"
+    },
+    {
+      "source": "$WORKSPACE/vista-486-plan-20261026\\candidatos-etapa8\\nt486krn.exe",
+      "destination": "$WORKSPACE/vista-486-plan-20261026\\ejecuciones\\20261128-I486-advanced-first\\nt486krn.direct-cx8-r6.exe",
+      "source_sha256": "b5255d26632443e0684c14078c7cc2c3820b9df150a2e433cd87f7f0cd8050bd",
+      "sha256": "2ba028c4d69765ef49943cf1515657365301e27c21f1e540742a4e481439bbb7",
+      "before_bytes": 3652608,
+      "after_bytes": 3643904,
+      "gaps_removed": [
+        {
+          "offset": 3540992,
+          "bytes": 8704,
+          "nonzero_bytes": 8458,
+          "sha256": "614e5070d0741118679a8710867258801ec65755f7cc62c83e2d59604c71cde0"
+        }
+      ]
+    },
+    {
+      "source": "$WORKSPACE/vista-486-plan-20261026\\candidatos-etapa8\\hal486.dll",
+      "destination": "$WORKSPACE/vista-486-plan-20261026\\ejecuciones\\20261128-I486-advanced-first\\hal486.pit-r10.dll",
+      "source_sha256": "f55329c78872971cccc81591b28d8e93f1d2616208a45f8df9b5b216b9907a86",
+      "sha256": "5256b3e5452da0b1919009f1c749d38215a9d35f64e0cfb7d1525a1623f8ef19",
+      "before_bytes": 217600,
+      "after_bytes": 208896,
+      "gaps_removed": [
+        {
+          "offset": 132608,
+          "bytes": 8704,
+          "nonzero_bytes": 8455,
+          "sha256": "a60fcc3cba0bed178742d69154a2d5fdcdddf8c51c93e85d48112a8c43db5425"
+        }
+      ]
+    },
+    {
+      "source": "$WORKSPACE/vista-486-plan-20261026\\candidatos-etapa7\\BOOTMGR.paired-pit-stage7.experimental",
+      "destination": "$WORKSPACE/vista-486-plan-20261026\\ejecuciones\\20261128-I486-advanced-first\\BOOTMGR.pit-r10",
+      "source_sha256": "fd8820fc0860b55cbd9f719b28a91a848df193f27a2aa25612a63b1392afc48f",
+      "sha256": "336becd10b5eb8293cfe0673acb1670f69332ab4ce875c28fa3597609dc2efe4",
+      "before_bytes": 334819,
+      "after_bytes": 327513,
+      "gaps_removed": [
+        {
+          "offset": 436736,
+          "bytes": 8704,
+          "nonzero_bytes": 8454,
+          "sha256": "88882a6d4d464725a3c962999562458648adb33253c74b8182b630f3fee36df9"
+        }
+      ],
+      "embedded_app": "$WORKSPACE/vista-486-plan-20261026\\ejecuciones\\20261128-I486-advanced-first\\media-r2\\bootmgr-normalized-app.exe",
+      "native_decompression_roundtrip": true,
+      "compression": {
+        "header": 23424,
+        "compressed_bytes": 295880,
+        "expanded_bytes": 439808,
+        "start": 31632
+      }
+    }
+  ],
+  "pit_fix": {
+    "generated_utc": "2026-11-29T02:13:01.068977+00:00",
+    "status": "pit_r10_components_tested",
+    "replacements": [
+      {
+        "component": "hal",
+        "source": "$WORKSPACE/vista-486-plan-20261026\\ejecuciones\\20261128-I486-advanced-first\\hal486.pit-r9.dll",
+        "source_sha256": "6abec2e27c861306a562ef1c3c5fd2e974c736467b2493a83fac30e0a655ac32",
+        "destination": "$WORKSPACE/vista-486-plan-20261026\\ejecuciones\\20261128-I486-advanced-first\\hal486.pit-r10.dll",
+        "sha256": "5256b3e5452da0b1919009f1c749d38215a9d35f64e0cfb7d1525a1623f8ef19",
+        "embedded_sha256": "5256b3e5452da0b1919009f1c749d38215a9d35f64e0cfb7d1525a1623f8ef19",
+        "bytes": 211456,
+        "hooks": [
+          {
+            "name": "pit2",
+            "site": "0x3d15a",
+            "before": "85db0f84a000000081fbf1ff00000f8794000000",
+            "after": "e9a14e0000909090909090909090909090909090"
+          },
+          {
+            "name": "hal_pit0",
+            "site": "0x3d1a3",
+            "before": "85ff0f845700000081ffad2e00000f874b000000",
+            "after": "e97d4e0000909090909090909090909090909090"
+          }
+        ],
+        "new_labels": {
+          "pit2_boundary_retry": "0x42000",
+          "hal_pit0_boundary_retry": "0x42025"
+        },
+        "actual_pe_tests": [
+          {
+            "base": "0x400000",
+            "owned": false,
+            "mode": 3,
+            "pattern": [
+              1,
+              0,
+              -1,
+              0
+            ],
+            "calls": 5,
+            "actual_pe_clock_entry": "0x43d000",
+            "abi_flags_counter": "pass",
+            "scenario": "biased_mode2"
+          },
+          {
+            "base": "0x400000",
+            "owned": false,
+            "mode": 2,
+            "pattern": [
+              -1,
+              1
+            ],
+            "calls": 5,
+            "actual_pe_clock_entry": "0x43d000",
+            "abi_flags_counter": "pass",
+            "scenario": "biased_mode2"
+          },
+          {
+            "base": "0x400000",
+            "owned": true,
+            "mode": 2,
+            "pattern": [
+              0,
+              1
+            ],
+            "calls": 5,
+            "actual_pe_clock_entry": "0x43d000",
+            "abi_flags_counter": "pass",
+            "scenario": "biased_mode2"
+          },
+          {
+            "base": "0x88000000",
+            "owned": false,
+            "mode": 3,
+            "pattern": [
+              1,
+              0,
+              -1,
+              0
+            ],
+            "calls": 5,
+            "actual_pe_clock_entry": "0x8803d000",
+            "abi_flags_counter": "pass",
+            "scenario": "biased_mode2"
+          },
+          {
+            "base": "0x88000000",
+            "owned": false,
+            "mode": 2,
+            "pattern": [
+              -1,
+              1
+            ],
+            "calls": 5,
+            "actual_pe_clock_entry": "0x8803d000",
+            "abi_flags_counter": "pass",
+            "scenario": "biased_mode2"
+          },
+          {
+            "base": "0x88000000",
+            "owned": true,
+            "mode": 2,
+            "pattern": [
+              0,
+              1
+            ],
+            "calls": 5,
+            "actual_pe_clock_entry": "0x8803d000",
+            "abi_flags_counter": "pass",
+            "scenario": "biased_mode2"
+          },
+          {
+            "base": "0x400000",
+            "owned": false,
+            "mode": 3,
+            "pattern": [
+              1,
+              0,
+              -1,
+              0
+            ],
+            "calls": 5,
+            "actual_pe_clock_entry": "0x43d000",
+            "abi_flags_counter": "pass",
+            "scenario": "pit2_first_peak"
+          },
+          {
+            "base": "0x400000",
+            "owned": false,
+            "mode": 2,
+            "pattern": [
+              -1,
+              1
+            ],
+            "calls": 5,
+            "actual_pe_clock_entry": "0x43d000",
+            "abi_flags_counter": "pass",
+            "scenario": "pit2_first_peak"
+          },
+          {
+            "base": "0x400000",
+            "owned": true,
+            "mode": 2,
+            "pattern": [
+              0,
+              1
+            ],
+            "calls": 5,
+            "actual_pe_clock_entry": "0x43d000",
+            "abi_flags_counter": "pass",
+            "scenario": "pit2_first_peak"
+          },
+          {
+            "base": "0x88000000",
+            "owned": false,
+            "mode": 3,
+            "pattern": [
+              1,
+              0,
+              -1,
+              0
+            ],
+            "calls": 5,
+            "actual_pe_clock_entry": "0x8803d000",
+            "abi_flags_counter": "pass",
+            "scenario": "pit2_first_peak"
+          },
+          {
+            "base": "0x88000000",
+            "owned": false,
+            "mode": 2,
+            "pattern": [
+              -1,
+              1
+            ],
+            "calls": 5,
+            "actual_pe_clock_entry": "0x8803d000",
+            "abi_flags_counter": "pass",
+            "scenario": "pit2_first_peak"
+          },
+          {
+            "base": "0x88000000",
+            "owned": true,
+            "mode": 2,
+            "pattern": [
+              0,
+              1
+            ],
+            "calls": 5,
+            "actual_pe_clock_entry": "0x8803d000",
+            "abi_flags_counter": "pass",
+            "scenario": "pit2_first_peak"
+          },
+          {
+            "base": "0x400000",
+            "owned": false,
+            "mode": 3,
+            "pattern": [
+              1,
+              0,
+              -1,
+              0
+            ],
+            "calls": 5,
+            "actual_pe_clock_entry": "0x43d000",
+            "abi_flags_counter": "pass",
+            "scenario": "pit0_first_boundary"
+          },
+          {
+            "base": "0x400000",
+            "owned": false,
+            "mode": 2,
+            "pattern": [
+              -1,
+              1
+            ],
+            "calls": 5,
+            "actual_pe_clock_entry": "0x43d000",
+            "abi_flags_counter": "pass",
+            "scenario": "pit0_first_boundary"
+          },
+          {
+            "base": "0x400000",
+            "owned": true,
+            "mode": 2,
+            "pattern": [
+              0,
+              1
+            ],
+            "calls": 5,
+            "actual_pe_clock_entry": "0x43d000",
+            "abi_flags_counter": "pass",
+            "scenario": "pit0_first_boundary"
+          },
+          {
+            "base": "0x88000000",
+            "owned": false,
+            "mode": 3,
+            "pattern": [
+              1,
+              0,
+              -1,
+              0
+            ],
+            "calls": 5,
+            "actual_pe_clock_entry": "0x8803d000",
+            "abi_flags_counter": "pass",
+            "scenario": "pit0_first_boundary"
+          },
+          {
+            "base": "0x88000000",
+            "owned": false,
+            "mode": 2,
+            "pattern": [
+              -1,
+              1
+            ],
+            "calls": 5,
+            "actual_pe_clock_entry": "0x8803d000",
+            "abi_flags_counter": "pass",
+            "scenario": "pit0_first_boundary"
+          },
+          {
+            "base": "0x88000000",
+            "owned": true,
+            "mode": 2,
+            "pattern": [
+              0,
+              1
+            ],
+            "calls": 5,
+            "actual_pe_clock_entry": "0x8803d000",
+            "abi_flags_counter": "pass",
+            "scenario": "pit0_first_boundary"
+          }
+        ],
+        "checksums": "ImageHlp, pefile and real BOOTMGR agree",
+        "runtime_boot_validated": false
+      },
+      {
+        "component": "winload",
+        "source": "$WORKSPACE/vista-486-plan-20261026\\ejecuciones\\20261128-I486-advanced-first\\winload.pit-r9.exe",
+        "source_sha256": "27bec6a70c1d53ec6abe2e0cf5db113933bd7c8e4f13f154e6313e3f0a92c773",
+        "destination": "$WORKSPACE/vista-486-plan-20261026\\ejecuciones\\20261128-I486-advanced-first\\winload.pit-r10.exe",
+        "sha256": "20a55137d10345b470c19054174414ac6a9499be719b76e487fefac17e6c77e0",
+        "embedded_sha256": "20a55137d10345b470c19054174414ac6a9499be719b76e487fefac17e6c77e0",
+        "bytes": 1044480,
+        "hooks": [
+          {
+            "name": "pit2",
+            "site": "0x1ae15a",
+            "before": "85db0f84a000000081fbf1ff00000f8794000000",
+            "after": "e9a12e0000909090909090909090909090909090"
+          },
+          {
+            "name": "hal_pit0",
+            "site": "0x1ae1a3",
+            "before": "85ff0f845700000081ffad2e00000f874b000000",
+            "after": "e97d2e0000909090909090909090909090909090"
+          }
+        ],
+        "new_labels": {
+          "pit2_boundary_retry": "0x1b1000",
+          "hal_pit0_boundary_retry": "0x1b1025"
+        },
+        "actual_pe_tests": [
+          {
+            "base": "0x400000",
+            "owned": false,
+            "mode": 3,
+            "pattern": [
+              1,
+              0,
+              -1,
+              0
+            ],
+            "calls": 5,
+            "actual_pe_clock_entry": "0x5ae000",
+            "abi_flags_counter": "pass",
+            "scenario": "biased_mode2"
+          },
+          {
+            "base": "0x400000",
+            "owned": false,
+            "mode": 2,
+            "pattern": [
+              -1,
+              1
+            ],
+            "calls": 5,
+            "actual_pe_clock_entry": "0x5ae000",
+            "abi_flags_counter": "pass",
+            "scenario": "biased_mode2"
+          },
+          {
+            "base": "0x400000",
+            "owned": true,
+            "mode": 2,
+            "pattern": [
+              0,
+              1
+            ],
+            "calls": 5,
+            "actual_pe_clock_entry": "0x5ae000",
+            "abi_flags_counter": "pass",
+            "scenario": "biased_mode2"
+          },
+          {
+            "base": "0x88000000",
+            "owned": false,
+            "mode": 3,
+            "pattern": [
+              1,
+              0,
+              -1,
+              0
+            ],
+            "calls": 5,
+            "actual_pe_clock_entry": "0x881ae000",
+            "abi_flags_counter": "pass",
+            "scenario": "biased_mode2"
+          },
+          {
+            "base": "0x88000000",
+            "owned": false,
+            "mode": 2,
+            "pattern": [
+              -1,
+              1
+            ],
+            "calls": 5,
+            "actual_pe_clock_entry": "0x881ae000",
+            "abi_flags_counter": "pass",
+            "scenario": "biased_mode2"
+          },
+          {
+            "base": "0x88000000",
+            "owned": true,
+            "mode": 2,
+            "pattern": [
+              0,
+              1
+            ],
+            "calls": 5,
+            "actual_pe_clock_entry": "0x881ae000",
+            "abi_flags_counter": "pass",
+            "scenario": "biased_mode2"
+          },
+          {
+            "base": "0x400000",
+            "owned": false,
+            "mode": 3,
+            "pattern": [
+              1,
+              0,
+              -1,
+              0
+            ],
+            "calls": 5,
+            "actual_pe_clock_entry": "0x5ae000",
+            "abi_flags_counter": "pass",
+            "scenario": "pit2_first_peak"
+          },
+          {
+            "base": "0x400000",
+            "owned": false,
+            "mode": 2,
+            "pattern": [
+              -1,
+              1
+            ],
+            "calls": 5,
+            "actual_pe_clock_entry": "0x5ae000",
+            "abi_flags_counter": "pass",
+            "scenario": "pit2_first_peak"
+          },
+          {
+            "base": "0x400000",
+            "owned": true,
+            "mode": 2,
+            "pattern": [
+              0,
+              1
+            ],
+            "calls": 5,
+            "actual_pe_clock_entry": "0x5ae000",
+            "abi_flags_counter": "pass",
+            "scenario": "pit2_first_peak"
+          },
+          {
+            "base": "0x88000000",
+            "owned": false,
+            "mode": 3,
+            "pattern": [
+              1,
+              0,
+              -1,
+              0
+            ],
+            "calls": 5,
+            "actual_pe_clock_entry": "0x881ae000",
+            "abi_flags_counter": "pass",
+            "scenario": "pit2_first_peak"
+          },
+          {
+            "base": "0x88000000",
+            "owned": false,
+            "mode": 2,
+            "pattern": [
+              -1,
+              1
+            ],
+            "calls": 5,
+            "actual_pe_clock_entry": "0x881ae000",
+            "abi_flags_counter": "pass",
+            "scenario": "pit2_first_peak"
+          },
+          {
+            "base": "0x88000000",
+            "owned": true,
+            "mode": 2,
+            "pattern": [
+              0,
+              1
+            ],
+            "calls": 5,
+            "actual_pe_clock_entry": "0x881ae000",
+            "abi_flags_counter": "pass",
+            "scenario": "pit2_first_peak"
+          },
+          {
+            "base": "0x400000",
+            "owned": false,
+            "mode": 3,
+            "pattern": [
+              1,
+              0,
+              -1,
+              0
+            ],
+            "calls": 5,
+            "actual_pe_clock_entry": "0x5ae000",
+            "abi_flags_counter": "pass",
+            "scenario": "pit0_first_boundary"
+          },
+          {
+            "base": "0x400000",
+            "owned": false,
+            "mode": 2,
+            "pattern": [
+              -1,
+              1
+            ],
+            "calls": 5,
+            "actual_pe_clock_entry": "0x5ae000",
+            "abi_flags_counter": "pass",
+            "scenario": "pit0_first_boundary"
+          },
+          {
+            "base": "0x400000",
+            "owned": true,
+            "mode": 2,
+            "pattern": [
+              0,
+              1
+            ],
+            "calls": 5,
+            "actual_pe_clock_entry": "0x5ae000",
+            "abi_flags_counter": "pass",
+            "scenario": "pit0_first_boundary"
+          },
+          {
+            "base": "0x88000000",
+            "owned": false,
+            "mode": 3,
+            "pattern": [
+              1,
+              0,
+              -1,
+              0
+            ],
+            "calls": 5,
+            "actual_pe_clock_entry": "0x881ae000",
+            "abi_flags_counter": "pass",
+            "scenario": "pit0_first_boundary"
+          },
+          {
+            "base": "0x88000000",
+            "owned": false,
+            "mode": 2,
+            "pattern": [
+              -1,
+              1
+            ],
+            "calls": 5,
+            "actual_pe_clock_entry": "0x881ae000",
+            "abi_flags_counter": "pass",
+            "scenario": "pit0_first_boundary"
+          },
+          {
+            "base": "0x88000000",
+            "owned": true,
+            "mode": 2,
+            "pattern": [
+              0,
+              1
+            ],
+            "calls": 5,
+            "actual_pe_clock_entry": "0x881ae000",
+            "abi_flags_counter": "pass",
+            "scenario": "pit0_first_boundary"
+          }
+        ],
+        "checksums": "ImageHlp, pefile and real BOOTMGR agree",
+        "runtime_boot_validated": false
+      },
+      {
+        "component": "bootmgr",
+        "source": "$WORKSPACE/vista-486-plan-20261026\\ejecuciones\\20261128-I486-advanced-first\\BOOTMGR.pit-r9",
+        "source_sha256": "8355b8b39fbf4bd58d914a450423813807a7a59a694f2147a9e89c3545854bbb",
+        "destination": "$WORKSPACE/vista-486-plan-20261026\\ejecuciones\\20261128-I486-advanced-first\\BOOTMGR.pit-r10",
+        "sha256": "336becd10b5eb8293cfe0673acb1670f69332ab4ce875c28fa3597609dc2efe4",
+        "embedded_sha256": "3506c5b6be63d606e9da70f15042a12a90874d2a26a0dc318aa3bc057a56a09d",
+        "bytes": 328075,
+        "hooks": [
+          {
+            "name": "pit2",
+            "site": "0x12815a",
+            "before": "85db0f84a000000081fbf1ff00000f8794000000",
+            "after": "e9a12e0000909090909090909090909090909090"
+          },
+          {
+            "name": "hal_pit0",
+            "site": "0x1281a3",
+            "before": "85ff0f845700000081ffad2e00000f874b000000",
+            "after": "e97d2e0000909090909090909090909090909090"
+          }
+        ],
+        "new_labels": {
+          "pit2_boundary_retry": "0x12b000",
+          "hal_pit0_boundary_retry": "0x12b025"
+        },
+        "actual_pe_tests": [
+          {
+            "base": "0x400000",
+            "owned": false,
+            "mode": 3,
+            "pattern": [
+              1,
+              0,
+              -1,
+              0
+            ],
+            "calls": 5,
+            "actual_pe_clock_entry": "0x528000",
+            "abi_flags_counter": "pass",
+            "scenario": "biased_mode2"
+          },
+          {
+            "base": "0x400000",
+            "owned": false,
+            "mode": 2,
+            "pattern": [
+              -1,
+              1
+            ],
+            "calls": 5,
+            "actual_pe_clock_entry": "0x528000",
+            "abi_flags_counter": "pass",
+            "scenario": "biased_mode2"
+          },
+          {
+            "base": "0x400000",
+            "owned": true,
+            "mode": 2,
+            "pattern": [
+              0,
+              1
+            ],
+            "calls": 5,
+            "actual_pe_clock_entry": "0x528000",
+            "abi_flags_counter": "pass",
+            "scenario": "biased_mode2"
+          },
+          {
+            "base": "0x88000000",
+            "owned": false,
+            "mode": 3,
+            "pattern": [
+              1,
+              0,
+              -1,
+              0
+            ],
+            "calls": 5,
+            "actual_pe_clock_entry": "0x88128000",
+            "abi_flags_counter": "pass",
+            "scenario": "biased_mode2"
+          },
+          {
+            "base": "0x88000000",
+            "owned": false,
+            "mode": 2,
+            "pattern": [
+              -1,
+              1
+            ],
+            "calls": 5,
+            "actual_pe_clock_entry": "0x88128000",
+            "abi_flags_counter": "pass",
+            "scenario": "biased_mode2"
+          },
+          {
+            "base": "0x88000000",
+            "owned": true,
+            "mode": 2,
+            "pattern": [
+              0,
+              1
+            ],
+            "calls": 5,
+            "actual_pe_clock_entry": "0x88128000",
+            "abi_flags_counter": "pass",
+            "scenario": "biased_mode2"
+          },
+          {
+            "base": "0x400000",
+            "owned": false,
+            "mode": 3,
+            "pattern": [
+              1,
+              0,
+              -1,
+              0
+            ],
+            "calls": 5,
+            "actual_pe_clock_entry": "0x528000",
+            "abi_flags_counter": "pass",
+            "scenario": "pit2_first_peak"
+          },
+          {
+            "base": "0x400000",
+            "owned": false,
+            "mode": 2,
+            "pattern": [
+              -1,
+              1
+            ],
+            "calls": 5,
+            "actual_pe_clock_entry": "0x528000",
+            "abi_flags_counter": "pass",
+            "scenario": "pit2_first_peak"
+          },
+          {
+            "base": "0x400000",
+            "owned": true,
+            "mode": 2,
+            "pattern": [
+              0,
+              1
+            ],
+            "calls": 5,
+            "actual_pe_clock_entry": "0x528000",
+            "abi_flags_counter": "pass",
+            "scenario": "pit2_first_peak"
+          },
+          {
+            "base": "0x88000000",
+            "owned": false,
+            "mode": 3,
+            "pattern": [
+              1,
+              0,
+              -1,
+              0
+            ],
+            "calls": 5,
+            "actual_pe_clock_entry": "0x88128000",
+            "abi_flags_counter": "pass",
+            "scenario": "pit2_first_peak"
+          },
+          {
+            "base": "0x88000000",
+            "owned": false,
+            "mode": 2,
+            "pattern": [
+              -1,
+              1
+            ],
+            "calls": 5,
+            "actual_pe_clock_entry": "0x88128000",
+            "abi_flags_counter": "pass",
+            "scenario": "pit2_first_peak"
+          },
+          {
+            "base": "0x88000000",
+            "owned": true,
+            "mode": 2,
+            "pattern": [
+              0,
+              1
+            ],
+            "calls": 5,
+            "actual_pe_clock_entry": "0x88128000",
+            "abi_flags_counter": "pass",
+            "scenario": "pit2_first_peak"
+          },
+          {
+            "base": "0x400000",
+            "owned": false,
+            "mode": 3,
+            "pattern": [
+              1,
+              0,
+              -1,
+              0
+            ],
+            "calls": 5,
+            "actual_pe_clock_entry": "0x528000",
+            "abi_flags_counter": "pass",
+            "scenario": "pit0_first_boundary"
+          },
+          {
+            "base": "0x400000",
+            "owned": false,
+            "mode": 2,
+            "pattern": [
+              -1,
+              1
+            ],
+            "calls": 5,
+            "actual_pe_clock_entry": "0x528000",
+            "abi_flags_counter": "pass",
+            "scenario": "pit0_first_boundary"
+          },
+          {
+            "base": "0x400000",
+            "owned": true,
+            "mode": 2,
+            "pattern": [
+              0,
+              1
+            ],
+            "calls": 5,
+            "actual_pe_clock_entry": "0x528000",
+            "abi_flags_counter": "pass",
+            "scenario": "pit0_first_boundary"
+          },
+          {
+            "base": "0x88000000",
+            "owned": false,
+            "mode": 3,
+            "pattern": [
+              1,
+              0,
+              -1,
+              0
+            ],
+            "calls": 5,
+            "actual_pe_clock_entry": "0x88128000",
+            "abi_flags_counter": "pass",
+            "scenario": "pit0_first_boundary"
+          },
+          {
+            "base": "0x88000000",
+            "owned": false,
+            "mode": 2,
+            "pattern": [
+              -1,
+              1
+            ],
+            "calls": 5,
+            "actual_pe_clock_entry": "0x88128000",
+            "abi_flags_counter": "pass",
+            "scenario": "pit0_first_boundary"
+          },
+          {
+            "base": "0x88000000",
+            "owned": true,
+            "mode": 2,
+            "pattern": [
+              0,
+              1
+            ],
+            "calls": 5,
+            "actual_pe_clock_entry": "0x88128000",
+            "abi_flags_counter": "pass",
+            "scenario": "pit0_first_boundary"
+          }
+        ],
+        "checksums": "ImageHlp, pefile and real BOOTMGR agree",
+        "runtime_boot_validated": false
+      }
+    ],
+    "actual_pe_calls": 270,
+    "isolated_tests": "pit-boundary-r10-tests.json",
+    "kernel_and_ntdll_unchanged": true,
+    "scope": "Bounded re-read of PIT2 and HAL-owned PIT0 mode-2 zero or reload+1 samples. Preserve all prior phase/period checks, mode-3 guard, watchdog and budgets.",
+    "runtime_boot_validated": false
+  },
+  "scope": "r9 clock preserved plus bounded retry for mode-2 zero/reload+1 on PIT2 and HAL-owned PIT0, in HAL/Winload/BOOTMGR. Kernel/NTDLL unchanged; compact two-image boot WIM, boot index2.",
+  "runtime_boot_validated": false,
+  "clean_install_validated": false,
+  "status": "candidate_r10_integrated_and_verified",
+  "output_iso": "$WORKSPACE/Windows-Vista-SP2-x86-486-ACPI-r10.iso",
+  "output_sha256": "5f10c1ecde3afa0578347e3ace6abde95ed6b03631ff3fb9aad88d10950c0a7f",
+  "output_bytes": 2831355904,
+  "verified_payloads_both_namespaces": 729,
+  "boot_catalog_check": "pass",
+  "source_iso_unchanged": true
+}

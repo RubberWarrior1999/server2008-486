@@ -1,0 +1,1205 @@
+{
+  "utc": "2026-12-01T12:16:49.066846+00:00",
+  "status": "pass",
+  "candidate_sha256": "19b1d516f206c2322bd4dea41c28cae6f73960efd295ec2f14d4a076e789600d",
+  "wrapper_cases": [
+    {
+      "base": "0x400000",
+      "options": 0,
+      "ready": false,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "route": "failure"
+    },
+    {
+      "base": "0x400000",
+      "options": 0,
+      "ready": false,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "route": "failure"
+    },
+    {
+      "base": "0x400000",
+      "options": 0,
+      "ready": false,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "route": "native"
+    },
+    {
+      "base": "0x400000",
+      "options": 0,
+      "ready": false,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "route": "native"
+    },
+    {
+      "base": "0x400000",
+      "options": 0,
+      "ready": false,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "route": "failure"
+    },
+    {
+      "base": "0x400000",
+      "options": 0,
+      "ready": false,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "route": "failure"
+    },
+    {
+      "base": "0x400000",
+      "options": 0,
+      "ready": false,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "route": "failure"
+    },
+    {
+      "base": "0x400000",
+      "options": 0,
+      "ready": false,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "route": "failure"
+    },
+    {
+      "base": "0x400000",
+      "options": 0,
+      "ready": true,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "route": "native"
+    },
+    {
+      "base": "0x400000",
+      "options": 0,
+      "ready": true,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "route": "native"
+    },
+    {
+      "base": "0x400000",
+      "options": 0,
+      "ready": true,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "route": "native"
+    },
+    {
+      "base": "0x400000",
+      "options": 0,
+      "ready": true,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "route": "native"
+    },
+    {
+      "base": "0x400000",
+      "options": 0,
+      "ready": true,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "route": "native"
+    },
+    {
+      "base": "0x400000",
+      "options": 0,
+      "ready": true,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "route": "native"
+    },
+    {
+      "base": "0x400000",
+      "options": 0,
+      "ready": true,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "route": "native"
+    },
+    {
+      "base": "0x400000",
+      "options": 0,
+      "ready": true,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "route": "native"
+    },
+    {
+      "base": "0x400000",
+      "options": 4,
+      "ready": false,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "route": "native"
+    },
+    {
+      "base": "0x400000",
+      "options": 4,
+      "ready": false,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "route": "native"
+    },
+    {
+      "base": "0x400000",
+      "options": 4,
+      "ready": false,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "route": "native"
+    },
+    {
+      "base": "0x400000",
+      "options": 4,
+      "ready": false,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "route": "native"
+    },
+    {
+      "base": "0x400000",
+      "options": 4,
+      "ready": false,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "route": "native"
+    },
+    {
+      "base": "0x400000",
+      "options": 4,
+      "ready": false,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "route": "native"
+    },
+    {
+      "base": "0x400000",
+      "options": 4,
+      "ready": false,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "route": "native"
+    },
+    {
+      "base": "0x400000",
+      "options": 4,
+      "ready": false,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "route": "native"
+    },
+    {
+      "base": "0x400000",
+      "options": 4,
+      "ready": true,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "route": "native"
+    },
+    {
+      "base": "0x400000",
+      "options": 4,
+      "ready": true,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "route": "native"
+    },
+    {
+      "base": "0x400000",
+      "options": 4,
+      "ready": true,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "route": "native"
+    },
+    {
+      "base": "0x400000",
+      "options": 4,
+      "ready": true,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "route": "native"
+    },
+    {
+      "base": "0x400000",
+      "options": 4,
+      "ready": true,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "route": "native"
+    },
+    {
+      "base": "0x400000",
+      "options": 4,
+      "ready": true,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "route": "native"
+    },
+    {
+      "base": "0x400000",
+      "options": 4,
+      "ready": true,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "route": "native"
+    },
+    {
+      "base": "0x400000",
+      "options": 4,
+      "ready": true,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "route": "native"
+    },
+    {
+      "base": "0x400000",
+      "options": 6,
+      "ready": false,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "route": "native"
+    },
+    {
+      "base": "0x400000",
+      "options": 6,
+      "ready": false,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "route": "native"
+    },
+    {
+      "base": "0x400000",
+      "options": 6,
+      "ready": false,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "route": "native"
+    },
+    {
+      "base": "0x400000",
+      "options": 6,
+      "ready": false,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "route": "native"
+    },
+    {
+      "base": "0x400000",
+      "options": 6,
+      "ready": false,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "route": "native"
+    },
+    {
+      "base": "0x400000",
+      "options": 6,
+      "ready": false,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "route": "native"
+    },
+    {
+      "base": "0x400000",
+      "options": 6,
+      "ready": false,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "route": "native"
+    },
+    {
+      "base": "0x400000",
+      "options": 6,
+      "ready": false,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "route": "native"
+    },
+    {
+      "base": "0x400000",
+      "options": 6,
+      "ready": true,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "route": "native"
+    },
+    {
+      "base": "0x400000",
+      "options": 6,
+      "ready": true,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "route": "native"
+    },
+    {
+      "base": "0x400000",
+      "options": 6,
+      "ready": true,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "route": "native"
+    },
+    {
+      "base": "0x400000",
+      "options": 6,
+      "ready": true,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "route": "native"
+    },
+    {
+      "base": "0x400000",
+      "options": 6,
+      "ready": true,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "route": "native"
+    },
+    {
+      "base": "0x400000",
+      "options": 6,
+      "ready": true,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "route": "native"
+    },
+    {
+      "base": "0x400000",
+      "options": 6,
+      "ready": true,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "route": "native"
+    },
+    {
+      "base": "0x400000",
+      "options": 6,
+      "ready": true,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "route": "native"
+    },
+    {
+      "base": "0x400000",
+      "options": 8,
+      "ready": false,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "route": "failure"
+    },
+    {
+      "base": "0x400000",
+      "options": 8,
+      "ready": false,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "route": "failure"
+    },
+    {
+      "base": "0x400000",
+      "options": 8,
+      "ready": false,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "route": "native"
+    },
+    {
+      "base": "0x400000",
+      "options": 8,
+      "ready": false,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "route": "native"
+    },
+    {
+      "base": "0x400000",
+      "options": 8,
+      "ready": false,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "route": "failure"
+    },
+    {
+      "base": "0x400000",
+      "options": 8,
+      "ready": false,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "route": "failure"
+    },
+    {
+      "base": "0x400000",
+      "options": 8,
+      "ready": false,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "route": "failure"
+    },
+    {
+      "base": "0x400000",
+      "options": 8,
+      "ready": false,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "route": "failure"
+    },
+    {
+      "base": "0x400000",
+      "options": 8,
+      "ready": true,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "route": "native"
+    },
+    {
+      "base": "0x400000",
+      "options": 8,
+      "ready": true,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "route": "native"
+    },
+    {
+      "base": "0x400000",
+      "options": 8,
+      "ready": true,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "route": "native"
+    },
+    {
+      "base": "0x400000",
+      "options": 8,
+      "ready": true,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "route": "native"
+    },
+    {
+      "base": "0x400000",
+      "options": 8,
+      "ready": true,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "route": "native"
+    },
+    {
+      "base": "0x400000",
+      "options": 8,
+      "ready": true,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "route": "native"
+    },
+    {
+      "base": "0x400000",
+      "options": 8,
+      "ready": true,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "route": "native"
+    },
+    {
+      "base": "0x400000",
+      "options": 8,
+      "ready": true,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "route": "native"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 0,
+      "ready": false,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "route": "failure"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 0,
+      "ready": false,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "route": "failure"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 0,
+      "ready": false,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "route": "native"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 0,
+      "ready": false,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "route": "native"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 0,
+      "ready": false,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "route": "failure"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 0,
+      "ready": false,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "route": "failure"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 0,
+      "ready": false,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "route": "failure"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 0,
+      "ready": false,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "route": "failure"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 0,
+      "ready": true,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "route": "native"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 0,
+      "ready": true,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "route": "native"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 0,
+      "ready": true,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "route": "native"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 0,
+      "ready": true,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "route": "native"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 0,
+      "ready": true,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "route": "native"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 0,
+      "ready": true,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "route": "native"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 0,
+      "ready": true,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "route": "native"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 0,
+      "ready": true,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "route": "native"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 4,
+      "ready": false,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "route": "native"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 4,
+      "ready": false,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "route": "native"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 4,
+      "ready": false,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "route": "native"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 4,
+      "ready": false,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "route": "native"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 4,
+      "ready": false,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "route": "native"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 4,
+      "ready": false,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "route": "native"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 4,
+      "ready": false,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "route": "native"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 4,
+      "ready": false,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "route": "native"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 4,
+      "ready": true,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "route": "native"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 4,
+      "ready": true,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "route": "native"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 4,
+      "ready": true,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "route": "native"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 4,
+      "ready": true,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "route": "native"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 4,
+      "ready": true,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "route": "native"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 4,
+      "ready": true,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "route": "native"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 4,
+      "ready": true,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "route": "native"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 4,
+      "ready": true,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "route": "native"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 6,
+      "ready": false,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "route": "native"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 6,
+      "ready": false,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "route": "native"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 6,
+      "ready": false,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "route": "native"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 6,
+      "ready": false,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "route": "native"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 6,
+      "ready": false,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "route": "native"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 6,
+      "ready": false,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "route": "native"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 6,
+      "ready": false,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "route": "native"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 6,
+      "ready": false,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "route": "native"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 6,
+      "ready": true,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "route": "native"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 6,
+      "ready": true,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "route": "native"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 6,
+      "ready": true,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "route": "native"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 6,
+      "ready": true,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "route": "native"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 6,
+      "ready": true,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "route": "native"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 6,
+      "ready": true,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "route": "native"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 6,
+      "ready": true,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "route": "native"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 6,
+      "ready": true,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "route": "native"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 8,
+      "ready": false,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "route": "failure"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 8,
+      "ready": false,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "route": "failure"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 8,
+      "ready": false,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "route": "native"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 8,
+      "ready": false,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "route": "native"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 8,
+      "ready": false,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "route": "failure"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 8,
+      "ready": false,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "route": "failure"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 8,
+      "ready": false,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "route": "failure"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 8,
+      "ready": false,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "route": "failure"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 8,
+      "ready": true,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "route": "native"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 8,
+      "ready": true,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "route": "native"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 8,
+      "ready": true,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "route": "native"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 8,
+      "ready": true,
+      "init_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "route": "native"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 8,
+      "ready": true,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "route": "native"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 8,
+      "ready": true,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "route": "native"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 8,
+      "ready": true,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "route": "native"
+    },
+    {
+      "base": "0x8206f000",
+      "options": 8,
+      "ready": true,
+      "init_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "route": "native"
+    }
+  ],
+  "catalog_lock_and_APC_regressions": [
+    {
+      "base": "0x400000",
+      "original_null_callback_fault_reproduced": true,
+      "APC_delta": -1,
+      "resource_held": 1,
+      "calls": [
+        "enter",
+        "acquire",
+        "load_catalog"
+      ]
+    },
+    {
+      "base": "0x400000",
+      "APC_delta": 0,
+      "resource_held": 0,
+      "returned_real_catalog_error": true,
+      "calls": [
+        "phase2",
+        "enter",
+        "acquire",
+        "load_catalog",
+        "release",
+        "leave"
+      ]
+    },
+    {
+      "base": "0x8206f000",
+      "original_null_callback_fault_reproduced": true,
+      "APC_delta": -1,
+      "resource_held": 1,
+      "calls": [
+        "enter",
+        "acquire",
+        "load_catalog"
+      ]
+    },
+    {
+      "base": "0x8206f000",
+      "APC_delta": 0,
+      "resource_held": 0,
+      "returned_real_catalog_error": true,
+      "calls": [
+        "phase2",
+        "enter",
+        "acquire",
+        "load_catalog",
+        "release",
+        "leave"
+      ]
+    }
+  ],
+  "native_phase2_cases": [
+    {
+      "base": "0x400000",
+      "config_status": "0x0",
+      "revocation_status": "0x0",
+      "actual_native_phase2_executed": true,
+      "actual_native_MinCrypK_initializer_executed": true,
+      "returned_status": "0x0",
+      "callbacks_ready": true,
+      "modeled_OS_boundaries": [
+        "config",
+        "EtwRegister",
+        "resource",
+        "revocation-I/O",
+        "PE-state"
+      ]
+    },
+    {
+      "base": "0x400000",
+      "config_status": "0x0",
+      "revocation_status": "0xc0000017",
+      "actual_native_phase2_executed": true,
+      "actual_native_MinCrypK_initializer_executed": true,
+      "returned_status": "0xc0000017",
+      "callbacks_ready": false,
+      "modeled_OS_boundaries": [
+        "config",
+        "EtwRegister",
+        "resource",
+        "revocation-I/O",
+        "cleanup",
+        "EtwUnregister"
+      ]
+    },
+    {
+      "base": "0x400000",
+      "config_status": "0xc0000034",
+      "revocation_status": "0x0",
+      "actual_native_phase2_executed": true,
+      "actual_native_MinCrypK_initializer_executed": false,
+      "returned_status": "0xc0000034",
+      "callbacks_ready": false,
+      "modeled_OS_boundaries": [
+        "config",
+        "cleanup"
+      ]
+    },
+    {
+      "base": "0x400000",
+      "config_status": "0xc0000034",
+      "revocation_status": "0xc0000017",
+      "actual_native_phase2_executed": true,
+      "actual_native_MinCrypK_initializer_executed": false,
+      "returned_status": "0xc0000034",
+      "callbacks_ready": false,
+      "modeled_OS_boundaries": [
+        "config",
+        "cleanup"
+      ]
+    },
+    {
+      "base": "0x8206f000",
+      "config_status": "0x0",
+      "revocation_status": "0x0",
+      "actual_native_phase2_executed": true,
+      "actual_native_MinCrypK_initializer_executed": true,
+      "returned_status": "0x0",
+      "callbacks_ready": true,
+      "modeled_OS_boundaries": [
+        "config",
+        "EtwRegister",
+        "resource",
+        "revocation-I/O",
+        "PE-state"
+      ]
+    },
+    {
+      "base": "0x8206f000",
+      "config_status": "0x0",
+      "revocation_status": "0xc0000017",
+      "actual_native_phase2_executed": true,
+      "actual_native_MinCrypK_initializer_executed": true,
+      "returned_status": "0xc0000017",
+      "callbacks_ready": false,
+      "modeled_OS_boundaries": [
+        "config",
+        "EtwRegister",
+        "resource",
+        "revocation-I/O",
+        "cleanup",
+        "EtwUnregister"
+      ]
+    },
+    {
+      "base": "0x8206f000",
+      "config_status": "0xc0000034",
+      "revocation_status": "0x0",
+      "actual_native_phase2_executed": true,
+      "actual_native_MinCrypK_initializer_executed": false,
+      "returned_status": "0xc0000034",
+      "callbacks_ready": false,
+      "modeled_OS_boundaries": [
+        "config",
+        "cleanup"
+      ]
+    },
+    {
+      "base": "0x8206f000",
+      "config_status": "0xc0000034",
+      "revocation_status": "0xc0000017",
+      "actual_native_phase2_executed": true,
+      "actual_native_MinCrypK_initializer_executed": false,
+      "returned_status": "0xc0000034",
+      "callbacks_ready": false,
+      "modeled_OS_boundaries": [
+        "config",
+        "cleanup"
+      ]
+    }
+  ],
+  "OS_dependencies_modeled_not_full_Windows": true,
+  "runtime_installation_validated": false
+}

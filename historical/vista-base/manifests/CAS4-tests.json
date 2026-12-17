@@ -1,0 +1,1736 @@
+{
+  "status": "pass",
+  "kernel_sha256": "40293e8a65f414a42ae3c38d72ceac1e02aea7c8db28fe2eddb7b29fe8458f45",
+  "cases": [
+    {
+      "base": "0x400000",
+      "operand": "esi",
+      "locked": true,
+      "offset": "0x0",
+      "AC": false,
+      "match": false,
+      "handled": true
+    },
+    {
+      "base": "0x400000",
+      "operand": "esi",
+      "locked": true,
+      "offset": "0x0",
+      "AC": false,
+      "match": true,
+      "handled": true
+    },
+    {
+      "base": "0x400000",
+      "operand": "esi",
+      "locked": true,
+      "offset": "0x0",
+      "AC": true,
+      "match": false,
+      "handled": true
+    },
+    {
+      "base": "0x400000",
+      "operand": "esi",
+      "locked": true,
+      "offset": "0x0",
+      "AC": true,
+      "match": true,
+      "handled": true
+    },
+    {
+      "base": "0x400000",
+      "operand": "esi",
+      "locked": true,
+      "offset": "0x4",
+      "AC": false,
+      "match": false,
+      "handled": true
+    },
+    {
+      "base": "0x400000",
+      "operand": "esi",
+      "locked": true,
+      "offset": "0x4",
+      "AC": false,
+      "match": true,
+      "handled": true
+    },
+    {
+      "base": "0x400000",
+      "operand": "esi",
+      "locked": true,
+      "offset": "0x4",
+      "AC": true,
+      "match": false,
+      "handled": false
+    },
+    {
+      "base": "0x400000",
+      "operand": "esi",
+      "locked": true,
+      "offset": "0x4",
+      "AC": true,
+      "match": true,
+      "handled": false
+    },
+    {
+      "base": "0x400000",
+      "operand": "esi",
+      "locked": true,
+      "offset": "0xffc",
+      "AC": false,
+      "match": false,
+      "handled": true
+    },
+    {
+      "base": "0x400000",
+      "operand": "esi",
+      "locked": true,
+      "offset": "0xffc",
+      "AC": false,
+      "match": true,
+      "handled": true
+    },
+    {
+      "base": "0x400000",
+      "operand": "esi",
+      "locked": true,
+      "offset": "0xffc",
+      "AC": true,
+      "match": false,
+      "handled": false
+    },
+    {
+      "base": "0x400000",
+      "operand": "esi",
+      "locked": true,
+      "offset": "0xffc",
+      "AC": true,
+      "match": true,
+      "handled": false
+    },
+    {
+      "base": "0x400000",
+      "operand": "esi",
+      "locked": true,
+      "offset": "0x1",
+      "AC": false,
+      "match": false,
+      "handled": false
+    },
+    {
+      "base": "0x400000",
+      "operand": "esi",
+      "locked": true,
+      "offset": "0x1",
+      "AC": false,
+      "match": true,
+      "handled": false
+    },
+    {
+      "base": "0x400000",
+      "operand": "esi",
+      "locked": true,
+      "offset": "0x1",
+      "AC": true,
+      "match": false,
+      "handled": false
+    },
+    {
+      "base": "0x400000",
+      "operand": "esi",
+      "locked": true,
+      "offset": "0x1",
+      "AC": true,
+      "match": true,
+      "handled": false
+    },
+    {
+      "base": "0x400000",
+      "operand": "esi",
+      "locked": false,
+      "offset": "0x0",
+      "AC": false,
+      "match": false,
+      "handled": true
+    },
+    {
+      "base": "0x400000",
+      "operand": "esi",
+      "locked": false,
+      "offset": "0x0",
+      "AC": false,
+      "match": true,
+      "handled": true
+    },
+    {
+      "base": "0x400000",
+      "operand": "esi",
+      "locked": false,
+      "offset": "0x0",
+      "AC": true,
+      "match": false,
+      "handled": true
+    },
+    {
+      "base": "0x400000",
+      "operand": "esi",
+      "locked": false,
+      "offset": "0x0",
+      "AC": true,
+      "match": true,
+      "handled": true
+    },
+    {
+      "base": "0x400000",
+      "operand": "esi",
+      "locked": false,
+      "offset": "0x4",
+      "AC": false,
+      "match": false,
+      "handled": true
+    },
+    {
+      "base": "0x400000",
+      "operand": "esi",
+      "locked": false,
+      "offset": "0x4",
+      "AC": false,
+      "match": true,
+      "handled": true
+    },
+    {
+      "base": "0x400000",
+      "operand": "esi",
+      "locked": false,
+      "offset": "0x4",
+      "AC": true,
+      "match": false,
+      "handled": false
+    },
+    {
+      "base": "0x400000",
+      "operand": "esi",
+      "locked": false,
+      "offset": "0x4",
+      "AC": true,
+      "match": true,
+      "handled": false
+    },
+    {
+      "base": "0x400000",
+      "operand": "esi",
+      "locked": false,
+      "offset": "0xffc",
+      "AC": false,
+      "match": false,
+      "handled": true
+    },
+    {
+      "base": "0x400000",
+      "operand": "esi",
+      "locked": false,
+      "offset": "0xffc",
+      "AC": false,
+      "match": true,
+      "handled": true
+    },
+    {
+      "base": "0x400000",
+      "operand": "esi",
+      "locked": false,
+      "offset": "0xffc",
+      "AC": true,
+      "match": false,
+      "handled": false
+    },
+    {
+      "base": "0x400000",
+      "operand": "esi",
+      "locked": false,
+      "offset": "0xffc",
+      "AC": true,
+      "match": true,
+      "handled": false
+    },
+    {
+      "base": "0x400000",
+      "operand": "esi",
+      "locked": false,
+      "offset": "0x1",
+      "AC": false,
+      "match": false,
+      "handled": false
+    },
+    {
+      "base": "0x400000",
+      "operand": "esi",
+      "locked": false,
+      "offset": "0x1",
+      "AC": false,
+      "match": true,
+      "handled": false
+    },
+    {
+      "base": "0x400000",
+      "operand": "esi",
+      "locked": false,
+      "offset": "0x1",
+      "AC": true,
+      "match": false,
+      "handled": false
+    },
+    {
+      "base": "0x400000",
+      "operand": "esi",
+      "locked": false,
+      "offset": "0x1",
+      "AC": true,
+      "match": true,
+      "handled": false
+    },
+    {
+      "base": "0x400000",
+      "operand": "edi",
+      "locked": true,
+      "offset": "0x0",
+      "AC": false,
+      "match": false,
+      "handled": true
+    },
+    {
+      "base": "0x400000",
+      "operand": "edi",
+      "locked": true,
+      "offset": "0x0",
+      "AC": false,
+      "match": true,
+      "handled": true
+    },
+    {
+      "base": "0x400000",
+      "operand": "edi",
+      "locked": true,
+      "offset": "0x0",
+      "AC": true,
+      "match": false,
+      "handled": true
+    },
+    {
+      "base": "0x400000",
+      "operand": "edi",
+      "locked": true,
+      "offset": "0x0",
+      "AC": true,
+      "match": true,
+      "handled": true
+    },
+    {
+      "base": "0x400000",
+      "operand": "edi",
+      "locked": true,
+      "offset": "0x4",
+      "AC": false,
+      "match": false,
+      "handled": true
+    },
+    {
+      "base": "0x400000",
+      "operand": "edi",
+      "locked": true,
+      "offset": "0x4",
+      "AC": false,
+      "match": true,
+      "handled": true
+    },
+    {
+      "base": "0x400000",
+      "operand": "edi",
+      "locked": true,
+      "offset": "0x4",
+      "AC": true,
+      "match": false,
+      "handled": false
+    },
+    {
+      "base": "0x400000",
+      "operand": "edi",
+      "locked": true,
+      "offset": "0x4",
+      "AC": true,
+      "match": true,
+      "handled": false
+    },
+    {
+      "base": "0x400000",
+      "operand": "edi",
+      "locked": true,
+      "offset": "0xffc",
+      "AC": false,
+      "match": false,
+      "handled": true
+    },
+    {
+      "base": "0x400000",
+      "operand": "edi",
+      "locked": true,
+      "offset": "0xffc",
+      "AC": false,
+      "match": true,
+      "handled": true
+    },
+    {
+      "base": "0x400000",
+      "operand": "edi",
+      "locked": true,
+      "offset": "0xffc",
+      "AC": true,
+      "match": false,
+      "handled": false
+    },
+    {
+      "base": "0x400000",
+      "operand": "edi",
+      "locked": true,
+      "offset": "0xffc",
+      "AC": true,
+      "match": true,
+      "handled": false
+    },
+    {
+      "base": "0x400000",
+      "operand": "edi",
+      "locked": true,
+      "offset": "0x1",
+      "AC": false,
+      "match": false,
+      "handled": false
+    },
+    {
+      "base": "0x400000",
+      "operand": "edi",
+      "locked": true,
+      "offset": "0x1",
+      "AC": false,
+      "match": true,
+      "handled": false
+    },
+    {
+      "base": "0x400000",
+      "operand": "edi",
+      "locked": true,
+      "offset": "0x1",
+      "AC": true,
+      "match": false,
+      "handled": false
+    },
+    {
+      "base": "0x400000",
+      "operand": "edi",
+      "locked": true,
+      "offset": "0x1",
+      "AC": true,
+      "match": true,
+      "handled": false
+    },
+    {
+      "base": "0x400000",
+      "operand": "edi",
+      "locked": false,
+      "offset": "0x0",
+      "AC": false,
+      "match": false,
+      "handled": true
+    },
+    {
+      "base": "0x400000",
+      "operand": "edi",
+      "locked": false,
+      "offset": "0x0",
+      "AC": false,
+      "match": true,
+      "handled": true
+    },
+    {
+      "base": "0x400000",
+      "operand": "edi",
+      "locked": false,
+      "offset": "0x0",
+      "AC": true,
+      "match": false,
+      "handled": true
+    },
+    {
+      "base": "0x400000",
+      "operand": "edi",
+      "locked": false,
+      "offset": "0x0",
+      "AC": true,
+      "match": true,
+      "handled": true
+    },
+    {
+      "base": "0x400000",
+      "operand": "edi",
+      "locked": false,
+      "offset": "0x4",
+      "AC": false,
+      "match": false,
+      "handled": true
+    },
+    {
+      "base": "0x400000",
+      "operand": "edi",
+      "locked": false,
+      "offset": "0x4",
+      "AC": false,
+      "match": true,
+      "handled": true
+    },
+    {
+      "base": "0x400000",
+      "operand": "edi",
+      "locked": false,
+      "offset": "0x4",
+      "AC": true,
+      "match": false,
+      "handled": false
+    },
+    {
+      "base": "0x400000",
+      "operand": "edi",
+      "locked": false,
+      "offset": "0x4",
+      "AC": true,
+      "match": true,
+      "handled": false
+    },
+    {
+      "base": "0x400000",
+      "operand": "edi",
+      "locked": false,
+      "offset": "0xffc",
+      "AC": false,
+      "match": false,
+      "handled": true
+    },
+    {
+      "base": "0x400000",
+      "operand": "edi",
+      "locked": false,
+      "offset": "0xffc",
+      "AC": false,
+      "match": true,
+      "handled": true
+    },
+    {
+      "base": "0x400000",
+      "operand": "edi",
+      "locked": false,
+      "offset": "0xffc",
+      "AC": true,
+      "match": false,
+      "handled": false
+    },
+    {
+      "base": "0x400000",
+      "operand": "edi",
+      "locked": false,
+      "offset": "0xffc",
+      "AC": true,
+      "match": true,
+      "handled": false
+    },
+    {
+      "base": "0x400000",
+      "operand": "edi",
+      "locked": false,
+      "offset": "0x1",
+      "AC": false,
+      "match": false,
+      "handled": false
+    },
+    {
+      "base": "0x400000",
+      "operand": "edi",
+      "locked": false,
+      "offset": "0x1",
+      "AC": false,
+      "match": true,
+      "handled": false
+    },
+    {
+      "base": "0x400000",
+      "operand": "edi",
+      "locked": false,
+      "offset": "0x1",
+      "AC": true,
+      "match": false,
+      "handled": false
+    },
+    {
+      "base": "0x400000",
+      "operand": "edi",
+      "locked": false,
+      "offset": "0x1",
+      "AC": true,
+      "match": true,
+      "handled": false
+    },
+    {
+      "base": "0x400000",
+      "operand": "ebp",
+      "locked": true,
+      "offset": "0x0",
+      "AC": false,
+      "match": false,
+      "handled": true
+    },
+    {
+      "base": "0x400000",
+      "operand": "ebp",
+      "locked": true,
+      "offset": "0x0",
+      "AC": false,
+      "match": true,
+      "handled": true
+    },
+    {
+      "base": "0x400000",
+      "operand": "ebp",
+      "locked": true,
+      "offset": "0x0",
+      "AC": true,
+      "match": false,
+      "handled": true
+    },
+    {
+      "base": "0x400000",
+      "operand": "ebp",
+      "locked": true,
+      "offset": "0x0",
+      "AC": true,
+      "match": true,
+      "handled": true
+    },
+    {
+      "base": "0x400000",
+      "operand": "ebp",
+      "locked": true,
+      "offset": "0x4",
+      "AC": false,
+      "match": false,
+      "handled": true
+    },
+    {
+      "base": "0x400000",
+      "operand": "ebp",
+      "locked": true,
+      "offset": "0x4",
+      "AC": false,
+      "match": true,
+      "handled": true
+    },
+    {
+      "base": "0x400000",
+      "operand": "ebp",
+      "locked": true,
+      "offset": "0x4",
+      "AC": true,
+      "match": false,
+      "handled": false
+    },
+    {
+      "base": "0x400000",
+      "operand": "ebp",
+      "locked": true,
+      "offset": "0x4",
+      "AC": true,
+      "match": true,
+      "handled": false
+    },
+    {
+      "base": "0x400000",
+      "operand": "ebp",
+      "locked": true,
+      "offset": "0xffc",
+      "AC": false,
+      "match": false,
+      "handled": true
+    },
+    {
+      "base": "0x400000",
+      "operand": "ebp",
+      "locked": true,
+      "offset": "0xffc",
+      "AC": false,
+      "match": true,
+      "handled": true
+    },
+    {
+      "base": "0x400000",
+      "operand": "ebp",
+      "locked": true,
+      "offset": "0xffc",
+      "AC": true,
+      "match": false,
+      "handled": false
+    },
+    {
+      "base": "0x400000",
+      "operand": "ebp",
+      "locked": true,
+      "offset": "0xffc",
+      "AC": true,
+      "match": true,
+      "handled": false
+    },
+    {
+      "base": "0x400000",
+      "operand": "ebp",
+      "locked": true,
+      "offset": "0x1",
+      "AC": false,
+      "match": false,
+      "handled": false
+    },
+    {
+      "base": "0x400000",
+      "operand": "ebp",
+      "locked": true,
+      "offset": "0x1",
+      "AC": false,
+      "match": true,
+      "handled": false
+    },
+    {
+      "base": "0x400000",
+      "operand": "ebp",
+      "locked": true,
+      "offset": "0x1",
+      "AC": true,
+      "match": false,
+      "handled": false
+    },
+    {
+      "base": "0x400000",
+      "operand": "ebp",
+      "locked": true,
+      "offset": "0x1",
+      "AC": true,
+      "match": true,
+      "handled": false
+    },
+    {
+      "base": "0x400000",
+      "operand": "ebp",
+      "locked": false,
+      "offset": "0x0",
+      "AC": false,
+      "match": false,
+      "handled": true
+    },
+    {
+      "base": "0x400000",
+      "operand": "ebp",
+      "locked": false,
+      "offset": "0x0",
+      "AC": false,
+      "match": true,
+      "handled": true
+    },
+    {
+      "base": "0x400000",
+      "operand": "ebp",
+      "locked": false,
+      "offset": "0x0",
+      "AC": true,
+      "match": false,
+      "handled": true
+    },
+    {
+      "base": "0x400000",
+      "operand": "ebp",
+      "locked": false,
+      "offset": "0x0",
+      "AC": true,
+      "match": true,
+      "handled": true
+    },
+    {
+      "base": "0x400000",
+      "operand": "ebp",
+      "locked": false,
+      "offset": "0x4",
+      "AC": false,
+      "match": false,
+      "handled": true
+    },
+    {
+      "base": "0x400000",
+      "operand": "ebp",
+      "locked": false,
+      "offset": "0x4",
+      "AC": false,
+      "match": true,
+      "handled": true
+    },
+    {
+      "base": "0x400000",
+      "operand": "ebp",
+      "locked": false,
+      "offset": "0x4",
+      "AC": true,
+      "match": false,
+      "handled": false
+    },
+    {
+      "base": "0x400000",
+      "operand": "ebp",
+      "locked": false,
+      "offset": "0x4",
+      "AC": true,
+      "match": true,
+      "handled": false
+    },
+    {
+      "base": "0x400000",
+      "operand": "ebp",
+      "locked": false,
+      "offset": "0xffc",
+      "AC": false,
+      "match": false,
+      "handled": true
+    },
+    {
+      "base": "0x400000",
+      "operand": "ebp",
+      "locked": false,
+      "offset": "0xffc",
+      "AC": false,
+      "match": true,
+      "handled": true
+    },
+    {
+      "base": "0x400000",
+      "operand": "ebp",
+      "locked": false,
+      "offset": "0xffc",
+      "AC": true,
+      "match": false,
+      "handled": false
+    },
+    {
+      "base": "0x400000",
+      "operand": "ebp",
+      "locked": false,
+      "offset": "0xffc",
+      "AC": true,
+      "match": true,
+      "handled": false
+    },
+    {
+      "base": "0x400000",
+      "operand": "ebp",
+      "locked": false,
+      "offset": "0x1",
+      "AC": false,
+      "match": false,
+      "handled": false
+    },
+    {
+      "base": "0x400000",
+      "operand": "ebp",
+      "locked": false,
+      "offset": "0x1",
+      "AC": false,
+      "match": true,
+      "handled": false
+    },
+    {
+      "base": "0x400000",
+      "operand": "ebp",
+      "locked": false,
+      "offset": "0x1",
+      "AC": true,
+      "match": false,
+      "handled": false
+    },
+    {
+      "base": "0x400000",
+      "operand": "ebp",
+      "locked": false,
+      "offset": "0x1",
+      "AC": true,
+      "match": true,
+      "handled": false
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "esi",
+      "locked": true,
+      "offset": "0x0",
+      "AC": false,
+      "match": false,
+      "handled": true
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "esi",
+      "locked": true,
+      "offset": "0x0",
+      "AC": false,
+      "match": true,
+      "handled": true
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "esi",
+      "locked": true,
+      "offset": "0x0",
+      "AC": true,
+      "match": false,
+      "handled": true
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "esi",
+      "locked": true,
+      "offset": "0x0",
+      "AC": true,
+      "match": true,
+      "handled": true
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "esi",
+      "locked": true,
+      "offset": "0x4",
+      "AC": false,
+      "match": false,
+      "handled": true
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "esi",
+      "locked": true,
+      "offset": "0x4",
+      "AC": false,
+      "match": true,
+      "handled": true
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "esi",
+      "locked": true,
+      "offset": "0x4",
+      "AC": true,
+      "match": false,
+      "handled": false
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "esi",
+      "locked": true,
+      "offset": "0x4",
+      "AC": true,
+      "match": true,
+      "handled": false
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "esi",
+      "locked": true,
+      "offset": "0xffc",
+      "AC": false,
+      "match": false,
+      "handled": true
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "esi",
+      "locked": true,
+      "offset": "0xffc",
+      "AC": false,
+      "match": true,
+      "handled": true
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "esi",
+      "locked": true,
+      "offset": "0xffc",
+      "AC": true,
+      "match": false,
+      "handled": false
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "esi",
+      "locked": true,
+      "offset": "0xffc",
+      "AC": true,
+      "match": true,
+      "handled": false
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "esi",
+      "locked": true,
+      "offset": "0x1",
+      "AC": false,
+      "match": false,
+      "handled": false
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "esi",
+      "locked": true,
+      "offset": "0x1",
+      "AC": false,
+      "match": true,
+      "handled": false
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "esi",
+      "locked": true,
+      "offset": "0x1",
+      "AC": true,
+      "match": false,
+      "handled": false
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "esi",
+      "locked": true,
+      "offset": "0x1",
+      "AC": true,
+      "match": true,
+      "handled": false
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "esi",
+      "locked": false,
+      "offset": "0x0",
+      "AC": false,
+      "match": false,
+      "handled": true
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "esi",
+      "locked": false,
+      "offset": "0x0",
+      "AC": false,
+      "match": true,
+      "handled": true
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "esi",
+      "locked": false,
+      "offset": "0x0",
+      "AC": true,
+      "match": false,
+      "handled": true
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "esi",
+      "locked": false,
+      "offset": "0x0",
+      "AC": true,
+      "match": true,
+      "handled": true
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "esi",
+      "locked": false,
+      "offset": "0x4",
+      "AC": false,
+      "match": false,
+      "handled": true
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "esi",
+      "locked": false,
+      "offset": "0x4",
+      "AC": false,
+      "match": true,
+      "handled": true
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "esi",
+      "locked": false,
+      "offset": "0x4",
+      "AC": true,
+      "match": false,
+      "handled": false
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "esi",
+      "locked": false,
+      "offset": "0x4",
+      "AC": true,
+      "match": true,
+      "handled": false
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "esi",
+      "locked": false,
+      "offset": "0xffc",
+      "AC": false,
+      "match": false,
+      "handled": true
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "esi",
+      "locked": false,
+      "offset": "0xffc",
+      "AC": false,
+      "match": true,
+      "handled": true
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "esi",
+      "locked": false,
+      "offset": "0xffc",
+      "AC": true,
+      "match": false,
+      "handled": false
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "esi",
+      "locked": false,
+      "offset": "0xffc",
+      "AC": true,
+      "match": true,
+      "handled": false
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "esi",
+      "locked": false,
+      "offset": "0x1",
+      "AC": false,
+      "match": false,
+      "handled": false
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "esi",
+      "locked": false,
+      "offset": "0x1",
+      "AC": false,
+      "match": true,
+      "handled": false
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "esi",
+      "locked": false,
+      "offset": "0x1",
+      "AC": true,
+      "match": false,
+      "handled": false
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "esi",
+      "locked": false,
+      "offset": "0x1",
+      "AC": true,
+      "match": true,
+      "handled": false
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "edi",
+      "locked": true,
+      "offset": "0x0",
+      "AC": false,
+      "match": false,
+      "handled": true
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "edi",
+      "locked": true,
+      "offset": "0x0",
+      "AC": false,
+      "match": true,
+      "handled": true
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "edi",
+      "locked": true,
+      "offset": "0x0",
+      "AC": true,
+      "match": false,
+      "handled": true
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "edi",
+      "locked": true,
+      "offset": "0x0",
+      "AC": true,
+      "match": true,
+      "handled": true
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "edi",
+      "locked": true,
+      "offset": "0x4",
+      "AC": false,
+      "match": false,
+      "handled": true
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "edi",
+      "locked": true,
+      "offset": "0x4",
+      "AC": false,
+      "match": true,
+      "handled": true
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "edi",
+      "locked": true,
+      "offset": "0x4",
+      "AC": true,
+      "match": false,
+      "handled": false
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "edi",
+      "locked": true,
+      "offset": "0x4",
+      "AC": true,
+      "match": true,
+      "handled": false
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "edi",
+      "locked": true,
+      "offset": "0xffc",
+      "AC": false,
+      "match": false,
+      "handled": true
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "edi",
+      "locked": true,
+      "offset": "0xffc",
+      "AC": false,
+      "match": true,
+      "handled": true
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "edi",
+      "locked": true,
+      "offset": "0xffc",
+      "AC": true,
+      "match": false,
+      "handled": false
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "edi",
+      "locked": true,
+      "offset": "0xffc",
+      "AC": true,
+      "match": true,
+      "handled": false
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "edi",
+      "locked": true,
+      "offset": "0x1",
+      "AC": false,
+      "match": false,
+      "handled": false
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "edi",
+      "locked": true,
+      "offset": "0x1",
+      "AC": false,
+      "match": true,
+      "handled": false
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "edi",
+      "locked": true,
+      "offset": "0x1",
+      "AC": true,
+      "match": false,
+      "handled": false
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "edi",
+      "locked": true,
+      "offset": "0x1",
+      "AC": true,
+      "match": true,
+      "handled": false
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "edi",
+      "locked": false,
+      "offset": "0x0",
+      "AC": false,
+      "match": false,
+      "handled": true
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "edi",
+      "locked": false,
+      "offset": "0x0",
+      "AC": false,
+      "match": true,
+      "handled": true
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "edi",
+      "locked": false,
+      "offset": "0x0",
+      "AC": true,
+      "match": false,
+      "handled": true
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "edi",
+      "locked": false,
+      "offset": "0x0",
+      "AC": true,
+      "match": true,
+      "handled": true
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "edi",
+      "locked": false,
+      "offset": "0x4",
+      "AC": false,
+      "match": false,
+      "handled": true
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "edi",
+      "locked": false,
+      "offset": "0x4",
+      "AC": false,
+      "match": true,
+      "handled": true
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "edi",
+      "locked": false,
+      "offset": "0x4",
+      "AC": true,
+      "match": false,
+      "handled": false
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "edi",
+      "locked": false,
+      "offset": "0x4",
+      "AC": true,
+      "match": true,
+      "handled": false
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "edi",
+      "locked": false,
+      "offset": "0xffc",
+      "AC": false,
+      "match": false,
+      "handled": true
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "edi",
+      "locked": false,
+      "offset": "0xffc",
+      "AC": false,
+      "match": true,
+      "handled": true
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "edi",
+      "locked": false,
+      "offset": "0xffc",
+      "AC": true,
+      "match": false,
+      "handled": false
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "edi",
+      "locked": false,
+      "offset": "0xffc",
+      "AC": true,
+      "match": true,
+      "handled": false
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "edi",
+      "locked": false,
+      "offset": "0x1",
+      "AC": false,
+      "match": false,
+      "handled": false
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "edi",
+      "locked": false,
+      "offset": "0x1",
+      "AC": false,
+      "match": true,
+      "handled": false
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "edi",
+      "locked": false,
+      "offset": "0x1",
+      "AC": true,
+      "match": false,
+      "handled": false
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "edi",
+      "locked": false,
+      "offset": "0x1",
+      "AC": true,
+      "match": true,
+      "handled": false
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "ebp",
+      "locked": true,
+      "offset": "0x0",
+      "AC": false,
+      "match": false,
+      "handled": true
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "ebp",
+      "locked": true,
+      "offset": "0x0",
+      "AC": false,
+      "match": true,
+      "handled": true
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "ebp",
+      "locked": true,
+      "offset": "0x0",
+      "AC": true,
+      "match": false,
+      "handled": true
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "ebp",
+      "locked": true,
+      "offset": "0x0",
+      "AC": true,
+      "match": true,
+      "handled": true
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "ebp",
+      "locked": true,
+      "offset": "0x4",
+      "AC": false,
+      "match": false,
+      "handled": true
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "ebp",
+      "locked": true,
+      "offset": "0x4",
+      "AC": false,
+      "match": true,
+      "handled": true
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "ebp",
+      "locked": true,
+      "offset": "0x4",
+      "AC": true,
+      "match": false,
+      "handled": false
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "ebp",
+      "locked": true,
+      "offset": "0x4",
+      "AC": true,
+      "match": true,
+      "handled": false
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "ebp",
+      "locked": true,
+      "offset": "0xffc",
+      "AC": false,
+      "match": false,
+      "handled": true
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "ebp",
+      "locked": true,
+      "offset": "0xffc",
+      "AC": false,
+      "match": true,
+      "handled": true
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "ebp",
+      "locked": true,
+      "offset": "0xffc",
+      "AC": true,
+      "match": false,
+      "handled": false
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "ebp",
+      "locked": true,
+      "offset": "0xffc",
+      "AC": true,
+      "match": true,
+      "handled": false
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "ebp",
+      "locked": true,
+      "offset": "0x1",
+      "AC": false,
+      "match": false,
+      "handled": false
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "ebp",
+      "locked": true,
+      "offset": "0x1",
+      "AC": false,
+      "match": true,
+      "handled": false
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "ebp",
+      "locked": true,
+      "offset": "0x1",
+      "AC": true,
+      "match": false,
+      "handled": false
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "ebp",
+      "locked": true,
+      "offset": "0x1",
+      "AC": true,
+      "match": true,
+      "handled": false
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "ebp",
+      "locked": false,
+      "offset": "0x0",
+      "AC": false,
+      "match": false,
+      "handled": true
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "ebp",
+      "locked": false,
+      "offset": "0x0",
+      "AC": false,
+      "match": true,
+      "handled": true
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "ebp",
+      "locked": false,
+      "offset": "0x0",
+      "AC": true,
+      "match": false,
+      "handled": true
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "ebp",
+      "locked": false,
+      "offset": "0x0",
+      "AC": true,
+      "match": true,
+      "handled": true
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "ebp",
+      "locked": false,
+      "offset": "0x4",
+      "AC": false,
+      "match": false,
+      "handled": true
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "ebp",
+      "locked": false,
+      "offset": "0x4",
+      "AC": false,
+      "match": true,
+      "handled": true
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "ebp",
+      "locked": false,
+      "offset": "0x4",
+      "AC": true,
+      "match": false,
+      "handled": false
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "ebp",
+      "locked": false,
+      "offset": "0x4",
+      "AC": true,
+      "match": true,
+      "handled": false
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "ebp",
+      "locked": false,
+      "offset": "0xffc",
+      "AC": false,
+      "match": false,
+      "handled": true
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "ebp",
+      "locked": false,
+      "offset": "0xffc",
+      "AC": false,
+      "match": true,
+      "handled": true
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "ebp",
+      "locked": false,
+      "offset": "0xffc",
+      "AC": true,
+      "match": false,
+      "handled": false
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "ebp",
+      "locked": false,
+      "offset": "0xffc",
+      "AC": true,
+      "match": true,
+      "handled": false
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "ebp",
+      "locked": false,
+      "offset": "0x1",
+      "AC": false,
+      "match": false,
+      "handled": false
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "ebp",
+      "locked": false,
+      "offset": "0x1",
+      "AC": false,
+      "match": true,
+      "handled": false
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "ebp",
+      "locked": false,
+      "offset": "0x1",
+      "AC": true,
+      "match": false,
+      "handled": false
+    },
+    {
+      "base": "0x804d7000",
+      "operand": "ebp",
+      "locked": false,
+      "offset": "0x1",
+      "AC": true,
+      "match": true,
+      "handled": false
+    }
+  ],
+  "Vista_MDL_SEH_machine_code_executed": true,
+  "memory_apis_modeled": true
+}

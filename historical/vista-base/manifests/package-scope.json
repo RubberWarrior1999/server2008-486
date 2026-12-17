@@ -1,0 +1,12 @@
+{
+  "documentation": "README.md only; earlier narrative merged rather than copied",
+  "source_scripts": 336,
+  "byte_records": 737,
+  "direct_driver_sites": 180,
+  "Windows_ISO_WIM_EXE_DLL_SYS_included": false,
+  "private_guest_disks_RAM_hives_credentials_included": false,
+  "portable_reconstruction_uses_final_pinned_payloads": true,
+  "full_stock_ISO_to_patch_pipeline_portable": false,
+  "portable_reconstruction_uses_frozen_source_directory": true,
+  "previous_ISO_required": false
+}

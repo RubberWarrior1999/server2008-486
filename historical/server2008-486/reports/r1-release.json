@@ -1,0 +1,32 @@
+{
+  "status": "ISO_created_verified",
+  "ISO": "C:\\Users\\user\\Downloads\\Windows-Server-2008-SP2-x86-Enterprise-486-Pentium-ACPI-r1.iso",
+  "sha256": "a4b1df962ca18e11197bdfff6ff3654f3c6f405cb774255ae56f84b4d86c3ee9",
+  "bytes": 3475226624,
+  "Enterprise_Full": true,
+  "CPU_profiles": [
+    "486",
+    "native"
+  ],
+  "CPU_selector_tests": 18,
+  "direct_driver_count": 14,
+  "direct_driver_sites": 150,
+  "direct_driver_tests": 518,
+  "complete_ISO_reproduction_verified": true,
+  "helper": {
+    "source": "C:\\Users\\user\\Downloads\\Server2008-486-swap-256MB.img",
+    "bytes": 268435456,
+    "sha256": "8030abd6a21df66512a7a889a9c5173e9c87992ef73c399631adc88fb2872df4"
+  },
+  "documentation": "C:\\Users\\user\\Downloads\\server2008-486\\REVISION-R1.md",
+  "boot_validated": true,
+  "clean_installation_validated": false,
+  "boot_validated_scope": "DX2 without CPUID and P24T with interpreter reached WinPE Setup language GUI; P24T dynarec control failed",
+  "boot_results": {
+    "dx2": "WinPE_Setup_language_page_reached",
+    "p24t": "LSASS_access_violation_Setup_waiting",
+    "p24t-interpreter": "WinPE_Setup_language_page_reached"
+  },
+  "boot_validation_report": "r1-boot-validation.json",
+  "all_CPU_profiles_validated": true
+}

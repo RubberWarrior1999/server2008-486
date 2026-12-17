@@ -1,0 +1,9 @@
+{
+  "status": "pass",
+  "ISO": "C:\\Users\\user\\Downloads\\server2008-486\\dynarec-investigation\\media-fix\\Server2008-native-source-test.iso",
+  "sha256": "bc2add6dcfc5c461eb62cd9fc6dbac1f7d2bbd84fc5c87bd389649713c69a27c",
+  "bytes": 3475220480,
+  "only_ISO_payload_changed": "/NATIVEX/boot.wim",
+  "verified_files": 795,
+  "experimental": true
+}

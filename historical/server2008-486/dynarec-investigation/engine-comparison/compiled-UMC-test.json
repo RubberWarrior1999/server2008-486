@@ -1,0 +1,33 @@
+{
+  "status": "pass",
+  "executable": "C:\\Users\\user\\Downloads\\server2008-486\\dynarec-investigation\\engine-comparison\\build-legacy-fixed\\src\\86Box.exe",
+  "sha256": "0d2b78eca5bde637655d8b326f1a176d3d8590023c68f08dc30c7f9b2bcd68df",
+  "reset_rva": "0x3201f0",
+  "stubbed_helper_rvas": [
+    "0x320110",
+    "0x4147b0",
+    "0x73ea80",
+    "0x745650"
+  ],
+  "scope": "Actual compiled reset register initialization; helper device side effects are stubbed",
+  "rows": [
+    {
+      "chipset": "BF",
+      "PCI_HeaderType": "0x80",
+      "PCI_IDE_ProgIF": "0x0",
+      "stack_and_nonvolatile_registers_preserved": true
+    },
+    {
+      "chipset": "AF",
+      "PCI_HeaderType": "0x0",
+      "PCI_IDE_ProgIF": "0x8f",
+      "stack_and_nonvolatile_registers_preserved": true
+    },
+    {
+      "chipset": "F",
+      "PCI_HeaderType": "0x0",
+      "PCI_IDE_ProgIF": "0x0",
+      "stack_and_nonvolatile_registers_preserved": true
+    }
+  ]
+}

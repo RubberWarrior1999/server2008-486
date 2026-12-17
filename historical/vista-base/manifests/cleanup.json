@@ -1,0 +1,18 @@
+{
+  "utc": "2026-12-01T14:55:26.842555+00:00",
+  "status": "pass",
+  "obsolete_OS_test_disks_deleted": 6,
+  "obsolete_ACPI_test_HDDs_deleted": 3,
+  "old_and_duplicate_ISOs_deleted": 17,
+  "temporary_validation_ISOs_removed": 2,
+  "obsolete_existing_bytes_removed": 187776319488.0,
+  "obsolete_existing_GiB_removed": 174.88,
+  "protected_final_disk_identical": true,
+  "protected_final_ISO_identical": true,
+  "retained_ISO_filename": "Windows-Vista-SP2-x86-486-Pentium-ACPI-r14-rc2-cpu-auto.iso",
+  "retained_ISO_sha256": "381fdcbe044170523b3fa0eb3fa1612f32e775703f7c97df6244c24f8fa44721",
+  "previous_ISO_required_for_portable_reproduction": false,
+  "frozen_source_files": 725,
+  "final_VM_DVD_updated": true,
+  "historical_logs_hashes_offsets_scripts_kept": true
+}

@@ -1,0 +1,15 @@
+{
+  "archive": "C:\\Users\\user\\Downloads\\86box-ezra-local\\86box-v6.0-source.tar.gz",
+  "archive_sha256": "9c3c52b8587dac6adbfeab566d9543d37fec554ef00c147e39deebc418fab07c",
+  "source": "C:\\Users\\user\\Downloads\\server2008-486\\dynarec-investigation\\engine-comparison\\86Box-6.0",
+  "UMC_BF_only_reset_changes": {
+    "pci_conf_sb[0][0x0e]": "0x80",
+    "pci_conf_sb[1][0x09]": "0x00"
+  },
+  "compiler_compatibility_changes": [
+    "Rename file-local 808x access() helper and its calls to i808x_bus_access; avoids new MinGW CRT access() declaration collision, no semantic change",
+    "Link SetupAPI and WinMM explicitly with RTMIDI disabled"
+  ],
+  "engine": "6.0 release source; actual NEW_DYNAREC choice recorded per executable",
+  "source_projects_not_modified": true
+}

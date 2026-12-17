@@ -1,0 +1,22 @@
+{
+  "utc": "2026-12-01T21:14:30.350272+00:00",
+  "pid": 28200,
+  "engine": "interpreter",
+  "read_only": true,
+  "status": "pass",
+  "observations": [
+    {
+      "RAM_base": "0x2003c790000",
+      "status_code": 1,
+      "completed_products": 16384,
+      "failed_case": 0,
+      "failed_word_offset": 0,
+      "actual": "0x0",
+      "expected": "0x0",
+      "start_TSC": 1203392692,
+      "end_TSC": 1214699228,
+      "emulated_cycles": 11306536
+    }
+  ],
+  "suite": "arithmetic-timing"
+}

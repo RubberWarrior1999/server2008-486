@@ -1,0 +1,85 @@
+{
+  "status": "both_corrected_dynarecs_pass_Next_and_disk_selection_interpreter_second_stage_boot",
+  "utc": "2026-12-01T19:35:23.900031+00:00",
+  "ISO_sha256": "bc2add6dcfc5c461eb62cd9fc6dbac1f7d2bbd84fc5c87bd389649713c69a27c",
+  "host_executable_sha256": "0d2b78eca5bde637655d8b326f1a176d3d8590023c68f08dc30c7f9b2bcd68df",
+  "CPU": "Pentium OverDrive P24T 83MHz, dynarec enabled",
+  "LSASS": {
+    "pid": 468,
+    "active_threads": 10,
+    "ExitStatus": "0x103",
+    "LastThreadExitStatus": "0x0"
+  },
+  "bugcheck_data": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "setup_native_installfrom": true,
+  "auxiliary_pagefile_created": true,
+  "native_loaded_profile_report": "../r1/boot-tests/p24t-legacyfix-sourcefix/profile-verification-summary.json",
+  "atomic_regression_cases": 11,
+  "portable_runtime_probe": "pass",
+  "DX2_disk_selection": "Observed 0 MB unallocated entry and 255 MB auxiliary partition; no OS target attached",
+  "P24T_interpreter_Next": "Passed disk selection; user started installation; observed Expanding files (0%)",
+  "P24T_corrected_dynarec_Next": "Passed product-key validation, EULA and disk selection; user started installation",
+  "full_installation_validated": false,
+  "diagnostic_guest_kernel_in_candidate_ISO": false,
+  "interpreter_installation": {
+    "started_by_user": true,
+    "destination_disk_bytes": 21474754560,
+    "destination_partition_offset": "0x100000",
+    "WinPE_destination_drive": "E:",
+    "WIMApplyImage_called": true,
+    "auxiliary_disk_separate": true,
+    "installation_completed": false,
+    "first_stage_completed": true,
+    "first_reboot_completed": true,
+    "observed_stage": "Second-stage boot: Please wait while Windows sets up your computer",
+    "observation_source": "User report and direct screenshot",
+    "screenshot": "../r1/boot-tests/p24t-sourcefix-interpreter/Setup-second-stage-boot.png"
+  },
+  "P24T_corrected_dynarec_language_page_observed": true,
+  "language_page_capture": "../r1/boot-tests/p24t-legacyfix-sourcefix/Setup-language.png",
+  "updated_utc": "2026-12-01T23:53:03.639429+00:00",
+  "corrected_dynarec_source_detection": {
+    "install_source": "D:\\Sources",
+    "early_F6_UI": "Hide",
+    "detected_disks_bytes": [
+      21474754560,
+      268435456
+    ]
+  },
+  "arithmetic_regression": "Both interpreter and corrected legacy pass 16384 unsigned 128x128-bit products with Python oracle",
+  "alternative_new_engine": {
+    "sha256": "de916e99ffb43745a73bc2e0bd26f2131442d8ae8cea5b37d93cbadd6318aa3e",
+    "CMPXCHG8B_16_32_tests": "pass",
+    "compiled_UMC_test": "pass",
+    "trial": "p24t-newumc-sourcefix",
+    "Windows_validation": "boot comparison started"
+  },
+  "corrected_dynarec_product_key_validated": true,
+  "corrected_dynarec_next_page": "Disk selection",
+  "dynarec_trials": {
+    "p24t-legacyfix-sourcefix": {
+      "ISO_sha256": "bc2add6dcfc5c461eb62cd9fc6dbac1f7d2bbd84fc5c87bd389649713c69a27c",
+      "host_sha256": "0d2b78eca5bde637655d8b326f1a176d3d8590023c68f08dc30c7f9b2bcd68df",
+      "product_key_validated": true,
+      "EULA_passed": true,
+      "disk_selection_passed": true,
+      "installation_started_by_user": true,
+      "evidence_log": "../r1/boot-tests/p24t-legacyfix-sourcefix/resident-setup-logs.json"
+    },
+    "p24t-newumc-sourcefix": {
+      "ISO_sha256": "bc2add6dcfc5c461eb62cd9fc6dbac1f7d2bbd84fc5c87bd389649713c69a27c",
+      "host_sha256": "de916e99ffb43745a73bc2e0bd26f2131442d8ae8cea5b37d93cbadd6318aa3e",
+      "product_key_validated": true,
+      "EULA_passed": true,
+      "disk_selection_passed": true,
+      "installation_started_by_user": true,
+      "evidence_log": "../r1/boot-tests/p24t-newumc-sourcefix/resident-setup-logs.json"
+    }
+  }
+}

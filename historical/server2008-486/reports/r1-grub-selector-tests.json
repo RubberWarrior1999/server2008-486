@@ -1,0 +1,151 @@
+{
+  "status": "pass",
+  "real_GRUB_044_checkrange_parser_executed": true,
+  "cases": [
+    {
+      "cpuid": false,
+      "signature": "0x0",
+      "vendor": "GenuineIntel",
+      "range": "2:6 checktype",
+      "matched": false,
+      "route": 1
+    },
+    {
+      "cpuid": false,
+      "signature": "0x0",
+      "vendor": "GenuineIntel",
+      "range": "1 checktype",
+      "matched": true,
+      "route": 1
+    },
+    {
+      "cpuid": true,
+      "signature": "0x421",
+      "vendor": "GenuineIntel",
+      "range": "2:6 checktype",
+      "matched": false,
+      "route": 1
+    },
+    {
+      "cpuid": true,
+      "signature": "0x421",
+      "vendor": "GenuineIntel",
+      "range": "1 checktype",
+      "matched": true,
+      "route": 1
+    },
+    {
+      "cpuid": true,
+      "signature": "0x513",
+      "vendor": "GenuineIntel",
+      "range": "2:6 checktype",
+      "matched": true,
+      "route": 4
+    },
+    {
+      "cpuid": true,
+      "signature": "0x513",
+      "vendor": "GenuineIntel",
+      "range": "1 checktype",
+      "matched": false,
+      "route": 4
+    },
+    {
+      "cpuid": true,
+      "signature": "0x526",
+      "vendor": "GenuineIntel",
+      "range": "2:6 checktype",
+      "matched": true,
+      "route": 5
+    },
+    {
+      "cpuid": true,
+      "signature": "0x526",
+      "vendor": "GenuineIntel",
+      "range": "1 checktype",
+      "matched": false,
+      "route": 5
+    },
+    {
+      "cpuid": true,
+      "signature": "0x1531",
+      "vendor": "GenuineIntel",
+      "range": "2:6 checktype",
+      "matched": true,
+      "route": 3
+    },
+    {
+      "cpuid": true,
+      "signature": "0x1531",
+      "vendor": "GenuineIntel",
+      "range": "1 checktype",
+      "matched": false,
+      "route": 3
+    },
+    {
+      "cpuid": true,
+      "signature": "0x1532",
+      "vendor": "GenuineIntel",
+      "range": "2:6 checktype",
+      "matched": true,
+      "route": 3
+    },
+    {
+      "cpuid": true,
+      "signature": "0x1532",
+      "vendor": "GenuineIntel",
+      "range": "1 checktype",
+      "matched": false,
+      "route": 3
+    },
+    {
+      "cpuid": true,
+      "signature": "0x153f",
+      "vendor": "GenuineIntel",
+      "range": "2:6 checktype",
+      "matched": true,
+      "route": 3
+    },
+    {
+      "cpuid": true,
+      "signature": "0x153f",
+      "vendor": "GenuineIntel",
+      "range": "1 checktype",
+      "matched": false,
+      "route": 3
+    },
+    {
+      "cpuid": true,
+      "signature": "0x530",
+      "vendor": "AuthenticAMD",
+      "range": "2:6 checktype",
+      "matched": true,
+      "route": 2
+    },
+    {
+      "cpuid": true,
+      "signature": "0x530",
+      "vendor": "AuthenticAMD",
+      "range": "1 checktype",
+      "matched": false,
+      "route": 2
+    },
+    {
+      "cpuid": true,
+      "signature": "0x20f00",
+      "vendor": "GenuineIntel",
+      "range": "2:6 checktype",
+      "matched": true,
+      "route": 2
+    },
+    {
+      "cpuid": true,
+      "signature": "0x20f00",
+      "vendor": "GenuineIntel",
+      "range": "1 checktype",
+      "matched": false,
+      "route": 2
+    }
+  ],
+  "bios_boot_validated": false
+}

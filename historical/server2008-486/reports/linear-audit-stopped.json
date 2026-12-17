@@ -1,0 +1,7 @@
+{
+  "source_files_modified": false,
+  "pid": 26512,
+  "status": "stopped_own_diagnostic_process",
+  "command": "\"C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python314\\python.exe\" .\\server2008-486\\audit_enterprise.py",
+  "reason": "Replace slow linear disassembly with explicitly labelled opcode-candidate screening; exact patch inputs are already independently verified"
+}

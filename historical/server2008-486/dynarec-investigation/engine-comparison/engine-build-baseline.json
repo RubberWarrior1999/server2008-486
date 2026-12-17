@@ -1,0 +1,42 @@
+{
+  "status": "built_not_runtime_validated",
+  "executable": "C:\\Users\\user\\Downloads\\server2008-486\\dynarec-investigation\\engine-comparison\\baseline\\86Box.exe",
+  "sha256": "c54c4e86e9e9db0337ee452f9832806eed019fbc31bdca60c4590fde7e3e1de3",
+  "source_manifest": {
+    "archive": "C:\\Users\\user\\Downloads\\86box-ezra-local\\86box-v6.0-source.tar.gz",
+    "archive_sha256": "9c3c52b8587dac6adbfeab566d9543d37fec554ef00c147e39deebc418fab07c",
+    "source": "C:\\Users\\user\\Downloads\\server2008-486\\dynarec-investigation\\engine-comparison\\86Box-6.0",
+    "UMC_BF_only_reset_changes": {
+      "pci_conf_sb[0][0x12]": "0x80",
+      "pci_conf_sb[1][0x0d]": "0x00"
+    },
+    "compiler_compatibility_changes": [
+      "Rename file-local 808x access() helper and its calls to i808x_bus_access; avoids new MinGW CRT access() declaration collision, no semantic change",
+      "Link SetupAPI and WinMM explicitly with RTMIDI disabled"
+    ],
+    "engine": "NEW_DYNAREC=ON, same 6.0 release source",
+    "source_projects_not_modified": true
+  },
+  "source_CPU_header_sha256": "9bde10bb36e7481484fcb22407a8b9bceb4de7a83a829da91e4515e239161fe1",
+  "cpu_offsets": {
+    "bytes": 424,
+    "registers": 0,
+    "ea_seg": 40,
+    "pc": 68,
+    "CR0": 404,
+    "flags": 408,
+    "CS": 270,
+    "FS_base": 356
+  },
+  "symbol_rvas": {
+    "cpu_state": 33939616,
+    "CPUID": 33938804,
+    "cpu_CPUID": 9664
+  },
+  "CPUID_function_verify_bytes": 64,
+  "runtime_bin": "C:\\Users\\user\\Downloads\\86box-ezra-local\\deps\\ucrt64\\bin",
+  "QT_PLUGIN_PATH": "C:\\Users\\user\\Downloads\\86box-ezra-local\\deps\\ucrt64\\share\\qt5\\plugins",
+  "new_dynarec": true,
+  "stock_guest_CPU_components": true,
+  "only_chipset_change": "same UMC BF IDE enumeration correction"
+}

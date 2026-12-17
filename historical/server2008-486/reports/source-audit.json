@@ -1,0 +1,151 @@
+{
+  "status": "read_only_source_audit_complete",
+  "utc": "2026-12-01T15:30:12.456381+00:00",
+  "ISO": "C:\\Users\\user\\Downloads\\en_windows_server_2008_with_sp2_x86_dvd_342333.iso",
+  "sha256": "9fa2bc8eeb4e8d0d594ba6a199709db2cc79da37cdec549b047516999ff15bed",
+  "source_ISO_unchanged": true,
+  "images": [
+    {
+      "wim": "boot",
+      "index": 1,
+      "name": "Microsoft Windows Longhorn WinPE (x86)",
+      "description": "Microsoft Windows Longhorn WinPE (x86)",
+      "display_name": null,
+      "flags": "9",
+      "edition": null,
+      "architecture": "0",
+      "installation_type": null,
+      "version": {
+        "MAJOR": "6",
+        "MINOR": "0",
+        "BUILD": "6002",
+        "SPBUILD": "18005"
+      }
+    },
+    {
+      "wim": "boot",
+      "index": 2,
+      "name": "Microsoft Windows Longhorn Setup (x86)",
+      "description": "Microsoft Windows Longhorn Setup (x86)",
+      "display_name": null,
+      "flags": "2",
+      "edition": null,
+      "architecture": "0",
+      "installation_type": null,
+      "version": {
+        "MAJOR": "6",
+        "MINOR": "0",
+        "BUILD": "6002",
+        "SPBUILD": "18005"
+      }
+    },
+    {
+      "wim": "install",
+      "index": 1,
+      "name": "Windows Longhorn SERVERSTANDARD",
+      "description": "Windows Longhorn SERVERSTANDARD",
+      "display_name": "Windows Server 2008 Standard (Full Installation)",
+      "flags": "SERVERSTANDARD",
+      "edition": null,
+      "architecture": "0",
+      "installation_type": null,
+      "version": {
+        "MAJOR": "6",
+        "MINOR": "0",
+        "BUILD": "6002",
+        "SPBUILD": "18005"
+      }
+    },
+    {
+      "wim": "install",
+      "index": 2,
+      "name": "Windows Longhorn SERVERENTERPRISE",
+      "description": "Windows Longhorn SERVERENTERPRISE",
+      "display_name": "Windows Server 2008 Enterprise (Full Installation)",
+      "flags": "SERVERENTERPRISE",
+      "edition": null,
+      "architecture": "0",
+      "installation_type": null,
+      "version": {
+        "MAJOR": "6",
+        "MINOR": "0",
+        "BUILD": "6002",
+        "SPBUILD": "18005"
+      }
+    },
+    {
+      "wim": "install",
+      "index": 3,
+      "name": "Windows Longhorn SERVERDATACENTER",
+      "description": "Windows Longhorn SERVERDATACENTER",
+      "display_name": "Windows Server 2008 Datacenter (Full Installation)",
+      "flags": "SERVERDATACENTER",
+      "edition": null,
+      "architecture": "0",
+      "installation_type": null,
+      "version": {
+        "MAJOR": "6",
+        "MINOR": "0",
+        "BUILD": "6002",
+        "SPBUILD": "18005"
+      }
+    },
+    {
+      "wim": "install",
+      "index": 4,
+      "name": "Windows Longhorn SERVERSTANDARDCORE",
+      "description": "Windows Longhorn SERVERSTANDARDCORE",
+      "display_name": "Windows Server 2008 Standard (Server Core Installation)",
+      "flags": "SERVERSTANDARD",
+      "edition": null,
+      "architecture": "0",
+      "installation_type": null,
+      "version": {
+        "MAJOR": "6",
+        "MINOR": "0",
+        "BUILD": "6002",
+        "SPBUILD": "18005"
+      }
+    },
+    {
+      "wim": "install",
+      "index": 5,
+      "name": "Windows Longhorn SERVERENTERPRISECORE",
+      "description": "Windows Longhorn SERVERENTERPRISECORE",
+      "display_name": "Windows Server 2008 Enterprise (Server Core Installation)",
+      "flags": "SERVERENTERPRISE",
+      "edition": null,
+      "architecture": "0",
+      "installation_type": null,
+      "version": {
+        "MAJOR": "6",
+        "MINOR": "0",
+        "BUILD": "6002",
+        "SPBUILD": "18005"
+      }
+    },
+    {
+      "wim": "install",
+      "index": 6,
+      "name": "Windows Longhorn SERVERDATACENTERCORE",
+      "description": "Windows Longhorn SERVERDATACENTERCORE",
+      "display_name": "Windows Server 2008 Datacenter (Server Core Installation)",
+      "flags": "SERVERDATACENTER",
+      "edition": null,
+      "architecture": "0",
+      "installation_type": null,
+      "version": {
+        "MAJOR": "6",
+        "MINOR": "0",
+        "BUILD": "6002",
+        "SPBUILD": "18005"
+      }
+    }
+  ],
+  "compared_component_occurrences": 206,
+  "identical_to_Vista_occurrences": 206,
+  "different_from_Vista_occurrences": 0,
+  "patched_ISO_created": false,
+  "VM_started": false,
+  "boot_or_installation_validated": false
+}

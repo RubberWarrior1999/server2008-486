@@ -1,0 +1,31 @@
+{
+  "utc": "2026-12-01T12:00:24.064538+00:00",
+  "path": "$WORKSPACE/vista-486-r13\\bin\\nt486krn.apc-trace.exe",
+  "sha256": "523da26ae349970256b2e677987b854777486ba01af24503d26678be9e1a0359",
+  "bytes": 3784704,
+  "source_sha256": "40293e8a65f414a42ae3c38d72ceac1e02aea7c8db28fe2eddb7b29fe8458f45",
+  "state_rva": 3985408,
+  "record_bytes": 32,
+  "record_capacity": 4096,
+  "hooks": [
+    {
+      "function": "KeEnterCriticalRegion",
+      "event": 1,
+      "site_rva": 458299,
+      "entry_rva": 3981312,
+      "old": "64a124010000",
+      "continuation": 458305
+    },
+    {
+      "function": "KeLeaveCriticalRegion",
+      "event": 2,
+      "site_rva": 287995,
+      "entry_rva": 3981427,
+      "old": "648b0d24010000",
+      "continuation": 288002
+    }
+  ],
+  "diagnostic_only": true,
+  "integrated_into_release_ISO": false,
+  "scope": "UP VM: logs calls before native API execution. Thread, return address, combined APC disable, API event, saved EBP/ESP, ticks and flags. Original instructions and return path preserved."
+}

@@ -1,0 +1,8 @@
+{
+  "status": "pass",
+  "release_sha256": "381fdcbe044170523b3fa0eb3fa1612f32e775703f7c97df6244c24f8fa44721",
+  "rebuilt_path": "$WORKSPACE/vista-486-r13\\media\\r14-rc2-cpu-auto-rebuild.iso",
+  "rebuilt_sha256": "381fdcbe044170523b3fa0eb3fa1612f32e775703f7c97df6244c24f8fa44721",
+  "bytes": 5424322560,
+  "identical_complete_ISO_bytes": true
+}

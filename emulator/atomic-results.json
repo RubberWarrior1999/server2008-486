@@ -1,0 +1,218 @@
+{
+  "status": "fixed_candidate_passes_reproduced_regression",
+  "cases": 11,
+  "guest": "Diskless protected-mode x86 assembly; 2000 calls warm the same CAS block, then its operand changes to a pre-unmapped page without flushing code",
+  "scope": "Page-fault restart of CMPXCHG8B with 16/32-bit addressing; Windows LSASS validation is separate",
+  "rows": [
+    {
+      "engine": "interpreter",
+      "address_bits": 32,
+      "status": "pass",
+      "executable_sha256": "c0c07afc0a175bf6b192113b46d22e978c65362ececd9d3563ee83fe1d173af8",
+      "probe_sha256": "8bd414015ac59a988c039abad06869e219db4e2673a216028e017bcba81caa8e",
+      "observation": {
+        "RAM_base": "0x2c7d0290000",
+        "status_code": 1,
+        "page_faults": 1,
+        "EAX_at_fault": "0x11223344",
+        "EDX_at_fault": "0x55667788",
+        "fault_EIP": "0x7d46",
+        "page_fault_error": "0x0",
+        "CR2": "0x201000",
+        "expected_EIP": "0x7d46"
+      },
+      "result": "C:\\Users\\user\\Downloads\\server2008-486\\dynarec-investigation\\atomic-regression\\v2\\interpreter\\result.json"
+    },
+    {
+      "engine": "legacy",
+      "address_bits": 32,
+      "status": "fail",
+      "executable_sha256": "c0c07afc0a175bf6b192113b46d22e978c65362ececd9d3563ee83fe1d173af8",
+      "probe_sha256": "8bd414015ac59a988c039abad06869e219db4e2673a216028e017bcba81caa8e",
+      "observation": {
+        "RAM_base": "0x22590850000",
+        "status_code": 2,
+        "page_faults": 1,
+        "EAX_at_fault": "0xdeadbeef",
+        "EDX_at_fault": "0x55667788",
+        "fault_EIP": "0x7d4f",
+        "page_fault_error": "0x0",
+        "CR2": "0x201000",
+        "expected_EIP": "0x7d46"
+      },
+      "result": "C:\\Users\\user\\Downloads\\server2008-486\\dynarec-investigation\\atomic-regression\\v2\\legacy\\result.json"
+    },
+    {
+      "engine": "new",
+      "address_bits": 32,
+      "status": "fail",
+      "executable_sha256": "c54c4e86e9e9db0337ee452f9832806eed019fbc31bdca60c4590fde7e3e1de3",
+      "probe_sha256": "8bd414015ac59a988c039abad06869e219db4e2673a216028e017bcba81caa8e",
+      "observation": {
+        "RAM_base": "0x1e99acb0000",
+        "status_code": 2,
+        "page_faults": 1,
+        "EAX_at_fault": "0xdeadbeef",
+        "EDX_at_fault": "0x55667788",
+        "fault_EIP": "0x7d4f",
+        "page_fault_error": "0x0",
+        "CR2": "0x201000",
+        "expected_EIP": "0x7d46"
+      },
+      "result": "C:\\Users\\user\\Downloads\\server2008-486\\dynarec-investigation\\atomic-regression\\v2\\new\\result.json"
+    },
+    {
+      "engine": "fixed",
+      "address_bits": 32,
+      "status": "pass",
+      "executable_sha256": "f1284cedc0e64b38533d9827f29053d0f09ee6864f91d3ecdff3c7a1f0cfe8a1",
+      "probe_sha256": "8bd414015ac59a988c039abad06869e219db4e2673a216028e017bcba81caa8e",
+      "observation": {
+        "RAM_base": "0x2b300000000",
+        "status_code": 1,
+        "page_faults": 1,
+        "EAX_at_fault": "0x11223344",
+        "EDX_at_fault": "0x55667788",
+        "fault_EIP": "0x7d46",
+        "page_fault_error": "0x0",
+        "CR2": "0x201000",
+        "expected_EIP": "0x7d46"
+      },
+      "result": "C:\\Users\\user\\Downloads\\server2008-486\\dynarec-investigation\\atomic-regression\\v2\\fixed\\result.json"
+    },
+    {
+      "engine": "legacy-fixed",
+      "address_bits": 32,
+      "status": "pass",
+      "executable_sha256": "0d2b78eca5bde637655d8b326f1a176d3d8590023c68f08dc30c7f9b2bcd68df",
+      "probe_sha256": "8bd414015ac59a988c039abad06869e219db4e2673a216028e017bcba81caa8e",
+      "observation": {
+        "RAM_base": "0x1f386740000",
+        "status_code": 1,
+        "page_faults": 1,
+        "EAX_at_fault": "0x11223344",
+        "EDX_at_fault": "0x55667788",
+        "fault_EIP": "0x7d46",
+        "page_fault_error": "0x0",
+        "CR2": "0x201000",
+        "expected_EIP": "0x7d46"
+      },
+      "result": "C:\\Users\\user\\Downloads\\server2008-486\\dynarec-investigation\\atomic-regression\\v2\\legacy-fixed\\result.json"
+    },
+    {
+      "engine": "new-fixed-umc",
+      "address_bits": 32,
+      "status": "pass",
+      "executable_sha256": "de916e99ffb43745a73bc2e0bd26f2131442d8ae8cea5b37d93cbadd6318aa3e",
+      "probe_sha256": "8bd414015ac59a988c039abad06869e219db4e2673a216028e017bcba81caa8e",
+      "observation": {
+        "RAM_base": "0x1f5130f0000",
+        "status_code": 1,
+        "page_faults": 1,
+        "EAX_at_fault": "0x11223344",
+        "EDX_at_fault": "0x55667788",
+        "fault_EIP": "0x7d46",
+        "page_fault_error": "0x0",
+        "CR2": "0x201000",
+        "expected_EIP": "0x7d46"
+      },
+      "result": "C:\\Users\\user\\Downloads\\server2008-486\\dynarec-investigation\\atomic-regression\\v2\\new-fixed-umc\\result.json"
+    },
+    {
+      "engine": "interpreter",
+      "address_bits": 16,
+      "status": "pass",
+      "executable_sha256": "c0c07afc0a175bf6b192113b46d22e978c65362ececd9d3563ee83fe1d173af8",
+      "probe_sha256": "30b400f2353b64993b0d57a1729493de8738f42e0450aad4692e6859918cf18c",
+      "observation": {
+        "RAM_base": "0x198d9f10000",
+        "status_code": 1,
+        "page_faults": 1,
+        "EAX_at_fault": "0x11223344",
+        "EDX_at_fault": "0x55667788",
+        "fault_EIP": "0x7d46",
+        "page_fault_error": "0x0",
+        "CR2": "0x5000",
+        "expected_EIP": "0x7d46"
+      },
+      "result": "C:\\Users\\user\\Downloads\\server2008-486\\dynarec-investigation\\atomic-regression\\v2\\a16\\interpreter\\result.json"
+    },
+    {
+      "engine": "new",
+      "address_bits": 16,
+      "status": "fail",
+      "executable_sha256": "c54c4e86e9e9db0337ee452f9832806eed019fbc31bdca60c4590fde7e3e1de3",
+      "probe_sha256": "30b400f2353b64993b0d57a1729493de8738f42e0450aad4692e6859918cf18c",
+      "observation": {
+        "RAM_base": "0x293b3270000",
+        "status_code": 2,
+        "page_faults": 1,
+        "EAX_at_fault": "0xdeadbeef",
+        "EDX_at_fault": "0x55667788",
+        "fault_EIP": "0x7d50",
+        "page_fault_error": "0x0",
+        "CR2": "0x5000",
+        "expected_EIP": "0x7d46"
+      },
+      "result": "C:\\Users\\user\\Downloads\\server2008-486\\dynarec-investigation\\atomic-regression\\v2\\a16\\new\\result.json"
+    },
+    {
+      "engine": "fixed",
+      "address_bits": 16,
+      "status": "pass",
+      "executable_sha256": "f1284cedc0e64b38533d9827f29053d0f09ee6864f91d3ecdff3c7a1f0cfe8a1",
+      "probe_sha256": "30b400f2353b64993b0d57a1729493de8738f42e0450aad4692e6859918cf18c",
+      "observation": {
+        "RAM_base": "0x1b323a90000",
+        "status_code": 1,
+        "page_faults": 1,
+        "EAX_at_fault": "0x11223344",
+        "EDX_at_fault": "0x55667788",
+        "fault_EIP": "0x7d46",
+        "page_fault_error": "0x0",
+        "CR2": "0x5000",
+        "expected_EIP": "0x7d46"
+      },
+      "result": "C:\\Users\\user\\Downloads\\server2008-486\\dynarec-investigation\\atomic-regression\\v2\\a16\\fixed\\result.json"
+    },
+    {
+      "engine": "legacy-fixed",
+      "address_bits": 16,
+      "status": "pass",
+      "executable_sha256": "0d2b78eca5bde637655d8b326f1a176d3d8590023c68f08dc30c7f9b2bcd68df",
+      "probe_sha256": "30b400f2353b64993b0d57a1729493de8738f42e0450aad4692e6859918cf18c",
+      "observation": {
+        "RAM_base": "0x13f90850000",
+        "status_code": 1,
+        "page_faults": 1,
+        "EAX_at_fault": "0x11223344",
+        "EDX_at_fault": "0x55667788",
+        "fault_EIP": "0x7d46",
+        "page_fault_error": "0x0",
+        "CR2": "0x5000",
+        "expected_EIP": "0x7d46"
+      },
+      "result": "C:\\Users\\user\\Downloads\\server2008-486\\dynarec-investigation\\atomic-regression\\v2\\a16\\legacy-fixed\\result.json"
+    },
+    {
+      "engine": "new-fixed-umc",
+      "address_bits": 16,
+      "status": "pass",
+      "executable_sha256": "de916e99ffb43745a73bc2e0bd26f2131442d8ae8cea5b37d93cbadd6318aa3e",
+      "probe_sha256": "30b400f2353b64993b0d57a1729493de8738f42e0450aad4692e6859918cf18c",
+      "observation": {
+        "RAM_base": "0x1a3e0500000",
+        "status_code": 1,
+        "page_faults": 1,
+        "EAX_at_fault": "0x11223344",
+        "EDX_at_fault": "0x55667788",
+        "fault_EIP": "0x7d46",
+        "page_fault_error": "0x0",
+        "CR2": "0x5000",
+        "expected_EIP": "0x7d46"
+      },
+      "result": "C:\\Users\\user\\Downloads\\server2008-486\\dynarec-investigation\\atomic-regression\\v2\\a16\\new-fixed-umc\\result.json"
+    }
+  ],
+  "source_patch": "C:\\Users\\user\\Downloads\\server2008-486\\dynarec-investigation\\engine-comparison\\cmpxchg8b-abort.patch"
+}

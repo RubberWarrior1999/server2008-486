@@ -1,0 +1,20 @@
+{
+  "utc": "2026-12-01T18:27:14.203614+00:00",
+  "pid": 7520,
+  "engine": "new",
+  "read_only": true,
+  "status": "fail",
+  "observations": [
+    {
+      "RAM_base": "0x1e99acb0000",
+      "status_code": 2,
+      "page_faults": 1,
+      "EAX_at_fault": "0xdeadbeef",
+      "EDX_at_fault": "0x55667788",
+      "fault_EIP": "0x7d4f",
+      "page_fault_error": "0x0",
+      "CR2": "0x201000",
+      "expected_EIP": "0x7d46"
+    }
+  ]
+}

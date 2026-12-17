@@ -1,0 +1,25 @@
+{
+  "utc": "2026-12-01T12:15:29.434868+00:00",
+  "source": "$WORKSPACE/vista-486-r13\\bin\\CI.phase2-r13rc3.dll",
+  "source_sha256": "4b017967acb9050079a14a250497d968329b2f75ebfa0947103e0ee7a87ebfdc",
+  "path": "$WORKSPACE/vista-486-r13\\bin\\CI.catalog-init-r13rc5.dll",
+  "sha256": "19b1d516f206c2322bd4dea41c28cae6f73960efd295ec2f14d4a076e789600d",
+  "bytes": 610304,
+  "hook_rva": 843678,
+  "hook_length": 7,
+  "before": "6a206898feb828",
+  "after": "e95d4001009090",
+  "trampoline_rva": 925696,
+  "native_continuation_rva": 843685,
+  "labels": {
+    "failed": 925779,
+    "native": 925788
+  },
+  "phase2_rva": 828882,
+  "native_SEH_prologue_preserved": true,
+  "RC3_PE_worker_repair_preserved": true,
+  "runtime_validated": true,
+  "integrated_into_ISO": false,
+  "scope": "CI-off only, null MinCrypK callbacks: call native CiInitializePhase2 before entering the catalog critical region or acquiring its ERESOURCE. Initialization failure returns its real negative NTSTATUS; successful initialization with null callbacks returns STATUS_UNSUCCESSFUL. Native enabled/already-ready code retains original instructions and SEH. No license result, APC counter or catalog verification is bypassed.",
+  "runtime_validation_scope": "The common catalog-entry correction initialized native MinCrypK and SLsvc returned to balanced APC state on the resumed no-CPUID DX2 boot. Full OOBE/desktop completion and a clean installation are separate checks."
+}

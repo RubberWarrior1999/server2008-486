@@ -1,0 +1,1682 @@
+[
+  {
+    "path": "research/r13-r14/486boot.c",
+    "source": "$WORKSPACE/vista-486-r13\\486boot.c",
+    "sha256": "1b2aace6081e18182019c2d1816f853ad99ad0d2d464cffaed2e9f3a0634abdf"
+  },
+  {
+    "path": "research/r13-r14/add_cbs_log_paths.py",
+    "source": "$WORKSPACE/vista-486-r13\\add_cbs_log_paths.py",
+    "sha256": "d569e34fb23b3ef9038103b24c991d46cf905dad74c38e64bf00c8619a71edc8"
+  },
+  {
+    "path": "research/r13-r14/add_oobe_event_logs.py",
+    "source": "$WORKSPACE/vista-486-r13\\add_oobe_event_logs.py",
+    "sha256": "80954022ea3141312183f172c67bb94a1d04ae47aa7fb31a51352a1abaca7dfd"
+  },
+  {
+    "path": "research/r13-r14/analyze_apc_mismatch.py",
+    "source": "$WORKSPACE/vista-486-r13\\analyze_apc_mismatch.py",
+    "sha256": "b3be91d7f0c18957bc7d2de40cf414a8b4f42ad9b3e4a3269123bad59c0075e8"
+  },
+  {
+    "path": "research/r13-r14/analyze_bugcheck.py",
+    "source": "$WORKSPACE/vista-486-r13\\analyze_bugcheck.py",
+    "sha256": "ed651ef8fda79f75dff90d5b89d3c89eeaa5394e85e9a00c838dbb81ee87578c"
+  },
+  {
+    "path": "research/r13-r14/analyze_ci_null.py",
+    "source": "$WORKSPACE/vista-486-r13\\analyze_ci_null.py",
+    "sha256": "7568404547bf0af2348354d428bb9d97d2c2080eb8606d36ea8c6a7e8c284fc7"
+  },
+  {
+    "path": "research/r13-r14/analyze_native_failure.py",
+    "source": "$WORKSPACE/vista-486-r13\\analyze_native_failure.py",
+    "sha256": "f0cf29a9e49ac21a1bba65ac9ae0ad95c51145df99a5ce6cf06f3c3b549940d2"
+  },
+  {
+    "path": "research/r13-r14/analyze_winsat_fault.py",
+    "source": "$WORKSPACE/vista-486-r13\\analyze_winsat_fault.py",
+    "sha256": "26e3242f18f91ce72ab0386bd3c43919a5eb90a29b873e40bf154fdf0e95a2c5"
+  },
+  {
+    "path": "research/r13-r14/audit_driver_image_sections.py",
+    "source": "$WORKSPACE/vista-486-r13\\audit_driver_image_sections.py",
+    "sha256": "b4e49ed53386614a280d8c4c0ff29816015d4f3ea3c89a409a21c51e7477f84e"
+  },
+  {
+    "path": "research/r13-r14/audit_native_profile.py",
+    "source": "$WORKSPACE/vista-486-r13\\audit_native_profile.py",
+    "sha256": "f1311df13a1175b3d80b59a268981c7f8d1eb7350afa2a1986bc13e628311f5d"
+  },
+  {
+    "path": "research/r13-r14/audit_r12_wims.py",
+    "source": "$WORKSPACE/vista-486-r13\\audit_r12_wims.py",
+    "sha256": "417c2f300b9b947e3291eae593a7d15c4cf4bfc8fa41efa1776ff8433f8c79df"
+  },
+  {
+    "path": "research/r13-r14/audit_spsys_apc.py",
+    "source": "$WORKSPACE/vista-486-r13\\audit_spsys_apc.py",
+    "sha256": "c448add7f6c0df9ba4e9254b0cf76640542dfcf880554fc923eaf647ddb7bb1a"
+  },
+  {
+    "path": "research/r13-r14/audit_win7_boot_core.py",
+    "source": "$WORKSPACE/vista-486-r13\\audit_win7_boot_core.py",
+    "sha256": "d1a78bba4e268302d84da93d929e09478a42ae67591564d5d89356ca3d473e15"
+  },
+  {
+    "path": "research/r13-r14/audit_winlogon_wait.py",
+    "source": "$WORKSPACE/vista-486-r13\\audit_winlogon_wait.py",
+    "sha256": "35646d9d5bbab918dc91736fd867d1da3de8cf85301a3dd7ec9b6c30365e6cb0"
+  },
+  {
+    "path": "research/r13-r14/audit_winsat.py",
+    "source": "$WORKSPACE/vista-486-r13\\audit_winsat.py",
+    "sha256": "3a939490acacb68dff192a50bb78813502650cb5ae9646759c21b2b7174679d8"
+  },
+  {
+    "path": "research/r13-r14/bridge.py",
+    "source": "$WORKSPACE/vista-486-r13\\bridge.py",
+    "sha256": "23f736d39ef501104c45cda4f93aab1dd896f02c55ace1780b06ff908a1df751"
+  },
+  {
+    "path": "research/r13-r14/build-bootstrap.sh",
+    "source": "$WORKSPACE/vista-486-r13\\build-bootstrap.sh",
+    "sha256": "a44752a27d05d8ad96a166ac770e157338222224af8e3036423ef506d2d78fbd"
+  },
+  {
+    "path": "research/r13-r14/build-grub-cr4.sh",
+    "source": "$WORKSPACE/vista-486-r13\\build-grub-cr4.sh",
+    "sha256": "82bbedc86df3eaaf074c12d8323586cf8448b4c4edb9d3ced0accf7d08da6df4"
+  },
+  {
+    "path": "research/r13-r14/build_apc_trace_kernel.py",
+    "source": "$WORKSPACE/vista-486-r13\\build_apc_trace_kernel.py",
+    "sha256": "84956eba164f26fbefa456b206d33c0bfceec1cb751760e2942f94359fb3f577"
+  },
+  {
+    "path": "research/r13-r14/build_ci_catalog_init.py",
+    "source": "$WORKSPACE/vista-486-r13\\build_ci_catalog_init.py",
+    "sha256": "7baca813e813ae398256f30b314bdd586a2c437d468baf9aaf830756b7845c1f"
+  },
+  {
+    "path": "research/r13-r14/build_ci_phase2.py",
+    "source": "$WORKSPACE/vista-486-r13\\build_ci_phase2.py",
+    "sha256": "783c7dcdd2a1af4d4d502f6b04a633faee167fb9f89a20aee2e23e18f828b751"
+  },
+  {
+    "path": "research/r13-r14/build_cpu_bootstrap.py",
+    "source": "$WORKSPACE/vista-486-r13\\build_cpu_bootstrap.py",
+    "sha256": "698b0de2e6add09492a3e969f449b22004c4655b288902d88d64f9b37d87503e"
+  },
+  {
+    "path": "research/r13-r14/build_driver_cas.py",
+    "source": "$WORKSPACE/vista-486-r13\\build_driver_cas.py",
+    "sha256": "eefcc85aaf3f5960a9c3d73c82858fcdb4287ac2763067040a53c23001f637cb"
+  },
+  {
+    "path": "research/r13-r14/build_grub_cr4.py",
+    "source": "$WORKSPACE/vista-486-r13\\build_grub_cr4.py",
+    "sha256": "e54a0af510753815cce312b5f76dce96e3a8985061afdf8d0ddc95f7e5d6c0eb"
+  },
+  {
+    "path": "research/r13-r14/build_kernel_cas4.py",
+    "source": "$WORKSPACE/vista-486-r13\\build_kernel_cas4.py",
+    "sha256": "356ea877824a895fb65a4da887ad22ca48371cea293d6a90b2efe4e30109f3c9"
+  },
+  {
+    "path": "research/r13-r14/build_media_wims.py",
+    "source": "$WORKSPACE/vista-486-r13\\build_media_wims.py",
+    "sha256": "f6f700360a7fe3aa562b9a2be6a21e7713fe5f4a7e72d1b6e481d6559a72f7ed"
+  },
+  {
+    "path": "research/r13-r14/build_native_microcode_guard.py",
+    "source": "$WORKSPACE/vista-486-r13\\build_native_microcode_guard.py",
+    "sha256": "b80475c003aafb7d7c5edc018fef8216a4d6a837a4e136968e536b6f61da8c1f"
+  },
+  {
+    "path": "research/r13-r14/build_native_profile.py",
+    "source": "$WORKSPACE/vista-486-r13\\build_native_profile.py",
+    "sha256": "2ba4ba46fe9ca53155018179d99e4b47f69cd273d23e2b52363104ab3761e9fc"
+  },
+  {
+    "path": "research/r13-r14/build_native_rc2_wims.py",
+    "source": "$WORKSPACE/vista-486-r13\\build_native_rc2_wims.py",
+    "sha256": "dde1215ae043bff10aa8c3cf5de31eebc848b95bf3ee14e4973b2d588fdbb196"
+  },
+  {
+    "path": "research/r13-r14/build_rc3_wims.py",
+    "source": "$WORKSPACE/vista-486-r13\\build_rc3_wims.py",
+    "sha256": "0a347612725044fb4e58557b78ea30dfe7c3f758f6b17419070d5847c75c8de7"
+  },
+  {
+    "path": "research/r13-r14/build_rc4_wims.py",
+    "source": "$WORKSPACE/vista-486-r13\\build_rc4_wims.py",
+    "sha256": "621e64a0d5e94b8ac93baf3a687d6a8f1740ab390409d511e2e1f5362066d342"
+  },
+  {
+    "path": "research/r13-r14/build_rc5_wims.py",
+    "source": "$WORKSPACE/vista-486-r13\\build_rc5_wims.py",
+    "sha256": "4bc933490375d1c5f385b61e11863270b5f0765188c30033e3a864b5e69852bb"
+  },
+  {
+    "path": "research/r13-r14/build_winsat_guard.py",
+    "source": "$WORKSPACE/vista-486-r13\\build_winsat_guard.py",
+    "sha256": "c87237c2383b73599925bae55fb8e580920e3ac313af1f71b2911b8b0a94c7e7"
+  },
+  {
+    "path": "research/r13-r14/collect_object_types.py",
+    "source": "$WORKSPACE/vista-486-r13\\collect_object_types.py",
+    "sha256": "6e25d737726c9b4aeaf3e10a29cb9e7e7895dae7e6ad02ecaa6c8065845f1e5a"
+  },
+  {
+    "path": "research/r13-r14/collect_shell_symbols.py",
+    "source": "$WORKSPACE/vista-486-r13\\collect_shell_symbols.py",
+    "sha256": "0d4d91a28887a92f788e55daa6d471d950052521833abe76368365015d312e39"
+  },
+  {
+    "path": "research/r13-r14/collect_shell_types.py",
+    "source": "$WORKSPACE/vista-486-r13\\collect_shell_types.py",
+    "sha256": "3de9afff8f060cf0d558eec397d2cea80460b59a23ce72b81bf1ef5d447ea642"
+  },
+  {
+    "path": "research/r13-r14/common.py",
+    "source": "$WORKSPACE/vista-486-r13\\common.py",
+    "sha256": "bdc1432fed1427c3cc28da507b6203f8aaa48dd872c894caec3466be612af7b1"
+  },
+  {
+    "path": "research/r13-r14/cpu.py",
+    "source": "$WORKSPACE/vista-486-r13\\cpu.py",
+    "sha256": "94f0e9ea981bea8ef0674d498bfa65bad3c828570db9676fa7bcb7a267423d2a"
+  },
+  {
+    "path": "research/r13-r14/cpu_route.py",
+    "source": "$WORKSPACE/vista-486-r13\\cpu_route.py",
+    "sha256": "7bd2d999b150113125159bbad5f603efe39a84d98c75266a2438ff2770b8dbb0"
+  },
+  {
+    "path": "research/r13-r14/cx8_primitive.py",
+    "source": "$WORKSPACE/vista-486-r13\\cx8_primitive.py",
+    "sha256": "d9f7b98774d2138a7a075cbd8062e8f44ee170242421a91303145d48b14a4735"
+  },
+  {
+    "path": "research/r13-r14/cx8_primitive_v2.py",
+    "source": "$WORKSPACE/vista-486-r13\\cx8_primitive_v2.py",
+    "sha256": "95d29cc5fca08026b3744ee89ad727a0a049d1e0f6e41bb440684cff90b928b4"
+  },
+  {
+    "path": "research/r13-r14/disassemble_ci_init.py",
+    "source": "$WORKSPACE/vista-486-r13\\disassemble_ci_init.py",
+    "sha256": "9d3d48338c0c52c20c3f7e909ad250469e1b8d1c0c4d7bf1e5e7dbce7d62818e"
+  },
+  {
+    "path": "research/r13-r14/disassemble_spbcd.py",
+    "source": "$WORKSPACE/vista-486-r13\\disassemble_spbcd.py",
+    "sha256": "49624c4292e87847287f9c7108359e017b955ceace4ebadc785aa228cb242639"
+  },
+  {
+    "path": "research/r13-r14/disassemble_sppnp.py",
+    "source": "$WORKSPACE/vista-486-r13\\disassemble_sppnp.py",
+    "sha256": "ef4a6854f2b3c843e6caf758fa56fa5b4fbdad2bc317c0bdf6cbb795bbbc0266"
+  },
+  {
+    "path": "research/r13-r14/disassemble_winsat_audit.py",
+    "source": "$WORKSPACE/vista-486-r13\\disassemble_winsat_audit.py",
+    "sha256": "8b9491de6dd40ebc15f025a5f1036997cfe00e6e85ee3e269d61b075c00fd7e1"
+  },
+  {
+    "path": "research/r13-r14/document_ci_catalog_fix.py",
+    "source": "$WORKSPACE/vista-486-r13\\document_ci_catalog_fix.py",
+    "sha256": "05b25ff2ad155b8f60e2c04ba6cdcbe78f9e88ad63d2a14a51b49e080a4ea392"
+  },
+  {
+    "path": "research/r13-r14/document_rc4.py",
+    "source": "$WORKSPACE/vista-486-r13\\document_rc4.py",
+    "sha256": "0ed32bab3da8e7cbfd9af307658287cb9c32e5fff547ed4dba9be55559d01b5e"
+  },
+  {
+    "path": "research/r13-r14/driver_cas.py",
+    "source": "$WORKSPACE/vista-486-r13\\driver_cas.py",
+    "sha256": "59375ec89c9d0e0f61a038718e831e1f46cdb0ab10c94ec64aebc5470c35b835"
+  },
+  {
+    "path": "research/r13-r14/embed_grub_cr4.py",
+    "source": "$WORKSPACE/vista-486-r13\\embed_grub_cr4.py",
+    "sha256": "c3cea1012109e1e801e595a79c674a30c1b1a5bdd0b8a11045f8de05f0cd4804"
+  },
+  {
+    "path": "research/r13-r14/extract_setup_components.py",
+    "source": "$WORKSPACE/vista-486-r13\\extract_setup_components.py",
+    "sha256": "4bea3bea9078970f0189bf92217cb69f9d8538e56d20b36c184c84972ddf3578"
+  },
+  {
+    "path": "research/r13-r14/global_ud.py",
+    "source": "$WORKSPACE/vista-486-r13\\global_ud.py",
+    "sha256": "4423f300eb60dc7570e7b4eb21df0134ce12b6329e11469947a3936a26eef81a"
+  },
+  {
+    "path": "research/r13-r14/grub_cpu_selector.py",
+    "source": "$WORKSPACE/vista-486-r13\\grub_cpu_selector.py",
+    "sha256": "dd620594e8002f62928b8fa0360c66677852d3ee22f5d8533ebda206b392c521"
+  },
+  {
+    "path": "research/r13-r14/guest_hive.py",
+    "source": "$WORKSPACE/vista-486-r13\\guest_hive.py",
+    "sha256": "b55494e8702f51cea8696cb2d0c25bfd5eefc1319112a141f618d21e96bd0b03"
+  },
+  {
+    "path": "research/r13-r14/inspect_apc_dependencies.py",
+    "source": "$WORKSPACE/vista-486-r13\\inspect_apc_dependencies.py",
+    "sha256": "d00cfb74965ed323c0a3cc1a7a9321c129f4a4f2789c1eccfc8aa6f3f41963a1"
+  },
+  {
+    "path": "research/r13-r14/inspect_ci_failure.py",
+    "source": "$WORKSPACE/vista-486-r13\\inspect_ci_failure.py",
+    "sha256": "be6a9895dceff663dd70cc1c40b912a48a89f9067979a74ccc09dfc6f96018dd"
+  },
+  {
+    "path": "research/r13-r14/inspect_failure_hives.py",
+    "source": "$WORKSPACE/vista-486-r13\\inspect_failure_hives.py",
+    "sha256": "efd6849cb4f3ae809474e435f2db68bae5e6536dc3bba5bbf25e3f64a8882a0d"
+  },
+  {
+    "path": "research/r13-r14/inspect_grub_selector.py",
+    "source": "$WORKSPACE/vista-486-r13\\inspect_grub_selector.py",
+    "sha256": "7268d4e614dc6ec9716a07611efb57b504e2998164079eefdb01fe495912a9e7"
+  },
+  {
+    "path": "research/r13-r14/inspect_native_microcode.py",
+    "source": "$WORKSPACE/vista-486-r13\\inspect_native_microcode.py",
+    "sha256": "4c785d9879d0fd03fbf2a3e38e8b6b7fd2c0ad172368de72c480a7ce57426658"
+  },
+  {
+    "path": "research/r13-r14/inspect_saved_shell_error.py",
+    "source": "$WORKSPACE/vista-486-r13\\inspect_saved_shell_error.py",
+    "sha256": "062f24a4a5cc5e559792e0a50399fd2aad20c42fcc1dd1fff680020991216f31"
+  },
+  {
+    "path": "research/r13-r14/inspect_shell_error_arguments.py",
+    "source": "$WORKSPACE/vista-486-r13\\inspect_shell_error_arguments.py",
+    "sha256": "e2f490d29a644cfa027139155c138bb71f73c092b6a5a538b412f50b46ce999f"
+  },
+  {
+    "path": "research/r13-r14/inspect_spbcd.py",
+    "source": "$WORKSPACE/vista-486-r13\\inspect_spbcd.py",
+    "sha256": "eb0b133a2c634feefdfe050734ea2618231fad0115228dca6133ae44f75b9e22"
+  },
+  {
+    "path": "research/r13-r14/inspect_sppnp.py",
+    "source": "$WORKSPACE/vista-486-r13\\inspect_sppnp.py",
+    "sha256": "53048fe98905d1e2c6391fd6f067c8e6d3c6d81acfe1fef6ad6842b96f050733"
+  },
+  {
+    "path": "research/r13-r14/kernel_progress.py",
+    "source": "$WORKSPACE/vista-486-r13\\kernel_progress.py",
+    "sha256": "2f7c7b642271ffc317d19780f05b19f19233e6d518b3d1b28ca1ca77d7cdd664"
+  },
+  {
+    "path": "research/r13-r14/master_iso.py",
+    "source": "$WORKSPACE/vista-486-r13\\master_iso.py",
+    "sha256": "07717dc14b91a79396462edcaaba9d602f061969734b3a039fb09545ae24f423"
+  },
+  {
+    "path": "research/r13-r14/monitor_apc_trial.py",
+    "source": "$WORKSPACE/vista-486-r13\\monitor_apc_trial.py",
+    "sha256": "a16265556eca513913233c2f73d2d384a50de193a090f0cb172bd2e6eb0a0666"
+  },
+  {
+    "path": "research/r13-r14/monitor_final_oobe.py",
+    "source": "$WORKSPACE/vista-486-r13\\monitor_final_oobe.py",
+    "sha256": "7c70fdf6fd657e505695a16a0c8f37a4cef2ef52ae5663cc25ad24698edb2ec2"
+  },
+  {
+    "path": "research/r13-r14/monitor_rc5_trial.py",
+    "source": "$WORKSPACE/vista-486-r13\\monitor_rc5_trial.py",
+    "sha256": "d40d250196750924fc7cf2f520d4b6f7dd73c5f46d7b10b269b52d78149419dc"
+  },
+  {
+    "path": "research/r13-r14/native_kernel_progress.py",
+    "source": "$WORKSPACE/vista-486-r13\\native_kernel_progress.py",
+    "sha256": "bdaecca4375cc1fd743c66941e98e86b17558538dd0baa553340f26614e6f251"
+  },
+  {
+    "path": "research/r13-r14/native_pm_hal.py",
+    "source": "$WORKSPACE/vista-486-r13\\native_pm_hal.py",
+    "sha256": "b2d0aaf84dc3c96af6ceb440556917bab0e0cc2c778fa489a4846647117c5d32"
+  },
+  {
+    "path": "research/r13-r14/observe_install.py",
+    "source": "$WORKSPACE/vista-486-r13\\observe_install.py",
+    "sha256": "32af201ea84867ff6a3ad7a92419588c65de5c3e73799e5c85092b45f113e9e9"
+  },
+  {
+    "path": "research/r13-r14/observe_oobe.py",
+    "source": "$WORKSPACE/vista-486-r13\\observe_oobe.py",
+    "sha256": "d7e319fc94149551d5cfc7e757be356cb5d01807f16df738860ce84147f25f2c"
+  },
+  {
+    "path": "research/r13-r14/patch_ci_policy.py",
+    "source": "$WORKSPACE/vista-486-r13\\patch_ci_policy.py",
+    "sha256": "ff90ea2528273eb7098869a02844947cefcefad1b00012b6e4602d7158f55d62"
+  },
+  {
+    "path": "research/r13-r14/pe_overlay.py",
+    "source": "$WORKSPACE/vista-486-r13\\pe_overlay.py",
+    "sha256": "19bc18a538763116a1556ff1645cbf47db51123d31f3c635451f207773110fd8"
+  },
+  {
+    "path": "research/r13-r14/prepare_active_readers.py",
+    "source": "$WORKSPACE/vista-486-r13\\prepare_active_readers.py",
+    "sha256": "56fceb052dfc0f15e77b795bec33fee4b4283f4c76b4affd194af6758118f0db"
+  },
+  {
+    "path": "research/r13-r14/prepare_apc_trace_trial.py",
+    "source": "$WORKSPACE/vista-486-r13\\prepare_apc_trace_trial.py",
+    "sha256": "cca5ea02d47c2b629dc9465d8f06ee1cc4260ab68887f1af74e8865caaccb6c3"
+  },
+  {
+    "path": "research/r13-r14/prepare_auto_boot_disk.py",
+    "source": "$WORKSPACE/vista-486-r13\\prepare_auto_boot_disk.py",
+    "sha256": "af1d81e75d33318047c2e007a1abcf27e589637b692cd4714b264b10d65c07d2"
+  },
+  {
+    "path": "research/r13-r14/prepare_checkpoint.py",
+    "source": "$WORKSPACE/vista-486-r13\\prepare_checkpoint.py",
+    "sha256": "fc4b31055b0b12a8bd1ad95e2dc720e60969714c1493373c2e18543dea5e9695"
+  },
+  {
+    "path": "research/r13-r14/prepare_ci_catalog_trial.py",
+    "source": "$WORKSPACE/vista-486-r13\\prepare_ci_catalog_trial.py",
+    "sha256": "48f9dd6d5d0c14989af8c608c81d1fe16d24bec7fc8bc248212e42c721e833dc"
+  },
+  {
+    "path": "research/r13-r14/prepare_ci_failure_readback.py",
+    "source": "$WORKSPACE/vista-486-r13\\prepare_ci_failure_readback.py",
+    "sha256": "b05da90637737089c6e84d9dbd7fcb8066a5b8ed8a861a93cb7643e48ec38a4b"
+  },
+  {
+    "path": "research/r13-r14/prepare_ci_retry.py",
+    "source": "$WORKSPACE/vista-486-r13\\prepare_ci_retry.py",
+    "sha256": "72c3675bcd11d41b07b44e0fe64ba69228cfccc876d59fba36919dcba117f83e"
+  },
+  {
+    "path": "research/r13-r14/prepare_cpu_selector.py",
+    "source": "$WORKSPACE/vista-486-r13\\prepare_cpu_selector.py",
+    "sha256": "b9c16fcc1542442afc858e7fedf47c207bfe01a487ce397e296d8b8435bbfff4"
+  },
+  {
+    "path": "research/r13-r14/prepare_diagnostics.py",
+    "source": "$WORKSPACE/vista-486-r13\\prepare_diagnostics.py",
+    "sha256": "9183974cecbb503c5fbad719eb03ce2ab5e4b7098cdd2f513e8b108de89d70b7"
+  },
+  {
+    "path": "research/r13-r14/prepare_failure_logs.py",
+    "source": "$WORKSPACE/vista-486-r13\\prepare_failure_logs.py",
+    "sha256": "bfb9852166bce325bf5712b94225184f504936ff6e948f2be5c298716c65a880"
+  },
+  {
+    "path": "research/r13-r14/prepare_final_oobe_reader.py",
+    "source": "$WORKSPACE/vista-486-r13\\prepare_final_oobe_reader.py",
+    "sha256": "da3e59cec3310d5f469b0630ec8ac0d4590ce3ced8bde03b06ed7d549aac09cd"
+  },
+  {
+    "path": "research/r13-r14/prepare_hardware_failure_logs.py",
+    "source": "$WORKSPACE/vista-486-r13\\prepare_hardware_failure_logs.py",
+    "sha256": "cc08bd3248a7e75f1e58b75dff4a60c8b3a6852271a6a3db82491250a1a0e2ac"
+  },
+  {
+    "path": "research/r13-r14/prepare_inactive_helper.py",
+    "source": "$WORKSPACE/vista-486-r13\\prepare_inactive_helper.py",
+    "sha256": "282f30575cde0bb004fe59fb94987a0dfa5713b9705852daa3763fd466ce7208"
+  },
+  {
+    "path": "research/r13-r14/prepare_inactive_retry.py",
+    "source": "$WORKSPACE/vista-486-r13\\prepare_inactive_retry.py",
+    "sha256": "ca807659e85393b59ddea29d6b3de50bde95c6a551799ab7918771c38b7553f4"
+  },
+  {
+    "path": "research/r13-r14/prepare_live_logs.py",
+    "source": "$WORKSPACE/vista-486-r13\\prepare_live_logs.py",
+    "sha256": "f172cca031385785cd81304f815d077a0bc0b0556aab202b9e7b399be38848e1"
+  },
+  {
+    "path": "research/r13-r14/prepare_mapped_helper.py",
+    "source": "$WORKSPACE/vista-486-r13\\prepare_mapped_helper.py",
+    "sha256": "5b3e89d90bdec2ce11d19a2d5c39c31dcf5ef257e2cdfc8d29d096214522c338"
+  },
+  {
+    "path": "research/r13-r14/prepare_mapped_retry.py",
+    "source": "$WORKSPACE/vista-486-r13\\prepare_mapped_retry.py",
+    "sha256": "1dc3292fe9e223ee2ac317d17fdd67a9200aff80c69936d1fd2fa595ac1e92ff"
+  },
+  {
+    "path": "research/r13-r14/prepare_media.py",
+    "source": "$WORKSPACE/vista-486-r13\\prepare_media.py",
+    "sha256": "c50c3d9bad80fbdb8665cb64d137dc049f3b9303a7aab17c6ad78784636b37ab"
+  },
+  {
+    "path": "research/r13-r14/prepare_native_progress.py",
+    "source": "$WORKSPACE/vista-486-r13\\prepare_native_progress.py",
+    "sha256": "848edb15fdc8c6b43fafaf01f04781d6a7d68d843ea71167a0ce1384a98ae073"
+  },
+  {
+    "path": "research/r13-r14/prepare_native_readers.py",
+    "source": "$WORKSPACE/vista-486-r13\\prepare_native_readers.py",
+    "sha256": "cc55002b45613386f3ea9072ed3787cf1a53ec1bd10c57f86fb577bf14f65927"
+  },
+  {
+    "path": "research/r13-r14/prepare_oobe_observation.py",
+    "source": "$WORKSPACE/vista-486-r13\\prepare_oobe_observation.py",
+    "sha256": "d933ce6200582ab1dda2e9dbe9a035d1a8be21836fd2b2b8f208e0c449db2feb"
+  },
+  {
+    "path": "research/r13-r14/prepare_optical_logs.py",
+    "source": "$WORKSPACE/vista-486-r13\\prepare_optical_logs.py",
+    "sha256": "b10acead14167f339c0fbc68dc57e6896d93167dd8e44addf58fe714549874d8"
+  },
+  {
+    "path": "research/r13-r14/prepare_original_app_logs.py",
+    "source": "$WORKSPACE/vista-486-r13\\prepare_original_app_logs.py",
+    "sha256": "fca0aa6e0426ac6b016af8e4a22644a118e3bb07c18f0f22f7b0cc3c827d6c69"
+  },
+  {
+    "path": "research/r13-r14/prepare_post_firstboot_readback.py",
+    "source": "$WORKSPACE/vista-486-r13\\prepare_post_firstboot_readback.py",
+    "sha256": "8d1676f6300612e3e307df753beb1f9fe35cc17f27a9a2bfa7a7add2ce8d289c"
+  },
+  {
+    "path": "research/r13-r14/prepare_progress.py",
+    "source": "$WORKSPACE/vista-486-r13\\prepare_progress.py",
+    "sha256": "5ff9f46dfc4ca4f6caf39da8654cb0fcad806a52b78fe0a6d9201b57722fdf6c"
+  },
+  {
+    "path": "research/r13-r14/prepare_rc3_runtime_logs.py",
+    "source": "$WORKSPACE/vista-486-r13\\prepare_rc3_runtime_logs.py",
+    "sha256": "80a583208a4cbd12eb8703a927b26710f845d163c0461bec9959550fe2e42b12"
+  },
+  {
+    "path": "research/r13-r14/prepare_rc4_disk_writer.py",
+    "source": "$WORKSPACE/vista-486-r13\\prepare_rc4_disk_writer.py",
+    "sha256": "d13c4cf2445ed5cb59716eea941de7613b5ba5f1d4bd1ae26f812fbdaf7649d3"
+  },
+  {
+    "path": "research/r13-r14/prepare_rc4_trial.py",
+    "source": "$WORKSPACE/vista-486-r13\\prepare_rc4_trial.py",
+    "sha256": "f94373c462e00b72aed8d9650920175c8e83e5192f2e0413b25b593c9458d1d9"
+  },
+  {
+    "path": "research/r13-r14/prepare_retry_apply.py",
+    "source": "$WORKSPACE/vista-486-r13\\prepare_retry_apply.py",
+    "sha256": "91a8400bf6a98303308f0ecf293443b6615ed697fc29dfbdc6919075cbc5dc1d"
+  },
+  {
+    "path": "research/r13-r14/prepare_retry_clone.py",
+    "source": "$WORKSPACE/vista-486-r13\\prepare_retry_clone.py",
+    "sha256": "69342defe09ee7c8167b646cb57c4aadd7b5935c6302ec1e3e69842e1da3201b"
+  },
+  {
+    "path": "research/r13-r14/prepare_retry_hive.py",
+    "source": "$WORKSPACE/vista-486-r13\\prepare_retry_hive.py",
+    "sha256": "1ad3c66f42dbafad14cd6e011251725b7033e398a0bae86405bf17ac52ed3f2d"
+  },
+  {
+    "path": "research/r13-r14/prepare_setupcl_diagnostics.py",
+    "source": "$WORKSPACE/vista-486-r13\\prepare_setupcl_diagnostics.py",
+    "sha256": "d87a8939f573cf9cff57f5016b1104bd26ea85bc6b9e655c1888e5d38058c58c"
+  },
+  {
+    "path": "research/r13-r14/prepare_trial.py",
+    "source": "$WORKSPACE/vista-486-r13\\prepare_trial.py",
+    "sha256": "491e5657fd7b37cbc863301c62f057bef72bd49a209df9e53289d0a37a1c92a5"
+  },
+  {
+    "path": "research/r13-r14/prepare_winsat_reader.py",
+    "source": "$WORKSPACE/vista-486-r13\\prepare_winsat_reader.py",
+    "sha256": "95128efba2fd0716d1b23253638bbe239aef6574b5c7bd2e0f6aed63124256ea"
+  },
+  {
+    "path": "research/r13-r14/read_apc_trace.py",
+    "source": "$WORKSPACE/vista-486-r13\\read_apc_trace.py",
+    "sha256": "d7bca9e84c75298580e12fe8c6c2e51e1dcd69d317e4dd53c35cfd794ec6d6ed"
+  },
+  {
+    "path": "research/r13-r14/read_arc_names.py",
+    "source": "$WORKSPACE/vista-486-r13\\read_arc_names.py",
+    "sha256": "e46c8c11afc679484509a5e73ca79fd01e6124e9125dc842d3a5e1755f3d0686"
+  },
+  {
+    "path": "research/r13-r14/read_boot_ram.py",
+    "source": "$WORKSPACE/vista-486-r13\\read_boot_ram.py",
+    "sha256": "f03bdd57611e77347d13c1c35869e0dc8fe3a73b5006fde20c127363b5675705"
+  },
+  {
+    "path": "research/r13-r14/read_checkpoint_extra_wsl.py",
+    "source": "$WORKSPACE/vista-486-r13\\read_checkpoint_extra_wsl.py",
+    "sha256": "c1f5874cf7fabbe063d4ca7666799dbe0b54ff448cc4785416c4f90cabb19d08"
+  },
+  {
+    "path": "research/r13-r14/read_checkpoint_wsl.py",
+    "source": "$WORKSPACE/vista-486-r13\\read_checkpoint_wsl.py",
+    "sha256": "7ce39f409962173dc7f480f6dd2e6ce7c2f14ffb24eb24188c1ed36a37c17b0f"
+  },
+  {
+    "path": "research/r13-r14/read_ci_failure_wsl.py",
+    "source": "$WORKSPACE/vista-486-r13\\read_ci_failure_wsl.py",
+    "sha256": "49305145ab41a02638aafbeec9e507fbbe1bc9027c271146b239a5a4366923a0"
+  },
+  {
+    "path": "research/r13-r14/read_cpu_control.py",
+    "source": "$WORKSPACE/vista-486-r13\\read_cpu_control.py",
+    "sha256": "53b0034c4354396c79f480e73861837c4ecf6e090cde741ac794d8e4620983c6"
+  },
+  {
+    "path": "research/r13-r14/read_cpuid_gate.py",
+    "source": "$WORKSPACE/vista-486-r13\\read_cpuid_gate.py",
+    "sha256": "b3840e4ffa6a6cc487c23fff86f4800ef628938fb9d418b8a7453e8275d86a8e"
+  },
+  {
+    "path": "research/r13-r14/read_failure_logs_wsl.py",
+    "source": "$WORKSPACE/vista-486-r13\\read_failure_logs_wsl.py",
+    "sha256": "62c55ad6754696527c96e8a9fbcbb5020473e8edce333ca01b79d047f24cc5f1"
+  },
+  {
+    "path": "research/r13-r14/read_final_oobe_wsl.py",
+    "source": "$WORKSPACE/vista-486-r13\\read_final_oobe_wsl.py",
+    "sha256": "0f515a24c53e9c4546c87f93ea9b6a2c9dcb59a40181379e96793285a3c72f41"
+  },
+  {
+    "path": "research/r13-r14/read_hardware_failure_logs_wsl.py",
+    "source": "$WORKSPACE/vista-486-r13\\read_hardware_failure_logs_wsl.py",
+    "sha256": "8c8fc94d933a0cb0702d11f6598a20a867747ede1dcf6f431ecdb823460bf03f"
+  },
+  {
+    "path": "research/r13-r14/read_inactive_retry_hive_wsl.py",
+    "source": "$WORKSPACE/vista-486-r13\\read_inactive_retry_hive_wsl.py",
+    "sha256": "b1c488f4f6f768022471019baf2a30a2c7687e5031afedc5b31cdfe15d5cc3a7"
+  },
+  {
+    "path": "research/r13-r14/read_live_logs_wsl.py",
+    "source": "$WORKSPACE/vista-486-r13\\read_live_logs_wsl.py",
+    "sha256": "f73ec8e0c1bc83aa223998c3a6e61e33d2cf23da9157755032f6f36574cb4be7"
+  },
+  {
+    "path": "research/r13-r14/read_mapped_retry_hive_wsl.py",
+    "source": "$WORKSPACE/vista-486-r13\\read_mapped_retry_hive_wsl.py",
+    "sha256": "096d38443d4cad9476d649ce1c958002f4e9efab55372d816d5ace9cbb1478e9"
+  },
+  {
+    "path": "research/r13-r14/read_native_cpu_control.py",
+    "source": "$WORKSPACE/vista-486-r13\\read_native_cpu_control.py",
+    "sha256": "a5b26006cc151c599937a91c39a73f821055679af108cc38e1fffd33e81dae25"
+  },
+  {
+    "path": "research/r13-r14/read_native_cpu_control_rc2.py",
+    "source": "$WORKSPACE/vista-486-r13\\read_native_cpu_control_rc2.py",
+    "sha256": "168b3d43e91ca74b871b4ae048a131784e8be0454c83649f6615308783a06494"
+  },
+  {
+    "path": "research/r13-r14/read_native_cpuid_gate.py",
+    "source": "$WORKSPACE/vista-486-r13\\read_native_cpuid_gate.py",
+    "sha256": "b523c356b1241092f44d89a2900ce6bfccd29d977b15955651096859922e603f"
+  },
+  {
+    "path": "research/r13-r14/read_native_cpuid_gate_rc2.py",
+    "source": "$WORKSPACE/vista-486-r13\\read_native_cpuid_gate_rc2.py",
+    "sha256": "745b16f6d1f3861903f85b40353edc6007aec9f28548d075abc3150fc9b205c8"
+  },
+  {
+    "path": "research/r13-r14/read_native_setup_processes.py",
+    "source": "$WORKSPACE/vista-486-r13\\read_native_setup_processes.py",
+    "sha256": "272004888af75e826bbbe2954a3483f169c341b4e03264e61f187ba9d4cc2987"
+  },
+  {
+    "path": "research/r13-r14/read_oobe_live_wsl.py",
+    "source": "$WORKSPACE/vista-486-r13\\read_oobe_live_wsl.py",
+    "sha256": "ea48d152a6e0a1cf216ddcc30563cd8e1a592e783a54b6d7dba9b636ae04466c"
+  },
+  {
+    "path": "research/r13-r14/read_optical_live_wsl.py",
+    "source": "$WORKSPACE/vista-486-r13\\read_optical_live_wsl.py",
+    "sha256": "6ae4d7ae0edf8f558136de426324defd8dc2e7fdc551b43b870d8b5a19faf4d6"
+  },
+  {
+    "path": "research/r13-r14/read_original_app_logs_wsl.py",
+    "source": "$WORKSPACE/vista-486-r13\\read_original_app_logs_wsl.py",
+    "sha256": "e12fb21d7741a9cef73b580f2f1e58dcefd2112de87b339bd7121ac8f92f54c7"
+  },
+  {
+    "path": "research/r13-r14/read_post_firstboot_wsl.py",
+    "source": "$WORKSPACE/vista-486-r13\\read_post_firstboot_wsl.py",
+    "sha256": "5bfc7bea653148bc4acb99a91fbe4ea43b1dfa97957d436bd71c59f81d05fa7d"
+  },
+  {
+    "path": "research/r13-r14/read_process_work.py",
+    "source": "$WORKSPACE/vista-486-r13\\read_process_work.py",
+    "sha256": "565eeebf659f8c34dea46d5dfbb009db262392f1f3d46044aabbc0d6028c2240"
+  },
+  {
+    "path": "research/r13-r14/read_rc3_live_wsl.py",
+    "source": "$WORKSPACE/vista-486-r13\\read_rc3_live_wsl.py",
+    "sha256": "0209aafa8e80de22da4dbde57620bed9db17ad7f5317aed42a4e241a07a93236"
+  },
+  {
+    "path": "research/r13-r14/read_retry_hive_wsl.py",
+    "source": "$WORKSPACE/vista-486-r13\\read_retry_hive_wsl.py",
+    "sha256": "62b9f22eb214e923fdb205efbc41c14fa4c9fc620666bf27ee984b7fd7793765"
+  },
+  {
+    "path": "research/r13-r14/read_setupcl_state.py",
+    "source": "$WORKSPACE/vista-486-r13\\read_setupcl_state.py",
+    "sha256": "00f8686f755cabaa9a6958c467e2be6bb03f51557c349a7046883abf9515e45b"
+  },
+  {
+    "path": "research/r13-r14/read_winsat_live_wsl.py",
+    "source": "$WORKSPACE/vista-486-r13\\read_winsat_live_wsl.py",
+    "sha256": "fc9922939ffb4b593df1b25af08a79e2201e34e0120735727313dbd02b6f864c"
+  },
+  {
+    "path": "research/r13-r14/refresh_ram_scan.py",
+    "source": "$WORKSPACE/vista-486-r13\\refresh_ram_scan.py",
+    "sha256": "d728048132bd433f5d94e7783e29558eae3df6beee0c9fbd8bab51be77f6c874"
+  },
+  {
+    "path": "research/r13-r14/restore_optical_retry.py",
+    "source": "$WORKSPACE/vista-486-r13\\restore_optical_retry.py",
+    "sha256": "5435c08b19ed99a218f6b9e0c50fc53464cdb5fc928d104bb67a0bf32c91cab8"
+  },
+  {
+    "path": "research/r13-r14/save_failure_ram.py",
+    "source": "$WORKSPACE/vista-486-r13\\save_failure_ram.py",
+    "sha256": "4a213f49c66d1ffba0e8afb665224fc28aa1c692cb9ffaa7ef47434670e56968"
+  },
+  {
+    "path": "research/r13-r14/save_firstboot_checkpoint.py",
+    "source": "$WORKSPACE/vista-486-r13\\save_firstboot_checkpoint.py",
+    "sha256": "8b4862e5c78a37347d28e00f5b5c3f7761291ab260524dc42dbf515838bb0346"
+  },
+  {
+    "path": "research/r13-r14/stage2lib.py",
+    "source": "$WORKSPACE/vista-486-r13\\stage2lib.py",
+    "sha256": "ca78de01054394b6bd08e1896ec07e2a3f155b1802ade80e8e8ef8c2b1422c71"
+  },
+  {
+    "path": "research/r13-r14/stop_trial_for_bios_fix.py",
+    "source": "$WORKSPACE/vista-486-r13\\stop_trial_for_bios_fix.py",
+    "sha256": "ae5c8991f89ff9ea45ff80cb27c24a71c439b183f5baa1a4c02abb2b05e54635"
+  },
+  {
+    "path": "research/r13-r14/stream_apc_ring.py",
+    "source": "$WORKSPACE/vista-486-r13\\stream_apc_ring.py",
+    "sha256": "08b50006ba27640bfd49af4766519d5cb1ee6c8321ab02b94225d95bf141eb33"
+  },
+  {
+    "path": "research/r13-r14/summarize_install_logs.py",
+    "source": "$WORKSPACE/vista-486-r13\\summarize_install_logs.py",
+    "sha256": "d280c96c6c517b7377a6cc1605a0c12f61455cf4588b3b03e3ee4ef40be00f15"
+  },
+  {
+    "path": "research/r13-r14/symbolize_shell_error.py",
+    "source": "$WORKSPACE/vista-486-r13\\symbolize_shell_error.py",
+    "sha256": "484d40c1bdae83c5075e6e455f383e834ae7fab9030b7a7032a0a13a17571a96"
+  },
+  {
+    "path": "research/r13-r14/symbols.py",
+    "source": "$WORKSPACE/vista-486-r13\\symbols.py",
+    "sha256": "a0c16182865775b885e6d502d70dff9db15dd8b21d573b2fd743933b0a2760b3"
+  },
+  {
+    "path": "research/r13-r14/test_apc_trace_kernel.py",
+    "source": "$WORKSPACE/vista-486-r13\\test_apc_trace_kernel.py",
+    "sha256": "798952d18235c33f5d5a58889abc5658f5db2ff2ea693d856e14c993ba0e8511"
+  },
+  {
+    "path": "research/r13-r14/test_bridge_fixture.py",
+    "source": "$WORKSPACE/vista-486-r13\\test_bridge_fixture.py",
+    "sha256": "25ed36e40e9a11d9d9f74e79ff67ead143bd05dcf6c219b0bb195a6a7367da93"
+  },
+  {
+    "path": "research/r13-r14/test_cas4.py",
+    "source": "$WORKSPACE/vista-486-r13\\test_cas4.py",
+    "sha256": "90a47cee8dae2bb3c56be25b10d11bebc3b287ca549834847a4d1496d070efc9"
+  },
+  {
+    "path": "research/r13-r14/test_ci_catalog_init.py",
+    "source": "$WORKSPACE/vista-486-r13\\test_ci_catalog_init.py",
+    "sha256": "504592c723d4fdbf23dfebb0eae4f767d499105847ae660f5189370927a3c01a"
+  },
+  {
+    "path": "research/r13-r14/test_ci_phase2.py",
+    "source": "$WORKSPACE/vista-486-r13\\test_ci_phase2.py",
+    "sha256": "e4f03cc35cfb3f2be6defb3d04ccba0ed8d2ba149e8b3aaa63b42bc0f24bc903"
+  },
+  {
+    "path": "research/r13-r14/test_ci_policy.py",
+    "source": "$WORKSPACE/vista-486-r13\\test_ci_policy.py",
+    "sha256": "db74ddc32e8d1373eb1e32febe172f37689005f14a671a75e613682b94592781"
+  },
+  {
+    "path": "research/r13-r14/test_cpu_route_native_hal.py",
+    "source": "$WORKSPACE/vista-486-r13\\test_cpu_route_native_hal.py",
+    "sha256": "a8515b26b68eace469d5566e8cbe49c36b3ce0a6b45fe674cd9eae6ec1c9620c"
+  },
+  {
+    "path": "research/r13-r14/test_driver_cas.py",
+    "source": "$WORKSPACE/vista-486-r13\\test_driver_cas.py",
+    "sha256": "dc5a31d59716a4bb30f31e8593616faaf440b29e708f0ee2461cffb63cd888f3"
+  },
+  {
+    "path": "research/r13-r14/test_grub_cpu_selector.py",
+    "source": "$WORKSPACE/vista-486-r13\\test_grub_cpu_selector.py",
+    "sha256": "984fb3c22b516932c28850ff08fbf3a6b934da1d948fe2324f7dbfcc072295fa"
+  },
+  {
+    "path": "research/r13-r14/test_native_loader_filters.py",
+    "source": "$WORKSPACE/vista-486-r13\\test_native_loader_filters.py",
+    "sha256": "b3ebf0ef4db12b0e30d7358ba8923fff5d5c185bb2de78d6a507fad6193daee4"
+  },
+  {
+    "path": "research/r13-r14/test_native_microcode_guard.py",
+    "source": "$WORKSPACE/vista-486-r13\\test_native_microcode_guard.py",
+    "sha256": "763eb3f5a4acdd9abd7ff7ee14abc61d69d362c148054236a3a78fefb30e36e4"
+  },
+  {
+    "path": "research/r13-r14/test_nocpuid.py",
+    "source": "$WORKSPACE/vista-486-r13\\test_nocpuid.py",
+    "sha256": "e103930f3e23d6dd66cf43ff7501e16d8e6742905e9e7445f3dc4073066a442a"
+  },
+  {
+    "path": "research/r13-r14/test_winsat_guard.py",
+    "source": "$WORKSPACE/vista-486-r13\\test_winsat_guard.py",
+    "sha256": "dd12214ce5258149a1d9496ba8cf4a6a23760194d9fe075b8891b15be8c1c8b1"
+  },
+  {
+    "path": "research/r13-r14/trace_reset.py",
+    "source": "$WORKSPACE/vista-486-r13\\trace_reset.py",
+    "sha256": "95e7093cc6e0752b336b868d9e1a6d42de8e50950f218a9dfa43baf41b8b639f"
+  },
+  {
+    "path": "research/r13-r14/verify_active_patches.py",
+    "source": "$WORKSPACE/vista-486-r13\\verify_active_patches.py",
+    "sha256": "d565b49fbf69266286eea1928a8f3b22e9dfb5893d45745a9e891ff0ed3fd3d1"
+  },
+  {
+    "path": "research/r13-r14/verify_loaded_boot.py",
+    "source": "$WORKSPACE/vista-486-r13\\verify_loaded_boot.py",
+    "sha256": "b9503c7448208493b3dbc5727137e71ba58322ce4b647cabc9078cb7ce54b02f"
+  },
+  {
+    "path": "research/r13-r14/verify_mapped_retry_state.py",
+    "source": "$WORKSPACE/vista-486-r13\\verify_mapped_retry_state.py",
+    "sha256": "f923803b53c2d8545efd7f559cb0cb7dfea9ba48829d53da45910f48a10087b4"
+  },
+  {
+    "path": "research/r13-r14/verify_native_runtime.py",
+    "source": "$WORKSPACE/vista-486-r13\\verify_native_runtime.py",
+    "sha256": "635904fc0cb8734dae0837d721adaaf163a4912dbb2c5f930464cfaa9063499f"
+  },
+  {
+    "path": "research/r13-r14/verify_native_setup.py",
+    "source": "$WORKSPACE/vista-486-r13\\verify_native_setup.py",
+    "sha256": "940886c2e771d34fb9ecd9f71072897ce207dc76ee64fced974afbd17e5665a4"
+  },
+  {
+    "path": "research/r13-r14/verify_runtime_ci_phase2.py",
+    "source": "$WORKSPACE/vista-486-r13\\verify_runtime_ci_phase2.py",
+    "sha256": "4e87c076fd5ba43954fa80bbc12358a165345599f056fc57faa9a1f876fec13e"
+  },
+  {
+    "path": "research/r13-r14/watch_bugcheck.py",
+    "source": "$WORKSPACE/vista-486-r13\\watch_bugcheck.py",
+    "sha256": "c82fc35c22e5896f55f72e3d467c9f88e127088da8b1dc2c5c3490b5bec5dc4c"
+  },
+  {
+    "path": "research/r13-r14/wim_read.py",
+    "source": "$WORKSPACE/vista-486-r13\\wim_read.py",
+    "sha256": "ba4e19010fbaa262302b160f14bf669136684e32f84bd0ad9013e8d49ae777c6"
+  },
+  {
+    "path": "research/r1-r12/audit_components.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\audit_components.py",
+    "sha256": "abe27f40ff8be8b026887a0363f731503adec5492086a91e25a03aff6b63bcbc"
+  },
+  {
+    "path": "research/r1-r12/audit_media_isa7.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\audit_media_isa7.py",
+    "sha256": "44e146da86588f4388d8fa5cad46d58aa8c1eb485062958aab491d8203f480bd"
+  },
+  {
+    "path": "research/r1-r12/audit_readiness5.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\audit_readiness5.py",
+    "sha256": "8688ff478eb3b4469932a92e63c1f8f4c61a65a616920919328184c2ce11b781"
+  },
+  {
+    "path": "research/r1-r12/audit_stage6.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\audit_stage6.py",
+    "sha256": "d5c52858f0eb29fa738cf88cdf5af5d0894958d0958ab2043510a105a6f775e8"
+  },
+  {
+    "path": "research/r1-r12/audit_vista_kernel.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\audit_vista_kernel.py",
+    "sha256": "e4a793ec8b906d5ac361561b343b08051798683009ec6aac5f4ed184c6720b70"
+  },
+  {
+    "path": "research/r1-r12/build_bcd7.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\build_bcd7.py",
+    "sha256": "5ec34ade99473946e57adb2c965fc592d6477e5c9b16fd304da774b0ae4f7e27"
+  },
+  {
+    "path": "research/r1-r12/build_bootmgr5.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\build_bootmgr5.py",
+    "sha256": "2366887801811b1a6ac16ae72316f0f6c176bc1f17ce3535b7fa45b98b69a68a"
+  },
+  {
+    "path": "research/r1-r12/build_ci7.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\build_ci7.py",
+    "sha256": "115082eb9d512d3fa68b66978be77b6929f96dc62db39192df372a3c4530b410"
+  },
+  {
+    "path": "research/r1-r12/build_clock7.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\build_clock7.py",
+    "sha256": "557eca3f93fbfd9e66f1676401145880841ef40a588344e14de8e86f9d175026"
+  },
+  {
+    "path": "research/r1-r12/build_kernel_ud7.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\build_kernel_ud7.py",
+    "sha256": "cc1ddb88fd4a236d797ef8658d34358b48c81feb6401a4bfec78ed32580a751c"
+  },
+  {
+    "path": "research/r1-r12/build_media_plan7.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\build_media_plan7.py",
+    "sha256": "26d8491cee943df8f8c3e004ba995a2d1f3200c74ec7b8acda8d3c2a3b761793"
+  },
+  {
+    "path": "research/r1-r12/build_stage4.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\build_stage4.py",
+    "sha256": "173da6b791f3aff5d0b96638e4d28c70532b678bfa13f50fed65a749026a855c"
+  },
+  {
+    "path": "research/r1-r12/build_stage5.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\build_stage5.py",
+    "sha256": "7f717775b387a4920f865af083883408f5379b28386609487a17674941b8f817"
+  },
+  {
+    "path": "research/r1-r12/build_stage6.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\build_stage6.py",
+    "sha256": "9cf54b588ea3bf57b621465f8c39ea0e40532f65220bb440a4bb35b3dad8a2cf"
+  },
+  {
+    "path": "research/r1-r12/common.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\common.py",
+    "sha256": "90424db8b3270a012a6ce6bda587b922ff28439681a2337f62aa69894eab25bd"
+  },
+  {
+    "path": "research/r1-r12/cx8_primitive.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\cx8_primitive.py",
+    "sha256": "f0efc9e3f134fe5f57a479ca2f0d0358fabf769c878b0a150c8adcd4a6183de9"
+  },
+  {
+    "path": "research/r1-r12/cx8_primitive_v2.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\cx8_primitive_v2.py",
+    "sha256": "1d386376f8dbf3e13f51e4cc6be2bdc15beb5bceee764fabc0d6b63c523eb948"
+  },
+  {
+    "path": "research/r1-r12/cx8_sites.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\cx8_sites.py",
+    "sha256": "88d05a1ae8b1ff7eb84353b98be4de4fc9ff0d4f534679935eaf361b12e7df41"
+  },
+  {
+    "path": "research/r1-r12/cycle_scale5.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\cycle_scale5.py",
+    "sha256": "53759ee7294019248e608e9623796e43b57f54a6e5eb714fa13444926cb76e07"
+  },
+  {
+    "path": "research/r1-r12/etapa10/build_iso10.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa10\\build_iso10.py",
+    "sha256": "90b701cdc5f1f0753ea770c1678cc0f022a54e7724437da6c85e6b4f64fee28d"
+  },
+  {
+    "path": "research/r1-r12/etapa10/build_wims10.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa10\\build_wims10.py",
+    "sha256": "b7766b5e44bc0d9382cea252ba1ba7b218529f99e4ac46d7e0a08a3b6a618fbb"
+  },
+  {
+    "path": "research/r1-r12/etapa10/context10.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa10\\context10.py",
+    "sha256": "7cae89926be12a08bd2fd85522e5329604a5cbcfb7198eb26c13cf8d531a5de3"
+  },
+  {
+    "path": "research/r1-r12/etapa10/verify_iso10.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa10\\verify_iso10.py",
+    "sha256": "9b0ff7065e4bd098c7bbe4074720a3f40fc5415ed615e825f1b2cedebefbec03"
+  },
+  {
+    "path": "research/r1-r12/etapa11/audit_loader.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa11\\audit_loader.py",
+    "sha256": "69e4100740a86358a62e4ee356df8acdcad3e8d96f02d2246fb6eb363ecebd64"
+  },
+  {
+    "path": "research/r1-r12/etapa11/audit_r11_first_reboot.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa11\\audit_r11_first_reboot.py",
+    "sha256": "e38776f06f36732c6de8890100edbb6696b14b557c8494c28a19a782cd55f75d"
+  },
+  {
+    "path": "research/r1-r12/etapa11/bootmgr_envelope11.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa11\\bootmgr_envelope11.py",
+    "sha256": "09b24f18475bc4ff9275183942d428e7377886afef5c0bdba77664e8f982519f"
+  },
+  {
+    "path": "research/r1-r12/etapa11/build_media_r10.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa11\\build_media_r10.py",
+    "sha256": "405ee611b1a5c65f3ac1e2bf93060d98a5c40059e3ccbb5fb8a67177485926a5"
+  },
+  {
+    "path": "research/r1-r12/etapa11/build_media_r11.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa11\\build_media_r11.py",
+    "sha256": "1130fb6e8b93353b43791c0e648076a72a2445cefd0003d6f9380a3e01481403"
+  },
+  {
+    "path": "research/r1-r12/etapa11/build_media_r12.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa11\\build_media_r12.py",
+    "sha256": "e601048b945baaff53e76b18e3c424eeb3b1d21ceffe5230d5d08e4e77b78fb6"
+  },
+  {
+    "path": "research/r1-r12/etapa11/build_media_r2.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa11\\build_media_r2.py",
+    "sha256": "35ca814d7d48aa2b68e3da2ef8e25023f401001ec26858d5a569f235cca7fc86"
+  },
+  {
+    "path": "research/r1-r12/etapa11/build_media_r3.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa11\\build_media_r3.py",
+    "sha256": "c98147a8086f13d518c4fd09e822bb32e1b237a14865fa5665b63f5ffaac92fb"
+  },
+  {
+    "path": "research/r1-r12/etapa11/build_media_r4.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa11\\build_media_r4.py",
+    "sha256": "5b35b441a2a53d0de41c91548948cdca73172653e482042b7972cc7d3c8f2342"
+  },
+  {
+    "path": "research/r1-r12/etapa11/build_media_r5.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa11\\build_media_r5.py",
+    "sha256": "d8bc4b7bacf3b8578035c947ad567dfc29a376fefb7ca5e9ab7132eb666b0943"
+  },
+  {
+    "path": "research/r1-r12/etapa11/build_media_r6.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa11\\build_media_r6.py",
+    "sha256": "3ad0819e1b7d0fb3ca6cabb9cbac43cb227455bb73e8d001c87766b05d72191e"
+  },
+  {
+    "path": "research/r1-r12/etapa11/build_media_r7.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa11\\build_media_r7.py",
+    "sha256": "0bbbd520dedf56498956b751c123703bfe0ec5c584ca016a8aaedb10058cb51d"
+  },
+  {
+    "path": "research/r1-r12/etapa11/build_media_r8.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa11\\build_media_r8.py",
+    "sha256": "8ea145575b55c9130469a6cae0838c9b12665c3a6d9eb7066684a31238fbbab4"
+  },
+  {
+    "path": "research/r1-r12/etapa11/build_media_r9.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa11\\build_media_r9.py",
+    "sha256": "5c3a90d54e65634c8380de31aec5b433806e967ef4af07edb74d84dfaa37f334"
+  },
+  {
+    "path": "research/r1-r12/etapa11/direct_kernel_cx8.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa11\\direct_kernel_cx8.py",
+    "sha256": "f03456e18109497b90ae7ec9bdf1077dfa93974ee7f907c7e1a58ce67d908cd1"
+  },
+  {
+    "path": "research/r1-r12/etapa11/finish_media_r12.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa11\\finish_media_r12.py",
+    "sha256": "30ea5b994f0745910cfb48b8b942378169159157aeb4bb04883797c6a3cf8a2d"
+  },
+  {
+    "path": "research/r1-r12/etapa11/fix_interrupt_template.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa11\\fix_interrupt_template.py",
+    "sha256": "4ee5f5264d977bb4a2d0a68a7a783d32fae7f26a971dde51cbf576220287ee4c"
+  },
+  {
+    "path": "research/r1-r12/etapa11/fix_kernel_alignment.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa11\\fix_kernel_alignment.py",
+    "sha256": "9b05e84aa990c41a82bd0b794f6b0e4ee398ff1cb72da8468babe8aae649fa53"
+  },
+  {
+    "path": "research/r1-r12/etapa11/fix_loader_signature12.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa11\\fix_loader_signature12.py",
+    "sha256": "be1d2b2c4568de6803bb7b179fbe9f30f8ade9efcf4cb9dd058bd251ef9640df"
+  },
+  {
+    "path": "research/r1-r12/etapa11/fix_pit_boundary10.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa11\\fix_pit_boundary10.py",
+    "sha256": "cc3ecbe3084a3e01e3e9d1cad87c981621aa545d3c1d7b11bd65c02f38320878"
+  },
+  {
+    "path": "research/r1-r12/etapa11/fix_pit_boundary9.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa11\\fix_pit_boundary9.py",
+    "sha256": "d675cc74f823821a8e5ba64521f841148a1abc30108e00a3ef7d3f1eb6e727b5"
+  },
+  {
+    "path": "research/r1-r12/etapa11/fix_pit_phase.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa11\\fix_pit_phase.py",
+    "sha256": "d81999e8675bf5d029d3010b1659a4a73d0bddd43f84fa044cd3aa067ece99c5"
+  },
+  {
+    "path": "research/r1-r12/etapa11/fix_pit_reload8.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa11\\fix_pit_reload8.py",
+    "sha256": "5828f11ff346d8756014e1b51e34962f737f12f29ee0b47923f3b9bf688e186a"
+  },
+  {
+    "path": "research/r1-r12/etapa11/inspect_d1.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa11\\inspect_d1.py",
+    "sha256": "557d69c1aa286ba8c249594f17a35acc96edf0c0f6371e3825b6853954068340"
+  },
+  {
+    "path": "research/r1-r12/etapa11/inspect_early_r8.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa11\\inspect_early_r8.py",
+    "sha256": "2995e9ec7deb01fdfce26c52ce50308224ba2e2f69c2987a0396a547fe9b1445"
+  },
+  {
+    "path": "research/r1-r12/etapa11/inspect_loader_signature12.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa11\\inspect_loader_signature12.py",
+    "sha256": "429f28bbc51eab0407f901bd4b6fd6b09f06260241bf373ba9b960d5202b11dd"
+  },
+  {
+    "path": "research/r1-r12/etapa11/kernel_progress.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa11\\kernel_progress.py",
+    "sha256": "de5f7f6140fcba7e5b9dc8e2b049121bc343c312bd1c54cdd779d6d20433b6c9"
+  },
+  {
+    "path": "research/r1-r12/etapa11/normalize_pe.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa11\\normalize_pe.py",
+    "sha256": "d9cd6b75a265e66571a18f585df7670e46e6145d169a66b07f335188cfc0d0f7"
+  },
+  {
+    "path": "research/r1-r12/etapa11/observe_signature_probe12.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa11\\observe_signature_probe12.py",
+    "sha256": "872d49d1696253b4ae5d976270d7aec82819311446d0176b12d5727398d7ff8f"
+  },
+  {
+    "path": "research/r1-r12/etapa11/observe_trial.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa11\\observe_trial.py",
+    "sha256": "10977900dbbed2e5c2fde216abfc63fd4597f76b21b4f3f02ae2c1d00512877f"
+  },
+  {
+    "path": "research/r1-r12/etapa11/patch_signature_probe12_wsl.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa11\\patch_signature_probe12_wsl.py",
+    "sha256": "3689649f553f49c90cc50b626e3723c2c2e17e4cb49c270160073996b40e41d4"
+  },
+  {
+    "path": "research/r1-r12/etapa11/pit_boundary10.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa11\\pit_boundary10.py",
+    "sha256": "1c7c83818f1cd821823b0050fb38e9b50e532691872fffb82817e045747f4d9b"
+  },
+  {
+    "path": "research/r1-r12/etapa11/pit_reload8.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa11\\pit_reload8.py",
+    "sha256": "dc056edf4148a6681ade2a7749389d30fae782128ba7f5b857444257a1e5c32d"
+  },
+  {
+    "path": "research/r1-r12/etapa11/prepare_clean_r10.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa11\\prepare_clean_r10.py",
+    "sha256": "6889212c1ea3b9eb010f121efb84f2c2df6c2ccb7ed93f3aee70ed038ecb7d2c"
+  },
+  {
+    "path": "research/r1-r12/etapa11/prepare_clean_r11.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa11\\prepare_clean_r11.py",
+    "sha256": "cd9df4173fef842ec972c3aafd94d65589db8b7291e31d994a50e938027d7761"
+  },
+  {
+    "path": "research/r1-r12/etapa11/prepare_revision.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa11\\prepare_revision.py",
+    "sha256": "95df2d059d411d2f5ec5798cab5f2c6e31204f1fb7b471028354d2c1870bd7ed"
+  },
+  {
+    "path": "research/r1-r12/etapa11/prepare_signature_probe12.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa11\\prepare_signature_probe12.py",
+    "sha256": "7051ef920d5b274db348e30f649cfbedf085cd0c8aacc302b2074cff57a5030f"
+  },
+  {
+    "path": "research/r1-r12/etapa11/prepare_trial.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa11\\prepare_trial.py",
+    "sha256": "1010a1e8470342f944d91ad6e346ef1d1b2d32196192cf0ec5b48c815c09f027"
+  },
+  {
+    "path": "research/r1-r12/etapa11/read_bootmgr_state.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa11\\read_bootmgr_state.py",
+    "sha256": "69e4fed1a96b331febbc04985fc62ceaf82679873201554b2ef34b12bc348678"
+  },
+  {
+    "path": "research/r1-r12/etapa11/read_hal_state.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa11\\read_hal_state.py",
+    "sha256": "23d20a7a0f8d75fd873af8fafc2e73c0985f3cc6440c39012ef1dfec667ff4b5"
+  },
+  {
+    "path": "research/r1-r12/etapa11/read_probe12_reboot_wsl.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa11\\read_probe12_reboot_wsl.py",
+    "sha256": "b1ac720b45f0f71df89002e46f5d808527a7a52be7bba6bd75f31a19f6e0deec"
+  },
+  {
+    "path": "research/r1-r12/etapa11/read_r10_panther_wsl.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa11\\read_r10_panther_wsl.py",
+    "sha256": "2c8c2b3c60cb41815c7c0e2cf8131e86ccb0c85e417a9cac3b6b1597ce2228a4"
+  },
+  {
+    "path": "research/r1-r12/etapa11/read_r11_first_reboot_wsl.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa11\\read_r11_first_reboot_wsl.py",
+    "sha256": "5923d639620e64062a90d19e07ec327a063e69676e5f97ece487b7ddb8eb5f4b"
+  },
+  {
+    "path": "research/r1-r12/etapa11/read_setup_wait9.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa11\\read_setup_wait9.py",
+    "sha256": "2d86a70d94e401131b228427bca45d7406e795ea263fc186fda76252b706555f"
+  },
+  {
+    "path": "research/r1-r12/etapa11/record_bootmgr_r11.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa11\\record_bootmgr_r11.py",
+    "sha256": "7a9afa2867865dcf46f80ab2c01c18732fe5ca0a347b1845ee2ea9d22566adbf"
+  },
+  {
+    "path": "research/r1-r12/etapa11/record_r11_signature_failure.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa11\\record_r11_signature_failure.py",
+    "sha256": "4e755402c48b61251fbbdefa02e835bfc26c6c69807218da6d336aec48e23128"
+  },
+  {
+    "path": "research/r1-r12/etapa11/record_r11_trial.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa11\\record_r11_trial.py",
+    "sha256": "959fb78ccf2dd6fe559378937d08277380f7e61aaf6dc74e2e15b57327db249f"
+  },
+  {
+    "path": "research/r1-r12/etapa11/record_r7_failure.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa11\\record_r7_failure.py",
+    "sha256": "c24037cfa578ea68cac71ba8371a6470776d041562ccad7afb387c435e5f75bd"
+  },
+  {
+    "path": "research/r1-r12/etapa11/record_signature_r12.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa11\\record_signature_r12.py",
+    "sha256": "95a357124c05b62863e0fa5dc45366554ad15e72247fa7d26a776fd9e4ce698a"
+  },
+  {
+    "path": "research/r1-r12/etapa11/setup_error_logs.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa11\\setup_error_logs.py",
+    "sha256": "e28a7fad56d5e4be2b5616c15987ee8e9d835da7403c9b422affafff7717cd02"
+  },
+  {
+    "path": "research/r1-r12/etapa11/test_bootmgr_envelope11.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa11\\test_bootmgr_envelope11.py",
+    "sha256": "717d6f21afa6b577103189bfefae1ea992aafe9f038e04b16d7bb5e45fb53d4f"
+  },
+  {
+    "path": "research/r1-r12/etapa11/test_direct_kernel_cx8.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa11\\test_direct_kernel_cx8.py",
+    "sha256": "7693e72cb628aa0ebf0db594190904799665695db56dce0ea1980804ddd4c267"
+  },
+  {
+    "path": "research/r1-r12/etapa11/test_direct_replay.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa11\\test_direct_replay.py",
+    "sha256": "da8463d5d6ebb6ea251a145b4b5589c41589575a9bd97fb776579e7d8cbf1a4b"
+  },
+  {
+    "path": "research/r1-r12/etapa11/test_pit_boundary10.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa11\\test_pit_boundary10.py",
+    "sha256": "8665dd520ea691a7cd3d3855638a9954f02c22362ac1c39462d11355c9822238"
+  },
+  {
+    "path": "research/r1-r12/etapa11/test_pit_boundary9.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa11\\test_pit_boundary9.py",
+    "sha256": "de1a65ea0e2234a6d4f5b51f96d5aa917f5173ec3146edd3b6ee24cd25dfdc82"
+  },
+  {
+    "path": "research/r1-r12/etapa11/test_pit_reload8.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa11\\test_pit_reload8.py",
+    "sha256": "e5195dbdcfa6ea3c72a7bb95e868ae6ea9e5ea18c3cd15298a2ec1f19f7f3c53"
+  },
+  {
+    "path": "research/r1-r12/etapa11/vista_wait_types.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa11\\vista_wait_types.py",
+    "sha256": "50e4f042a5f9d602af5171d928c234038fba857dd302899b9eee430e5992e90d"
+  },
+  {
+    "path": "research/r1-r12/etapa8/audit_sources8.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa8\\audit_sources8.py",
+    "sha256": "32e0ab2eb07779b8d939d215ccc3f53f71fde05756392c802ff5b7339caa4be6"
+  },
+  {
+    "path": "research/r1-r12/etapa8/build_profile8.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa8\\build_profile8.py",
+    "sha256": "e28d8d8f33d2ca987ce1b337b7513c06674490f25ea90912c4d0f9b8413b2c92"
+  },
+  {
+    "path": "research/r1-r12/etapa8/guard8.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa8\\guard8.py",
+    "sha256": "a52b964f475873192df8384760d3d569e4caf74bae6fffabb916c7f417bcdaa8"
+  },
+  {
+    "path": "research/r1-r12/etapa8/inspect_loader8.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa8\\inspect_loader8.py",
+    "sha256": "1d33f5de8fc9417ebf54e22d93a252a318dd5dfb3b03c7ad085f5a4f6791c4da"
+  },
+  {
+    "path": "research/r1-r12/etapa8/run8.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa8\\run8.py",
+    "sha256": "7f8663d39d36c751aaf31a1853f946e86d830762de1726b46c777d2c44ee528a"
+  },
+  {
+    "path": "research/r1-r12/etapa8/test_aliases8.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa8\\test_aliases8.py",
+    "sha256": "3addffd0ae82e58eccd28283ed5744aa60ad9cf839861b56094dcbd8acfb740d"
+  },
+  {
+    "path": "research/r1-r12/etapa8/test_guard8.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa8\\test_guard8.py",
+    "sha256": "0c34c0ed5bd9b0e6dd3ba672a2a4142a2f739a743e89a7009ca33c806840afda"
+  },
+  {
+    "path": "research/r1-r12/etapa9/source_drive9.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa9\\source_drive9.py",
+    "sha256": "7c5fd74d72e31219cc30954ceb7c7beb850fc0fc9634347db0477237cd6db0cd"
+  },
+  {
+    "path": "research/r1-r12/etapa9/verify_wims9.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\etapa9\\verify_wims9.py",
+    "sha256": "58ad90c89bbee511e934e92f2a9e4307ca7bc190b764f596f906fc4dd0299baf"
+  },
+  {
+    "path": "research/r1-r12/explore_bootstrap7.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\explore_bootstrap7.py",
+    "sha256": "a79abbb61510978772c1742af9ac50c7b6425986b02a1289a07feb9251e4ecb2"
+  },
+  {
+    "path": "research/r1-r12/fixture_stage5.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\fixture_stage5.py",
+    "sha256": "094386bbfb492249ee173edf8b6181368ecb90a6c5bcafdcdf46d55211f528ec"
+  },
+  {
+    "path": "research/r1-r12/hal_486_tlb_candidate.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\hal_486_tlb_candidate.py",
+    "sha256": "9a85b68224ba204784bba89d2dc9da15ff192aa0db4f4908f38705429434c34f"
+  },
+  {
+    "path": "research/r1-r12/inspect_stage4.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\inspect_stage4.py",
+    "sha256": "f69d07c677115849516db8343be29f6a0b378862a415a480d99e28a8e36513cb"
+  },
+  {
+    "path": "research/r1-r12/inspect_stage6.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\inspect_stage6.py",
+    "sha256": "bf5c9adec5395f68e6ee8cee3f1d122435d9c65fdc9d26d3127eff2d211c411e"
+  },
+  {
+    "path": "research/r1-r12/inventory_media7.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\inventory_media7.py",
+    "sha256": "504dd80c2014747573ed50f1e7ed90c8ff22453713921b8539cdc46380f8213b"
+  },
+  {
+    "path": "research/r1-r12/lfh_candidate.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\lfh_candidate.py",
+    "sha256": "c43196c6cadb183cfa8b3fe270da4f7c95e0add1bd810c5d82ef5ba0941c8d71"
+  },
+  {
+    "path": "research/r1-r12/offline_hive7.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\offline_hive7.py",
+    "sha256": "e1b4466ddb960392fcc1a81a7acb4e090ed67ac63c4eaa02964da28d91668dcd"
+  },
+  {
+    "path": "research/r1-r12/package_vista_kernel.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\package_vista_kernel.py",
+    "sha256": "fe6aa216b4676ea16bb735808c0f3f03285a3b70de57f049e8c2d8447e7e0eb7"
+  },
+  {
+    "path": "research/r1-r12/pe_stage4.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\pe_stage4.py",
+    "sha256": "bc2d4f004de9609046920c1e24ffeaf4f09bb3509575f7d3005383dc8e15cf8f"
+  },
+  {
+    "path": "research/r1-r12/pit_clock_model.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\pit_clock_model.py",
+    "sha256": "a840db4c394d69c428dbd89ce69676bff84a7d35961cf8db18f53127e93338c6"
+  },
+  {
+    "path": "research/r1-r12/pit_counter_486.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\pit_counter_486.py",
+    "sha256": "2866080ab86758417d710a51e31d64540b9c59632f7c851c5713f3ad524cf714"
+  },
+  {
+    "path": "research/r1-r12/pit_dual7.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\pit_dual7.py",
+    "sha256": "a76105b0b61e01c7f7a5054ab59558364631d7bc743ac00e9f87c186f0c2ccf7"
+  },
+  {
+    "path": "research/r1-r12/pit_hal_backend4.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\pit_hal_backend4.py",
+    "sha256": "ac114406ed492eadcd949f36ac8c8693e44ca9718cd1d398b52b5a326fca92dd"
+  },
+  {
+    "path": "research/r1-r12/pit_hal_backend5.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\pit_hal_backend5.py",
+    "sha256": "9384d79cb449d21a81515e3e3f04c1aceea5d20b58b4cfc5975e23e5aeb9c492"
+  },
+  {
+    "path": "research/r1-r12/pit_reader.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\pit_reader.py",
+    "sha256": "04e9a78ba17b7d794fc0111b1f553cef40021b54648a980371a9d26f69845793"
+  },
+  {
+    "path": "research/r1-r12/preflight_stage6.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\preflight_stage6.py",
+    "sha256": "efbbeca0b3e1bb274b3fa67d73bea4e66a213c3f4df10e92a6ed1075b8745ac1"
+  },
+  {
+    "path": "research/r1-r12/read_setup7.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\read_setup7.py",
+    "sha256": "8721593961195c252e62507bd6e4dd0eddff64ba36f393db6d14801a2e0c7a8e"
+  },
+  {
+    "path": "research/r1-r12/recover_acpi7.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\recover_acpi7.py",
+    "sha256": "85cf887379e57a7d5cf319d0c976f78da34bf21a2e1748b9f70fd62e1c2a76b8"
+  },
+  {
+    "path": "research/r1-r12/recover_bootset7.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\recover_bootset7.py",
+    "sha256": "844dde575ebf2b528f32614349c98f84d62ff08d7a6fb5732dc72e0e67501519"
+  },
+  {
+    "path": "research/r1-r12/regress_cx8_stage4.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\regress_cx8_stage4.py",
+    "sha256": "b724c79bf0efc15ecd44d61d74e940362c3cea182dc92f62e16a3c1a10d76800"
+  },
+  {
+    "path": "research/r1-r12/regress_cx8_stage5.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\regress_cx8_stage5.py",
+    "sha256": "f5a0f2cdf68651143dee757955fc33f51eea2944401da44edfc4ab21a0a6590a"
+  },
+  {
+    "path": "research/r1-r12/regress_stage6.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\regress_stage6.py",
+    "sha256": "ceea98d9aa65f4abf7cb655821ba32e7a38c9e7d1a81ce1d4716f6ba7c28e663"
+  },
+  {
+    "path": "research/r1-r12/regress_stage7.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\regress_stage7.py",
+    "sha256": "add026f6557bb83f039e4cb6682e7ac97d05206df6c22012b167e2669d52f0ba"
+  },
+  {
+    "path": "research/r1-r12/run_isolated.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\run_isolated.py",
+    "sha256": "df80f4fd35b8b22e941414f75c6faa722b389eb6398243364ffc4ab91dcea712"
+  },
+  {
+    "path": "research/r1-r12/run_stage2.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\run_stage2.py",
+    "sha256": "b5a425fb1f4737a3f266b996caf786835663b3d5df0fd8648d879994b967fc25"
+  },
+  {
+    "path": "research/r1-r12/run_stage3.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\run_stage3.py",
+    "sha256": "792dd9f9bda04ef56f58234e09dddc93c2c5b275b619d1bd07f862df052d379c"
+  },
+  {
+    "path": "research/r1-r12/run_stage4.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\run_stage4.py",
+    "sha256": "336ec3d8698f5f04d5132fd8f6fc9a24fe178dc0b8330794bce002f74a500b87"
+  },
+  {
+    "path": "research/r1-r12/run_stage5.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\run_stage5.py",
+    "sha256": "bbbaa3830a859ae5acbf1a5676effb1fd486179c6c1535e2e18079c2a692c168"
+  },
+  {
+    "path": "research/r1-r12/run_stage6.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\run_stage6.py",
+    "sha256": "b3c65a63c29a15d7437dcc5203737fffa626d5a6fe701df76f8e2854921cb042"
+  },
+  {
+    "path": "research/r1-r12/run_stage7.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\run_stage7.py",
+    "sha256": "fcc6a0d9bc3a642ee26d3731bfe0c09f4f6f47eda7c9a445aac37196567cee11"
+  },
+  {
+    "path": "research/r1-r12/symbols_bootset7.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\symbols_bootset7.py",
+    "sha256": "22d5a564fa28c4cea3d88a435f4063bf27c9ff34f8a151d2b061e0c8edaf6f9d"
+  },
+  {
+    "path": "research/r1-r12/symbols_stage5.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\symbols_stage5.py",
+    "sha256": "9443465407eab38aebeabf7aaf3b88f7be8bbaa054392f582f8e88f2bf42d357"
+  },
+  {
+    "path": "research/r1-r12/test_acpi7.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\test_acpi7.py",
+    "sha256": "9210d1468080efce0ac1d9067561f16f1b86e746b41c9e7e9fe12beb765e1bd8"
+  },
+  {
+    "path": "research/r1-r12/test_bootmgr_stage5.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\test_bootmgr_stage5.py",
+    "sha256": "d2650430b3bcea519dc466e9a958f38565fb5a032f0774a6227ad8f11159f475"
+  },
+  {
+    "path": "research/r1-r12/test_bootstrap7.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\test_bootstrap7.py",
+    "sha256": "ac6e45fcd71440f0239151712b1957d367465053273f885b65a3ebe706c1ce80"
+  },
+  {
+    "path": "research/r1-r12/test_calibration_stage5.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\test_calibration_stage5.py",
+    "sha256": "bf0a0f4015746b1b3b6ce468caf908a9800dc07667d213f31b69bc8fa3dceae6"
+  },
+  {
+    "path": "research/r1-r12/test_ci_sha7.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\test_ci_sha7.py",
+    "sha256": "170c9bbfd7d4bdaaa7e5b2579480f1b8fc64a948dec9de18aa0b50fa8c5c293a"
+  },
+  {
+    "path": "research/r1-r12/test_ci_stage6.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\test_ci_stage6.py",
+    "sha256": "54b4f510fb182812365bc52bde50c90f098af5830afbf6f391b5df7dc4614478"
+  },
+  {
+    "path": "research/r1-r12/test_clock_integration7.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\test_clock_integration7.py",
+    "sha256": "919adc60f7c5b0b7515cdca501e9c20ae85428e7910827cbf1a87a8fb186e5c0"
+  },
+  {
+    "path": "research/r1-r12/test_clock_stage4.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\test_clock_stage4.py",
+    "sha256": "d285b4361f5e3e2923bfbfc399039821b2d30bbc07d19888ec3ba1d71486ec81"
+  },
+  {
+    "path": "research/r1-r12/test_clock_stage5.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\test_clock_stage5.py",
+    "sha256": "51c7e09c7fb683e46a930d1142ea50ea8977cec352d8f06f24a89b2bee2373e6"
+  },
+  {
+    "path": "research/r1-r12/test_cx8_faults.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\test_cx8_faults.py",
+    "sha256": "c8247b842837977ab7eb55ff7374055815905377f467365d7d4598001018af8b"
+  },
+  {
+    "path": "research/r1-r12/test_cx8_primitive.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\test_cx8_primitive.py",
+    "sha256": "395b915f95551b9ebf502926faca08c91dbabe8f0ba8b124fafb500123a58bff"
+  },
+  {
+    "path": "research/r1-r12/test_cx8_sites.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\test_cx8_sites.py",
+    "sha256": "5a9042a979fdfd8b00ef5a5d39dede91e3ace605903e3b6d6c6a53281c40bf6a"
+  },
+  {
+    "path": "research/r1-r12/test_cycle_sites5.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\test_cycle_sites5.py",
+    "sha256": "cd5a52704837c4f5c63f9ad4d392c91991a38a95c00c9d690cef3ba26772cde1"
+  },
+  {
+    "path": "research/r1-r12/test_dual7.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\test_dual7.py",
+    "sha256": "eda13bc3ce9c821a4435f35d7728e7899d46e1cc5b56e0c5a61d7c7a23f284f4"
+  },
+  {
+    "path": "research/r1-r12/test_early_stage5.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\test_early_stage5.py",
+    "sha256": "a14f3a239502af6b4905056864e12aae0a822c4f7da9c49239f729e590170d31"
+  },
+  {
+    "path": "research/r1-r12/test_hal_cr4_paths.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\test_hal_cr4_paths.py",
+    "sha256": "f45a35f230c9662cd4b625521cce290a40056835931b7da54914adc1e211f3ea"
+  },
+  {
+    "path": "research/r1-r12/test_isa_stage4.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\test_isa_stage4.py",
+    "sha256": "6ff7de953b5f78a197600674c0b0f1c4923230d7e3e0d2905c64da4aac24ff56"
+  },
+  {
+    "path": "research/r1-r12/test_lfh_candidate.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\test_lfh_candidate.py",
+    "sha256": "254335d9501cdef05a5c41fadd16221ab297f02d4aab1dd81e710f96a604d04b"
+  },
+  {
+    "path": "research/r1-r12/test_loader_policy5.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\test_loader_policy5.py",
+    "sha256": "19be91403ac02a74300cbb5c6846d3bfc3a9f7ac6c4da218b7bf8b82ee2d3de6"
+  },
+  {
+    "path": "research/r1-r12/test_microcode_stage5.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\test_microcode_stage5.py",
+    "sha256": "0e0e026bce56ae7d62370c748dedd73d01fa0187da72ae9726cb4c072fedce03"
+  },
+  {
+    "path": "research/r1-r12/test_ntdll_backoff.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\test_ntdll_backoff.py",
+    "sha256": "54da817b71eb7ceb8ffcfcc0c0d390b5ed5a0759273ab97682e4a15bfed474b9"
+  },
+  {
+    "path": "research/r1-r12/test_ntdll_stage5.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\test_ntdll_stage5.py",
+    "sha256": "a73152244dfb1957671b5dd3901384db27ff195d3bebdd71cef42fa7044d88aa"
+  },
+  {
+    "path": "research/r1-r12/test_pit_clock_model.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\test_pit_clock_model.py",
+    "sha256": "1ac4812f4186d4d2b26fd35acd502599522fdd72597afdc268648f86f65f8032"
+  },
+  {
+    "path": "research/r1-r12/test_pit_counter_486.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\test_pit_counter_486.py",
+    "sha256": "1e7c6482f0e0e35d9de4cfb3639dd72055c40d81785a5eb08dacfa9739d7bc8e"
+  },
+  {
+    "path": "research/r1-r12/test_pit_reader.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\test_pit_reader.py",
+    "sha256": "703458d50c0688cbe8c209759facb9752382392420b60415bc2382bd95a81f52"
+  },
+  {
+    "path": "research/r1-r12/test_preflight_stage6.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\test_preflight_stage6.py",
+    "sha256": "ba7724594590c26613ffea06c1ed54181570576f55504d21b9ad56ddeebbc91f"
+  },
+  {
+    "path": "research/r1-r12/test_timer_stage6.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\test_timer_stage6.py",
+    "sha256": "cdf448fac16998cccff79b41a8030707a8213b41cef8143a47d61eab91f8dac3"
+  },
+  {
+    "path": "research/r1-r12/test_transfer_stage5.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\test_transfer_stage5.py",
+    "sha256": "d4fe5ade23aef6355336dfafa7c16f03ba8806a19b1dde4d4e6e0407db81ec6c"
+  },
+  {
+    "path": "research/r1-r12/test_ud7.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\test_ud7.py",
+    "sha256": "8043a7b79c2390f0a8af2b416af29c3253211ea6591c48cf976882541283b499"
+  },
+  {
+    "path": "research/r1-r12/test_vista_bridge.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\test_vista_bridge.py",
+    "sha256": "d6fedf75c3a8ee2b71fe14c0efcd71c70f9fbd1ecb5b3f43260ba2de76c7ade5"
+  },
+  {
+    "path": "research/r1-r12/test_vista_cpu_detection.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\test_vista_cpu_detection.py",
+    "sha256": "2c4b62212993caea9d21ebe11c028c74bb534a2752195a422f17948bdc6c5b3c"
+  },
+  {
+    "path": "research/r1-r12/test_vista_kernel_cx8.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\test_vista_kernel_cx8.py",
+    "sha256": "0e7a693585d69b7150743ab7ecac37bf71b82e57fffc85187e080915f3172e90"
+  },
+  {
+    "path": "research/r1-r12/vista_cx8_bridge.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\vista_cx8_bridge.py",
+    "sha256": "7bacaa0b31e75bd2624e267c1a257339d9ba6fc5ea43c9f7e9848169195c988d"
+  },
+  {
+    "path": "research/r1-r12/vista_symbols.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\vista_symbols.py",
+    "sha256": "98d1d8fcd5ac6ec74ed1010a24d7ca76334e2c73f5c95524dae4d530a10f96a2"
+  },
+  {
+    "path": "research/r1-r12/vista_ud7.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\vista_ud7.py",
+    "sha256": "e1f772bd09bdbd86fdee53ab42fdb69a8658be9581e129ae2609bb0836026dd8"
+  },
+  {
+    "path": "research/r1-r12/wim_read7.py",
+    "source": "$WORKSPACE/Vista-486-r12-documentation-and-reproduction\\history\\implementacion\\wim_read7.py",
+    "sha256": "7a750b671f9f23265d3eeee98476937bbbc0c26dbaa557bdef9474ed1f568162"
+  },
+  {
+    "path": "research/r13-r14/vendor/bridge.py",
+    "source": "$WORKSPACE/vista-486-r13\\vendor\\bridge.py",
+    "sha256": "186cd42254ba34c6338dd9e97b9f9cdfa41a106a38af1b40425b5d815336b210"
+  },
+  {
+    "path": "research/r13-r14/vendor/cx8_primitive.py",
+    "source": "$WORKSPACE/vista-486-r13\\vendor\\cx8_primitive.py",
+    "sha256": "d9f7b98774d2138a7a075cbd8062e8f44ee170242421a91303145d48b14a4735"
+  },
+  {
+    "path": "research/r13-r14/vendor/cx8_primitive_v2.py",
+    "source": "$WORKSPACE/vista-486-r13\\vendor\\cx8_primitive_v2.py",
+    "sha256": "95d29cc5fca08026b3744ee89ad727a0a049d1e0f6e41bb440684cff90b928b4"
+  },
+  {
+    "path": "research/r13-r14/vendor/direct_driver_cas.py",
+    "source": "$WORKSPACE/vista-486-r13\\vendor\\direct_driver_cas.py",
+    "sha256": "59375ec89c9d0e0f61a038718e831e1f46cdb0ab10c94ec64aebc5470c35b835"
+  },
+  {
+    "path": "research/r13-r14/vendor/global_ud.py",
+    "source": "$WORKSPACE/vista-486-r13\\vendor\\global_ud.py",
+    "sha256": "4423f300eb60dc7570e7b4eb21df0134ce12b6329e11469947a3936a26eef81a"
+  },
+  {
+    "path": "research/r13-r14/vendor/pe_overlay.py",
+    "source": "$WORKSPACE/vista-486-r13\\vendor\\pe_overlay.py",
+    "sha256": "19bc18a538763116a1556ff1645cbf47db51123d31f3c635451f207773110fd8"
+  },
+  {
+    "path": "research/r13-r14/vendor/stage2lib.py",
+    "source": "$WORKSPACE/vista-486-r13\\vendor\\stage2lib.py",
+    "sha256": "92d9aed53b3935e9d7e9bdf358e038c9ae22df16328c6e4e21a04b13a7bea8d9"
+  },
+  {
+    "path": "research/r13-r14/vendor/symbols.py",
+    "source": "$WORKSPACE/vista-486-r13\\vendor\\symbols.py",
+    "sha256": "a0c16182865775b885e6d502d70dff9db15dd8b21d573b2fd743933b0a2760b3"
+  },
+  {
+    "path": "research/r13-r14/vendor/test_direct_driver_cas.py",
+    "source": "$WORKSPACE/vista-486-r13\\vendor\\test_direct_driver_cas.py",
+    "sha256": "a93eb7993aaa3f38ee723c2ffeb0100194e668b33f90ed5a77e6214e7f36b728"
+  },
+  {
+    "path": "research/r13-r14/vendor/wim_read.py",
+    "source": "$WORKSPACE/vista-486-r13\\vendor\\wim_read.py",
+    "sha256": "5490d0a9ab3c820b40b30b68ec2026111fd9bd5154b845b92633a857a15e8e32"
+  },
+  {
+    "path": "research/r13-r14/export_native_offsets.py",
+    "source": "$WORKSPACE/vista-486-r13/export_native_offsets.py",
+    "sha256": "a670cb0351836ce4af47358fb49b0cb31a3ad8c990bd085d4a8f5b19f787e44f"
+  }
+]

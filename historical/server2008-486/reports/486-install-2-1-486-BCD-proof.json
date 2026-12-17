@@ -1,0 +1,12 @@
+{
+  "status": "pass",
+  "source_sha256": "6d342574d12b6ada020a2d7b4f5a4d91d711ae52538b6b9c250dbb577dae578b",
+  "path": "C:\\Users\\user\\Downloads\\server2008-486\\hives\\486-install-2-1-486",
+  "sha256": "d96f390f9db606713dd525ca92e3db1a5af50b358b437d0255fbbf27cbe391ce",
+  "only_expected_values_changed": true,
+  "devices_paths_defaults_and_inheritance_preserved": true,
+  "only_native_DVD_boot_wim_path_relocated": false,
+  "loaders": 6,
+  "profile": "486",
+  "host_BCD_or_registry_modified": false
+}

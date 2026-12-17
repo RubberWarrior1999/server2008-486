@@ -1,0 +1,9 @@
+{
+  "source_sha256": "b5997f235b2e2742324165b1b9338c9a7a4c4ca895b2c61d7143c68fafcfa203",
+  "path": "$WORKSPACE/vista-486-r13\\bin\\ACPIBOOT-no-cr4.img",
+  "sha256": "e2bfad10e72d1d2da2f01a122af04726f7eccac7f818240bb57f089536c621f4",
+  "core_sectors": 269,
+  "FAT_partition_byte_identical": true,
+  "MBR_byte_identical": true,
+  "runtime_validated": false
+}

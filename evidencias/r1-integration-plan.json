@@ -1,0 +1,1252 @@
+{
+  "status": "prepared",
+  "target": "Server 2008 Enterprise Full",
+  "source_install_index": 2,
+  "output_install_index": 1,
+  "profiles": [
+    "486",
+    "native"
+  ],
+  "images": [
+    {
+      "profile": "486",
+      "wim": "boot",
+      "source_index": 1,
+      "output_index": 1,
+      "operations": [
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\486-ci.dll",
+          "bytes": 610304,
+          "sha256": "19b1d516f206c2322bd4dea41c28cae6f73960efd295ec2f14d4a076e789600d",
+          "image_path": "Windows\\System32\\ci.dll",
+          "kind": "ci",
+          "before_sha1": "610d6367d044e3cda1230a4778e332a450a051de"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\486-mcupdate_GenuineIntel.dll",
+          "bytes": 438744,
+          "sha256": "99b79e47da70549696606247d6fd6b03e00ab550d36b6b48947c99eca75205cd",
+          "image_path": "Windows\\System32\\mcupdate_GenuineIntel.dll",
+          "kind": "mcupdate",
+          "before_sha1": "f259d71e1b7603214b0dfea62d0e27fc01c0b533"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\486-ntdll.dll",
+          "bytes": 1188352,
+          "sha256": "cf7345884443eb6e43c42b97c049c9f1b2900af535a576321e342e3e90c4ba03",
+          "image_path": "Windows\\System32\\ntdll.dll",
+          "kind": "ntdll",
+          "before_sha1": "8618f3b335cc467574cc13cab11a798f0b46eb23"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\486-winload.exe",
+          "bytes": 1044480,
+          "sha256": "6389221ab9640f4891e9289d29cdd6aff9f0920af536b7dcda4c2e7917ed1248",
+          "image_path": "Windows\\System32\\winload.exe",
+          "kind": "winload",
+          "before_sha1": "da4b68d8fad5171af10f2166b5063ac0a475da06"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\dfsc.sys",
+          "bytes": 76800,
+          "sha256": "afcf117cf6d341243a01bbc24cb41d801253dde23bf0010e36a5e928e7c5e20b",
+          "image_path": "Windows\\System32\\drivers\\dfsc.sys",
+          "kind": "direct_driver",
+          "before_sha1": "df43aa2803d9578fd14ace65cb701fd74078c1a3"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\fltMgr.sys",
+          "bytes": 183296,
+          "sha256": "627053c1782845a8793df1a31033d81390b6e325d93c978909a5a7e7fdaeaa14",
+          "image_path": "Windows\\System32\\drivers\\fltMgr.sys",
+          "kind": "direct_driver",
+          "before_sha1": "800de3b62a371105969369113b3e6e141801b0f5"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\ksecdd.sys",
+          "bytes": 433152,
+          "sha256": "042c3b065d61a71a7bac0d04372f5d0192624d9bc7dd1d441841b445fe4f8374",
+          "image_path": "Windows\\System32\\drivers\\ksecdd.sys",
+          "kind": "direct_driver",
+          "before_sha1": "cb580ea3e16828c75b36f32058a984490bb23774"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\mrxsmb20.sys",
+          "bytes": 80896,
+          "sha256": "ba8a4b884902c273c290e9118696228aa605263126bc64e19e7241b0f54afbce",
+          "image_path": "Windows\\System32\\drivers\\mrxsmb20.sys",
+          "kind": "direct_driver",
+          "before_sha1": "512d7281e370073e6f17566a45e335baeeeb57de"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\netio.sys",
+          "bytes": 216064,
+          "sha256": "9dc470388115bb8af7fd4bfed0f3d347a82b7f55f5a8fbcbb9dd9cc4b710c2ad",
+          "image_path": "Windows\\System32\\drivers\\netio.sys",
+          "kind": "direct_driver",
+          "before_sha1": "d86b56289dadda2604ae884faf2d38feb7402af8"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\ntfs.sys",
+          "bytes": 1077248,
+          "sha256": "d8babf037ef1e7dc5adaed9d4dba3b811d88569fd03adc6a59f5d113a089ed17",
+          "image_path": "Windows\\System32\\drivers\\ntfs.sys",
+          "kind": "direct_driver",
+          "before_sha1": "beef20a9a8bd248b979f166aba3156ac323a6287"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\tcpip.sys",
+          "bytes": 890368,
+          "sha256": "dee05718f57ba7fc0f098b94df117dd87cd6ce6aebaf9b84f8189ca87d44cda5",
+          "image_path": "Windows\\System32\\drivers\\tcpip.sys",
+          "kind": "direct_driver",
+          "before_sha1": "3d6e57fd02dac53b895e08ae8fafed9ef3443991"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\wanarp.sys",
+          "bytes": 64000,
+          "sha256": "e1d52c8ef63a0219934174fc56ce836405816143fa5b33de1ef42dfbfc471e84",
+          "image_path": "Windows\\System32\\drivers\\wanarp.sys",
+          "kind": "direct_driver",
+          "before_sha1": "7e68d1f036daedd43e990939b869f98c93150736"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\hives\\486-boot-1-0-486",
+          "bytes": 28672,
+          "sha256": "6f3e0f417334ba16aa794759e3ac406b7207a7370f1e186e9064c70c2f5af582",
+          "image_path": "Windows\\System32\\config\\BCD-Template",
+          "kind": "Server_BCD",
+          "before_sha1": "4e7ee20fdb0da19385240615228d49435333b6f0"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\486-winload.exe",
+          "bytes": 1044480,
+          "sha256": "6389221ab9640f4891e9289d29cdd6aff9f0920af536b7dcda4c2e7917ed1248",
+          "image_path": "Windows\\System32\\Boot\\winload.exe",
+          "kind": "winload",
+          "before_sha1": "da4b68d8fad5171af10f2166b5063ac0a475da06"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\486-bootmgr",
+          "bytes": 328075,
+          "sha256": "807a90a8a7550bec842b0a696ada4cefaca244335f412603d2fd38d6b1494065",
+          "image_path": "Windows\\Boot\\PCAT\\bootmgr",
+          "kind": "packed_bootmgr",
+          "before_sha1": "bd45c3ed80cd3b3bdd0e57e83b1fa1a29340cfaf"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\hives\\486-boot-1-1-486",
+          "bytes": 20480,
+          "sha256": "7db5ae645f64490b433a4ac1a4f73ca95da35decf1f5579a747e0bbbed56b71a",
+          "image_path": "Windows\\Boot\\DVD\\PCAT\\BCD",
+          "kind": "Server_BCD",
+          "before_sha1": "ad24ad67f521bb077c5fd062e0b8bd3082966930"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\nt486krn.exe",
+          "bytes": 3649024,
+          "sha256": "40293e8a65f414a42ae3c38d72ceac1e02aea7c8db28fe2eddb7b29fe8458f45",
+          "image_path": "Windows/System32/nt486krn.exe",
+          "kind": "private_alias"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\hal486.dll",
+          "bytes": 211456,
+          "sha256": "5256b3e5452da0b1919009f1c749d38215a9d35f64e0cfb7d1525a1623f8ef19",
+          "image_path": "Windows/System32/hal486.dll",
+          "kind": "private_alias"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\hives\\486-boot-1-SYSTEM-diagnostic",
+          "bytes": 1605632,
+          "sha256": "1377185017002929705d85e579226f17720d7aba08b520e616286438b572c224",
+          "image_path": "Windows/System32/config/SYSTEM",
+          "kind": "Server_SYSTEM_AutoReboot_only",
+          "before_sha1": "054ee457b24350aae4fe419dbc34b2ada3a0764b"
+        }
+      ],
+      "preserve": [
+        {
+          "image_path": "Windows/System32/config/SAM",
+          "sha256": "5614ba83c12a8643bb78051366ee9127461da8f50cb833daa81f04777adc55fa"
+        },
+        {
+          "image_path": "Windows/System32/config/SOFTWARE",
+          "sha256": "730a0eb355736a1029528844d3e388568a404fe4fb33b5e41b640a36ad0aaf5b"
+        },
+        {
+          "image_path": "Windows/System32/config/SECURITY",
+          "sha256": "064f6889250db5febdeab2434b356a536460515bcf20be7aebb8314f47e69254"
+        }
+      ],
+      "BCD_templates": [
+        "Windows\\System32\\config\\BCD-Template",
+        "Windows\\Boot\\DVD\\PCAT\\BCD"
+      ]
+    },
+    {
+      "profile": "486",
+      "wim": "boot",
+      "source_index": 2,
+      "output_index": 2,
+      "operations": [
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\486-ci.dll",
+          "bytes": 610304,
+          "sha256": "19b1d516f206c2322bd4dea41c28cae6f73960efd295ec2f14d4a076e789600d",
+          "image_path": "Windows\\System32\\ci.dll",
+          "kind": "ci",
+          "before_sha1": "610d6367d044e3cda1230a4778e332a450a051de"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\486-mcupdate_GenuineIntel.dll",
+          "bytes": 438744,
+          "sha256": "99b79e47da70549696606247d6fd6b03e00ab550d36b6b48947c99eca75205cd",
+          "image_path": "Windows\\System32\\mcupdate_GenuineIntel.dll",
+          "kind": "mcupdate",
+          "before_sha1": "f259d71e1b7603214b0dfea62d0e27fc01c0b533"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\486-ntdll.dll",
+          "bytes": 1188352,
+          "sha256": "cf7345884443eb6e43c42b97c049c9f1b2900af535a576321e342e3e90c4ba03",
+          "image_path": "Windows\\System32\\ntdll.dll",
+          "kind": "ntdll",
+          "before_sha1": "8618f3b335cc467574cc13cab11a798f0b46eb23"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\486-winload.exe",
+          "bytes": 1044480,
+          "sha256": "6389221ab9640f4891e9289d29cdd6aff9f0920af536b7dcda4c2e7917ed1248",
+          "image_path": "Windows\\System32\\winload.exe",
+          "kind": "winload",
+          "before_sha1": "da4b68d8fad5171af10f2166b5063ac0a475da06"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\dfsc.sys",
+          "bytes": 76800,
+          "sha256": "afcf117cf6d341243a01bbc24cb41d801253dde23bf0010e36a5e928e7c5e20b",
+          "image_path": "Windows\\System32\\drivers\\dfsc.sys",
+          "kind": "direct_driver",
+          "before_sha1": "df43aa2803d9578fd14ace65cb701fd74078c1a3"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\fltMgr.sys",
+          "bytes": 183296,
+          "sha256": "627053c1782845a8793df1a31033d81390b6e325d93c978909a5a7e7fdaeaa14",
+          "image_path": "Windows\\System32\\drivers\\fltMgr.sys",
+          "kind": "direct_driver",
+          "before_sha1": "800de3b62a371105969369113b3e6e141801b0f5"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\ksecdd.sys",
+          "bytes": 433152,
+          "sha256": "042c3b065d61a71a7bac0d04372f5d0192624d9bc7dd1d441841b445fe4f8374",
+          "image_path": "Windows\\System32\\drivers\\ksecdd.sys",
+          "kind": "direct_driver",
+          "before_sha1": "cb580ea3e16828c75b36f32058a984490bb23774"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\mrxsmb20.sys",
+          "bytes": 80896,
+          "sha256": "ba8a4b884902c273c290e9118696228aa605263126bc64e19e7241b0f54afbce",
+          "image_path": "Windows\\System32\\drivers\\mrxsmb20.sys",
+          "kind": "direct_driver",
+          "before_sha1": "512d7281e370073e6f17566a45e335baeeeb57de"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\netio.sys",
+          "bytes": 216064,
+          "sha256": "9dc470388115bb8af7fd4bfed0f3d347a82b7f55f5a8fbcbb9dd9cc4b710c2ad",
+          "image_path": "Windows\\System32\\drivers\\netio.sys",
+          "kind": "direct_driver",
+          "before_sha1": "d86b56289dadda2604ae884faf2d38feb7402af8"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\ntfs.sys",
+          "bytes": 1077248,
+          "sha256": "d8babf037ef1e7dc5adaed9d4dba3b811d88569fd03adc6a59f5d113a089ed17",
+          "image_path": "Windows\\System32\\drivers\\ntfs.sys",
+          "kind": "direct_driver",
+          "before_sha1": "beef20a9a8bd248b979f166aba3156ac323a6287"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\tcpip.sys",
+          "bytes": 890368,
+          "sha256": "dee05718f57ba7fc0f098b94df117dd87cd6ce6aebaf9b84f8189ca87d44cda5",
+          "image_path": "Windows\\System32\\drivers\\tcpip.sys",
+          "kind": "direct_driver",
+          "before_sha1": "3d6e57fd02dac53b895e08ae8fafed9ef3443991"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\wanarp.sys",
+          "bytes": 64000,
+          "sha256": "e1d52c8ef63a0219934174fc56ce836405816143fa5b33de1ef42dfbfc471e84",
+          "image_path": "Windows\\System32\\drivers\\wanarp.sys",
+          "kind": "direct_driver",
+          "before_sha1": "7e68d1f036daedd43e990939b869f98c93150736"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\hives\\486-boot-2-0-486",
+          "bytes": 28672,
+          "sha256": "c605b2296807b025bc625d304fd27c593a883480050dd2e3dda9310638533f10",
+          "image_path": "Windows\\System32\\config\\BCD-Template",
+          "kind": "Server_BCD",
+          "before_sha1": "4e7ee20fdb0da19385240615228d49435333b6f0"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\486-winload.exe",
+          "bytes": 1044480,
+          "sha256": "6389221ab9640f4891e9289d29cdd6aff9f0920af536b7dcda4c2e7917ed1248",
+          "image_path": "Windows\\System32\\Boot\\winload.exe",
+          "kind": "winload",
+          "before_sha1": "da4b68d8fad5171af10f2166b5063ac0a475da06"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\486-bootmgr",
+          "bytes": 328075,
+          "sha256": "807a90a8a7550bec842b0a696ada4cefaca244335f412603d2fd38d6b1494065",
+          "image_path": "Windows\\Boot\\PCAT\\bootmgr",
+          "kind": "packed_bootmgr",
+          "before_sha1": "bd45c3ed80cd3b3bdd0e57e83b1fa1a29340cfaf"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\hives\\486-boot-2-1-486",
+          "bytes": 20480,
+          "sha256": "dcfa3888bd00a64083568d7062b59513ac0e458cfd627e41dea402777ad2f7a2",
+          "image_path": "Windows\\Boot\\DVD\\PCAT\\BCD",
+          "kind": "Server_BCD",
+          "before_sha1": "ad24ad67f521bb077c5fd062e0b8bd3082966930"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\nt486krn.exe",
+          "bytes": 3649024,
+          "sha256": "40293e8a65f414a42ae3c38d72ceac1e02aea7c8db28fe2eddb7b29fe8458f45",
+          "image_path": "Windows/System32/nt486krn.exe",
+          "kind": "private_alias"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\hal486.dll",
+          "bytes": 211456,
+          "sha256": "5256b3e5452da0b1919009f1c749d38215a9d35f64e0cfb7d1525a1623f8ef19",
+          "image_path": "Windows/System32/hal486.dll",
+          "kind": "private_alias"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\s08-486.exe",
+          "bytes": 14439,
+          "sha256": "282f238dbeaf0f042c65895fcce6280e15b41a7bbec280a70fdb70314ea67e67",
+          "image_path": "Windows/System32/s08-486.exe",
+          "kind": "profile_launcher"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\winpeshl-486.ini",
+          "bytes": 56,
+          "sha256": "602675eb5b79c1aab3fbd408bcde7caa5574e3f3685e77f0f5178df8ee1d65db",
+          "image_path": "Windows/System32/winpeshl.ini",
+          "kind": "profile_launcher"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\hives\\486-boot-2-SYSTEM-diagnostic",
+          "bytes": 1601536,
+          "sha256": "960f1a040849d684ad9be6929f20c09261381385a5fb9da29040add81cd0450d",
+          "image_path": "Windows/System32/config/SYSTEM",
+          "kind": "Server_SYSTEM_AutoReboot_only",
+          "before_sha1": "90798421ea3b6a6ce24f94ad4ce9a2c6c65b3bd9"
+        }
+      ],
+      "preserve": [
+        {
+          "image_path": "Windows/System32/config/SAM",
+          "sha256": "5614ba83c12a8643bb78051366ee9127461da8f50cb833daa81f04777adc55fa"
+        },
+        {
+          "image_path": "Windows/System32/config/SOFTWARE",
+          "sha256": "7db2d2b2709b013d2dc3d63ef46f44e33bd25f69dc3f3c01616180eb445b1c6e"
+        },
+        {
+          "image_path": "Windows/System32/config/SECURITY",
+          "sha256": "064f6889250db5febdeab2434b356a536460515bcf20be7aebb8314f47e69254"
+        }
+      ],
+      "BCD_templates": [
+        "Windows\\System32\\config\\BCD-Template",
+        "Windows\\Boot\\DVD\\PCAT\\BCD"
+      ]
+    },
+    {
+      "profile": "486",
+      "wim": "install",
+      "source_index": 2,
+      "output_index": 1,
+      "operations": [
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\tcpip.sys",
+          "bytes": 890368,
+          "sha256": "dee05718f57ba7fc0f098b94df117dd87cd6ce6aebaf9b84f8189ca87d44cda5",
+          "image_path": "Windows\\winsxs\\x86_microsoft-windows-tcpip-binaries_31bf3856ad364e35_6.0.6002.18005_none_b5098b5e63880c42\\tcpip.sys",
+          "kind": "direct_driver",
+          "before_sha1": "3d6e57fd02dac53b895e08ae8fafed9ef3443991"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\srvnet.sys",
+          "bytes": 100352,
+          "sha256": "80b5758e24ff5e697c32a32779ac69d3433a80c56a638b88b7ffcb943cd4e7d6",
+          "image_path": "Windows\\winsxs\\x86_microsoft-windows-smbserver-common_31bf3856ad364e35_6.0.6002.18005_none_05c1a7400d48e203\\srvnet.sys",
+          "kind": "direct_driver",
+          "before_sha1": "daf184435675a80af30be1b5dbdee96e42aa555d"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\mrxsmb20.sys",
+          "bytes": 80896,
+          "sha256": "ba8a4b884902c273c290e9118696228aa605263126bc64e19e7241b0f54afbce",
+          "image_path": "Windows\\winsxs\\x86_microsoft-windows-smb20-minirdr_31bf3856ad364e35_6.0.6002.18005_none_8cc66ea786e7ac42\\mrxsmb20.sys",
+          "kind": "direct_driver",
+          "before_sha1": "512d7281e370073e6f17566a45e335baeeeb57de"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\wanarp.sys",
+          "bytes": 64000,
+          "sha256": "e1d52c8ef63a0219934174fc56ce836405816143fa5b33de1ef42dfbfc471e84",
+          "image_path": "Windows\\winsxs\\x86_microsoft-windows-rasbase_31bf3856ad364e35_6.0.6002.18005_none_0fcbe0ed77911065\\wanarp.sys",
+          "kind": "direct_driver",
+          "before_sha1": "7e68d1f036daedd43e990939b869f98c93150736"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\pacer.sys",
+          "bytes": 76288,
+          "sha256": "7cf4a3db4b862626b79f9b9ec8a75dba42513b1996cd6906da3cda5cb2446f25",
+          "image_path": "Windows\\winsxs\\x86_microsoft-windows-qos_31bf3856ad364e35_6.0.6002.18005_none_b036e19c54c66d2f\\pacer.sys",
+          "kind": "direct_driver",
+          "before_sha1": "3d78798ae34a866ce20bf679d27e5b46d71bb29e"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\ntfs.sys",
+          "bytes": 1077248,
+          "sha256": "d8babf037ef1e7dc5adaed9d4dba3b811d88569fd03adc6a59f5d113a089ed17",
+          "image_path": "Windows\\winsxs\\x86_microsoft-windows-ntfs_31bf3856ad364e35_6.0.6002.18005_none_a85ca2c91a0d64df\\ntfs.sys",
+          "kind": "direct_driver",
+          "before_sha1": "beef20a9a8bd248b979f166aba3156ac323a6287"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\486-ntdll.dll",
+          "bytes": 1188352,
+          "sha256": "cf7345884443eb6e43c42b97c049c9f1b2900af535a576321e342e3e90c4ba03",
+          "image_path": "Windows\\winsxs\\x86_microsoft-windows-ntdll_31bf3856ad364e35_6.0.6002.18005_none_5ac2574df94f7762\\ntdll.dll",
+          "kind": "ntdll",
+          "before_sha1": "8618f3b335cc467574cc13cab11a798f0b46eb23"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\netio.sys",
+          "bytes": 216064,
+          "sha256": "9dc470388115bb8af7fd4bfed0f3d347a82b7f55f5a8fbcbb9dd9cc4b710c2ad",
+          "image_path": "Windows\\winsxs\\x86_microsoft-windows-netio-infrastructure_31bf3856ad364e35_6.0.6002.18005_none_5886e5e1b26f52ab\\netio.sys",
+          "kind": "direct_driver",
+          "before_sha1": "d86b56289dadda2604ae884faf2d38feb7402af8"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\486-mcupdate_GenuineIntel.dll",
+          "bytes": 438744,
+          "sha256": "99b79e47da70549696606247d6fd6b03e00ab550d36b6b48947c99eca75205cd",
+          "image_path": "Windows\\winsxs\\x86_microsoft-windows-m..update-genuineintel_31bf3856ad364e35_6.0.6002.18005_none_beab856daf6f1990\\mcupdate_GenuineIntel.dll",
+          "kind": "mcupdate",
+          "before_sha1": "f259d71e1b7603214b0dfea62d0e27fc01c0b533"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\ksecdd.sys",
+          "bytes": 433152,
+          "sha256": "042c3b065d61a71a7bac0d04372f5d0192624d9bc7dd1d441841b445fe4f8374",
+          "image_path": "Windows\\winsxs\\x86_microsoft-windows-lsa_31bf3856ad364e35_6.0.6002.18005_none_a83603ce59ed0382\\ksecdd.sys",
+          "kind": "direct_driver",
+          "before_sha1": "cb580ea3e16828c75b36f32058a984490bb23774"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\dxgkrnl.sys",
+          "bytes": 648704,
+          "sha256": "9d6b84a5dc235082e02d915c2528647067102ce0b133144af98f2c9140ed2b39",
+          "image_path": "Windows\\winsxs\\x86_microsoft-windows-lddmcore_31bf3856ad364e35_6.0.6002.18005_none_adb411aae0ae90c8\\dxgkrnl.sys",
+          "kind": "direct_driver",
+          "before_sha1": "fc7df29a49909c6347cecbd34b38854e29d268b3"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\ipnat.sys",
+          "bytes": 102400,
+          "sha256": "64b5923e08f101d396dfccc76d85c712778dba5383b7f8fde314a99ca86cb2a6",
+          "image_path": "Windows\\winsxs\\x86_microsoft-windows-ipnat_31bf3856ad364e35_6.0.6001.18000_none_5b1817987b5bdc28\\ipnat.sys",
+          "kind": "direct_driver",
+          "before_sha1": "3c5f17b4e503820e4c7c843cd43fdc53525aa64e"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\http.sys",
+          "bytes": 402944,
+          "sha256": "df01db6f2e960c866e5d744582e961fc9829147b4ad8f0d22234f9ed766582d9",
+          "image_path": "Windows\\winsxs\\x86_microsoft-windows-http_31bf3856ad364e35_6.0.6002.18005_none_aeac755515fcb864\\http.sys",
+          "kind": "direct_driver",
+          "before_sha1": "c58aa72795232fae5d970d8df7def20daff16561"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\fltMgr.sys",
+          "bytes": 183296,
+          "sha256": "627053c1782845a8793df1a31033d81390b6e325d93c978909a5a7e7fdaeaa14",
+          "image_path": "Windows\\winsxs\\x86_microsoft-windows-filtermanager-core_31bf3856ad364e35_6.0.6002.18005_none_12f4ebfe27eddcd1\\fltMgr.sys",
+          "kind": "direct_driver",
+          "before_sha1": "800de3b62a371105969369113b3e6e141801b0f5"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\dfsc.sys",
+          "bytes": 76800,
+          "sha256": "afcf117cf6d341243a01bbc24cb41d801253dde23bf0010e36a5e928e7c5e20b",
+          "image_path": "Windows\\winsxs\\x86_microsoft-windows-dfsclient_31bf3856ad364e35_6.0.6002.18005_none_8985a6e9e33db02a\\dfsc.sys",
+          "kind": "direct_driver",
+          "before_sha1": "df43aa2803d9578fd14ace65cb701fd74078c1a3"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\486-ci.dll",
+          "bytes": 610304,
+          "sha256": "19b1d516f206c2322bd4dea41c28cae6f73960efd295ec2f14d4a076e789600d",
+          "image_path": "Windows\\winsxs\\x86_microsoft-windows-codeintegrity_31bf3856ad364e35_6.0.6002.18005_none_a2636a4a01e1af92\\ci.dll",
+          "kind": "ci",
+          "before_sha1": "610d6367d044e3cda1230a4778e332a450a051de"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\486-winload.exe",
+          "bytes": 1044480,
+          "sha256": "6389221ab9640f4891e9289d29cdd6aff9f0920af536b7dcda4c2e7917ed1248",
+          "image_path": "Windows\\winsxs\\x86_microsoft-windows-b..vironment-os-loader_31bf3856ad364e35_6.0.6002.18005_none_5d12333e69c8ab94\\winload.exe",
+          "kind": "winload",
+          "before_sha1": "da4b68d8fad5171af10f2166b5063ac0a475da06"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\486-bootmgr",
+          "bytes": 328075,
+          "sha256": "807a90a8a7550bec842b0a696ada4cefaca244335f412603d2fd38d6b1494065",
+          "image_path": "Windows\\winsxs\\x86_microsoft-windows-b..re-bootmanager-pcat_31bf3856ad364e35_6.0.6002.18005_none_c5152b8fb0524e56\\bootmgr",
+          "kind": "packed_bootmgr",
+          "before_sha1": "bd45c3ed80cd3b3bdd0e57e83b1fa1a29340cfaf"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\hives\\486-install-2-0-486",
+          "bytes": 20480,
+          "sha256": "5ca7765a50eed70355d9e5891f643e14f508a41d0cf35840751040515c7e0d27",
+          "image_path": "Windows\\winsxs\\x86_microsoft-windows-b..nvironment-dvd-pcat_31bf3856ad364e35_6.0.6001.18000_none_9a17d163307ea9c1\\BCD",
+          "kind": "Server_BCD",
+          "before_sha1": "ad24ad67f521bb077c5fd062e0b8bd3082966930"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\486-winload.exe",
+          "bytes": 1044480,
+          "sha256": "6389221ab9640f4891e9289d29cdd6aff9f0920af536b7dcda4c2e7917ed1248",
+          "image_path": "Windows\\winsxs\\x86_microsoft-windows-b..environment-windows_31bf3856ad364e35_6.0.6002.18005_none_6b24103689ec6965\\winload.exe",
+          "kind": "winload",
+          "before_sha1": "da4b68d8fad5171af10f2166b5063ac0a475da06"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\hives\\486-install-2-1-486",
+          "bytes": 32768,
+          "sha256": "d96f390f9db606713dd525ca92e3db1a5af50b358b437d0255fbbf27cbe391ce",
+          "image_path": "Windows\\winsxs\\x86_microsoft-windows-b..-bcdtemplate-server_31bf3856ad364e35_6.0.6001.18000_none_02fabff22d23d807\\BCD-Template",
+          "kind": "Server_BCD",
+          "before_sha1": "b450cadd51382fca1bf2ef3e5df1614880230e70"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\486-winload.exe",
+          "bytes": 1044480,
+          "sha256": "6389221ab9640f4891e9289d29cdd6aff9f0920af536b7dcda4c2e7917ed1248",
+          "image_path": "Windows\\winsxs\\Backup\\x86_microsoft-windows-b..environment-windows_31bf3856ad364e35_6.0.6002.18005_none_6b24103689ec6965_winload.exe_75835076",
+          "kind": "winload",
+          "before_sha1": "da4b68d8fad5171af10f2166b5063ac0a475da06"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\486-bootmgr",
+          "bytes": 328075,
+          "sha256": "807a90a8a7550bec842b0a696ada4cefaca244335f412603d2fd38d6b1494065",
+          "image_path": "Windows\\winsxs\\Backup\\x86_microsoft-windows-b..re-bootmanager-pcat_31bf3856ad364e35_6.0.6002.18005_none_c5152b8fb0524e56_bootmgr_07e7e7fe",
+          "kind": "packed_bootmgr",
+          "before_sha1": "bd45c3ed80cd3b3bdd0e57e83b1fa1a29340cfaf"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\486-winload.exe",
+          "bytes": 1044480,
+          "sha256": "6389221ab9640f4891e9289d29cdd6aff9f0920af536b7dcda4c2e7917ed1248",
+          "image_path": "Windows\\winsxs\\Backup\\x86_microsoft-windows-b..vironment-os-loader_31bf3856ad364e35_6.0.6002.18005_none_5d12333e69c8ab94_winload.exe_75835076",
+          "kind": "winload",
+          "before_sha1": "da4b68d8fad5171af10f2166b5063ac0a475da06"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\486-ci.dll",
+          "bytes": 610304,
+          "sha256": "19b1d516f206c2322bd4dea41c28cae6f73960efd295ec2f14d4a076e789600d",
+          "image_path": "Windows\\winsxs\\Backup\\x86_microsoft-windows-codeintegrity_31bf3856ad364e35_6.0.6002.18005_none_a2636a4a01e1af92_ci.dll_070fb998",
+          "kind": "ci",
+          "before_sha1": "610d6367d044e3cda1230a4778e332a450a051de"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\dfsc.sys",
+          "bytes": 76800,
+          "sha256": "afcf117cf6d341243a01bbc24cb41d801253dde23bf0010e36a5e928e7c5e20b",
+          "image_path": "Windows\\winsxs\\Backup\\x86_microsoft-windows-dfsclient_31bf3856ad364e35_6.0.6002.18005_none_8985a6e9e33db02a_dfsc.sys_ff9a943d",
+          "kind": "direct_driver",
+          "before_sha1": "df43aa2803d9578fd14ace65cb701fd74078c1a3"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\fltMgr.sys",
+          "bytes": 183296,
+          "sha256": "627053c1782845a8793df1a31033d81390b6e325d93c978909a5a7e7fdaeaa14",
+          "image_path": "Windows\\winsxs\\Backup\\x86_microsoft-windows-filtermanager-core_31bf3856ad364e35_6.0.6002.18005_none_12f4ebfe27eddcd1_fltmgr.sys_c6e91b41",
+          "kind": "direct_driver",
+          "before_sha1": "800de3b62a371105969369113b3e6e141801b0f5"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\dxgkrnl.sys",
+          "bytes": 648704,
+          "sha256": "9d6b84a5dc235082e02d915c2528647067102ce0b133144af98f2c9140ed2b39",
+          "image_path": "Windows\\winsxs\\Backup\\x86_microsoft-windows-lddmcore_31bf3856ad364e35_6.0.6002.18005_none_adb411aae0ae90c8_dxgkrnl.sys_8aad3dfb",
+          "kind": "direct_driver",
+          "before_sha1": "fc7df29a49909c6347cecbd34b38854e29d268b3"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\ksecdd.sys",
+          "bytes": 433152,
+          "sha256": "042c3b065d61a71a7bac0d04372f5d0192624d9bc7dd1d441841b445fe4f8374",
+          "image_path": "Windows\\winsxs\\Backup\\x86_microsoft-windows-lsa_31bf3856ad364e35_6.0.6002.18005_none_a83603ce59ed0382_ksecdd.sys_dfd5d421",
+          "kind": "direct_driver",
+          "before_sha1": "cb580ea3e16828c75b36f32058a984490bb23774"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\486-mcupdate_GenuineIntel.dll",
+          "bytes": 438744,
+          "sha256": "99b79e47da70549696606247d6fd6b03e00ab550d36b6b48947c99eca75205cd",
+          "image_path": "Windows\\winsxs\\Backup\\x86_microsoft-windows-m..update-genuineintel_31bf3856ad364e35_6.0.6002.18005_none_beab856daf6f1990_mcupdate_genuineintel.dll_940e6a7f",
+          "kind": "mcupdate",
+          "before_sha1": "f259d71e1b7603214b0dfea62d0e27fc01c0b533"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\netio.sys",
+          "bytes": 216064,
+          "sha256": "9dc470388115bb8af7fd4bfed0f3d347a82b7f55f5a8fbcbb9dd9cc4b710c2ad",
+          "image_path": "Windows\\winsxs\\Backup\\x86_microsoft-windows-netio-infrastructure_31bf3856ad364e35_6.0.6002.18005_none_5886e5e1b26f52ab_netio.sys_a06e75d0",
+          "kind": "direct_driver",
+          "before_sha1": "d86b56289dadda2604ae884faf2d38feb7402af8"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\486-ntdll.dll",
+          "bytes": 1188352,
+          "sha256": "cf7345884443eb6e43c42b97c049c9f1b2900af535a576321e342e3e90c4ba03",
+          "image_path": "Windows\\winsxs\\Backup\\x86_microsoft-windows-ntdll_31bf3856ad364e35_6.0.6002.18005_none_5ac2574df94f7762_ntdll.dll_ae4ef39c",
+          "kind": "ntdll",
+          "before_sha1": "8618f3b335cc467574cc13cab11a798f0b46eb23"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\ntfs.sys",
+          "bytes": 1077248,
+          "sha256": "d8babf037ef1e7dc5adaed9d4dba3b811d88569fd03adc6a59f5d113a089ed17",
+          "image_path": "Windows\\winsxs\\Backup\\x86_microsoft-windows-ntfs_31bf3856ad364e35_6.0.6002.18005_none_a85ca2c91a0d64df_ntfs.sys_e80dca04",
+          "kind": "direct_driver",
+          "before_sha1": "beef20a9a8bd248b979f166aba3156ac323a6287"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\pacer.sys",
+          "bytes": 76288,
+          "sha256": "7cf4a3db4b862626b79f9b9ec8a75dba42513b1996cd6906da3cda5cb2446f25",
+          "image_path": "Windows\\winsxs\\Backup\\x86_microsoft-windows-qos_31bf3856ad364e35_6.0.6002.18005_none_b036e19c54c66d2f_pacer.sys_c93de3d8",
+          "kind": "direct_driver",
+          "before_sha1": "3d78798ae34a866ce20bf679d27e5b46d71bb29e"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\wanarp.sys",
+          "bytes": 64000,
+          "sha256": "e1d52c8ef63a0219934174fc56ce836405816143fa5b33de1ef42dfbfc471e84",
+          "image_path": "Windows\\winsxs\\Backup\\x86_microsoft-windows-rasbase_31bf3856ad364e35_6.0.6002.18005_none_0fcbe0ed77911065_wanarp.sys_19b9c668",
+          "kind": "direct_driver",
+          "before_sha1": "7e68d1f036daedd43e990939b869f98c93150736"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\tcpip.sys",
+          "bytes": 890368,
+          "sha256": "dee05718f57ba7fc0f098b94df117dd87cd6ce6aebaf9b84f8189ca87d44cda5",
+          "image_path": "Windows\\winsxs\\Backup\\x86_microsoft-windows-tcpip-binaries_31bf3856ad364e35_6.0.6002.18005_none_b5098b5e63880c42_tcpip.sys_3339bd51",
+          "kind": "direct_driver",
+          "before_sha1": "3d6e57fd02dac53b895e08ae8fafed9ef3443991"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\486-ci.dll",
+          "bytes": 610304,
+          "sha256": "19b1d516f206c2322bd4dea41c28cae6f73960efd295ec2f14d4a076e789600d",
+          "image_path": "Windows\\System32\\ci.dll",
+          "kind": "ci",
+          "before_sha1": "610d6367d044e3cda1230a4778e332a450a051de"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\486-mcupdate_GenuineIntel.dll",
+          "bytes": 438744,
+          "sha256": "99b79e47da70549696606247d6fd6b03e00ab550d36b6b48947c99eca75205cd",
+          "image_path": "Windows\\System32\\mcupdate_GenuineIntel.dll",
+          "kind": "mcupdate",
+          "before_sha1": "f259d71e1b7603214b0dfea62d0e27fc01c0b533"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\486-ntdll.dll",
+          "bytes": 1188352,
+          "sha256": "cf7345884443eb6e43c42b97c049c9f1b2900af535a576321e342e3e90c4ba03",
+          "image_path": "Windows\\System32\\ntdll.dll",
+          "kind": "ntdll",
+          "before_sha1": "8618f3b335cc467574cc13cab11a798f0b46eb23"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\486-winload.exe",
+          "bytes": 1044480,
+          "sha256": "6389221ab9640f4891e9289d29cdd6aff9f0920af536b7dcda4c2e7917ed1248",
+          "image_path": "Windows\\System32\\winload.exe",
+          "kind": "winload",
+          "before_sha1": "da4b68d8fad5171af10f2166b5063ac0a475da06"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\Netft.sys",
+          "bytes": 64512,
+          "sha256": "5040671c117e11e60fd6b0fe2ac44fdeecaf08a1a74be02283464377a97ad44d",
+          "image_path": "Windows\\System32\\DriverStore\\FileRepository\\netft.inf_440c2141\\Netft.sys",
+          "kind": "direct_driver",
+          "before_sha1": "6d304bb04fca129066618b7158efad9a6b8d8c8c"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\dfsc.sys",
+          "bytes": 76800,
+          "sha256": "afcf117cf6d341243a01bbc24cb41d801253dde23bf0010e36a5e928e7c5e20b",
+          "image_path": "Windows\\System32\\drivers\\dfsc.sys",
+          "kind": "direct_driver",
+          "before_sha1": "df43aa2803d9578fd14ace65cb701fd74078c1a3"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\dxgkrnl.sys",
+          "bytes": 648704,
+          "sha256": "9d6b84a5dc235082e02d915c2528647067102ce0b133144af98f2c9140ed2b39",
+          "image_path": "Windows\\System32\\drivers\\dxgkrnl.sys",
+          "kind": "direct_driver",
+          "before_sha1": "fc7df29a49909c6347cecbd34b38854e29d268b3"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\fltMgr.sys",
+          "bytes": 183296,
+          "sha256": "627053c1782845a8793df1a31033d81390b6e325d93c978909a5a7e7fdaeaa14",
+          "image_path": "Windows\\System32\\drivers\\fltMgr.sys",
+          "kind": "direct_driver",
+          "before_sha1": "800de3b62a371105969369113b3e6e141801b0f5"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\http.sys",
+          "bytes": 402944,
+          "sha256": "df01db6f2e960c866e5d744582e961fc9829147b4ad8f0d22234f9ed766582d9",
+          "image_path": "Windows\\System32\\drivers\\http.sys",
+          "kind": "direct_driver",
+          "before_sha1": "c58aa72795232fae5d970d8df7def20daff16561"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\ipnat.sys",
+          "bytes": 102400,
+          "sha256": "64b5923e08f101d396dfccc76d85c712778dba5383b7f8fde314a99ca86cb2a6",
+          "image_path": "Windows\\System32\\drivers\\ipnat.sys",
+          "kind": "direct_driver",
+          "before_sha1": "3c5f17b4e503820e4c7c843cd43fdc53525aa64e"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\ksecdd.sys",
+          "bytes": 433152,
+          "sha256": "042c3b065d61a71a7bac0d04372f5d0192624d9bc7dd1d441841b445fe4f8374",
+          "image_path": "Windows\\System32\\drivers\\ksecdd.sys",
+          "kind": "direct_driver",
+          "before_sha1": "cb580ea3e16828c75b36f32058a984490bb23774"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\mrxsmb20.sys",
+          "bytes": 80896,
+          "sha256": "ba8a4b884902c273c290e9118696228aa605263126bc64e19e7241b0f54afbce",
+          "image_path": "Windows\\System32\\drivers\\mrxsmb20.sys",
+          "kind": "direct_driver",
+          "before_sha1": "512d7281e370073e6f17566a45e335baeeeb57de"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\netio.sys",
+          "bytes": 216064,
+          "sha256": "9dc470388115bb8af7fd4bfed0f3d347a82b7f55f5a8fbcbb9dd9cc4b710c2ad",
+          "image_path": "Windows\\System32\\drivers\\netio.sys",
+          "kind": "direct_driver",
+          "before_sha1": "d86b56289dadda2604ae884faf2d38feb7402af8"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\ntfs.sys",
+          "bytes": 1077248,
+          "sha256": "d8babf037ef1e7dc5adaed9d4dba3b811d88569fd03adc6a59f5d113a089ed17",
+          "image_path": "Windows\\System32\\drivers\\ntfs.sys",
+          "kind": "direct_driver",
+          "before_sha1": "beef20a9a8bd248b979f166aba3156ac323a6287"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\pacer.sys",
+          "bytes": 76288,
+          "sha256": "7cf4a3db4b862626b79f9b9ec8a75dba42513b1996cd6906da3cda5cb2446f25",
+          "image_path": "Windows\\System32\\drivers\\pacer.sys",
+          "kind": "direct_driver",
+          "before_sha1": "3d78798ae34a866ce20bf679d27e5b46d71bb29e"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\srvnet.sys",
+          "bytes": 100352,
+          "sha256": "80b5758e24ff5e697c32a32779ac69d3433a80c56a638b88b7ffcb943cd4e7d6",
+          "image_path": "Windows\\System32\\drivers\\srvnet.sys",
+          "kind": "direct_driver",
+          "before_sha1": "daf184435675a80af30be1b5dbdee96e42aa555d"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\tcpip.sys",
+          "bytes": 890368,
+          "sha256": "dee05718f57ba7fc0f098b94df117dd87cd6ce6aebaf9b84f8189ca87d44cda5",
+          "image_path": "Windows\\System32\\drivers\\tcpip.sys",
+          "kind": "direct_driver",
+          "before_sha1": "3d6e57fd02dac53b895e08ae8fafed9ef3443991"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\wanarp.sys",
+          "bytes": 64000,
+          "sha256": "e1d52c8ef63a0219934174fc56ce836405816143fa5b33de1ef42dfbfc471e84",
+          "image_path": "Windows\\System32\\drivers\\wanarp.sys",
+          "kind": "direct_driver",
+          "before_sha1": "7e68d1f036daedd43e990939b869f98c93150736"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\hives\\486-install-2-2-486",
+          "bytes": 49152,
+          "sha256": "93b3e3e73e6c1b047887837c607f4bb6e30b639289379369ee3d3220607f4652",
+          "image_path": "Windows\\System32\\config\\BCD-Template",
+          "kind": "Server_BCD",
+          "before_sha1": "ad9fa2fb75a0c454dbff1ffecd57823473f11cbc"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\486-winload.exe",
+          "bytes": 1044480,
+          "sha256": "6389221ab9640f4891e9289d29cdd6aff9f0920af536b7dcda4c2e7917ed1248",
+          "image_path": "Windows\\System32\\Boot\\winload.exe",
+          "kind": "winload",
+          "before_sha1": "da4b68d8fad5171af10f2166b5063ac0a475da06"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\486-bootmgr",
+          "bytes": 328075,
+          "sha256": "807a90a8a7550bec842b0a696ada4cefaca244335f412603d2fd38d6b1494065",
+          "image_path": "Windows\\Boot\\PCAT\\bootmgr",
+          "kind": "packed_bootmgr",
+          "before_sha1": "bd45c3ed80cd3b3bdd0e57e83b1fa1a29340cfaf"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\nt486krn.exe",
+          "bytes": 3649024,
+          "sha256": "40293e8a65f414a42ae3c38d72ceac1e02aea7c8db28fe2eddb7b29fe8458f45",
+          "image_path": "Windows/System32/nt486krn.exe",
+          "kind": "private_alias"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\hal486.dll",
+          "bytes": 211456,
+          "sha256": "5256b3e5452da0b1919009f1c749d38215a9d35f64e0cfb7d1525a1623f8ef19",
+          "image_path": "Windows/System32/hal486.dll",
+          "kind": "private_alias"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\hives\\486-install-2-SYSTEM-diagnostic",
+          "bytes": 5619712,
+          "sha256": "0ea0b23afa8c418df80c077159756df51270c0ab0bbee5cc59a38b66f18f5812",
+          "image_path": "Windows/System32/config/SYSTEM",
+          "kind": "Server_SYSTEM_AutoReboot_only",
+          "before_sha1": "85b93e5655b94933b903de2f01af048332d0968e"
+        }
+      ],
+      "preserve": [
+        {
+          "image_path": "Windows/System32/config/SAM",
+          "sha256": "8813bf0faade875c0502f12f06781f0b267b96f2229e790753bce7f9c0b8011c"
+        },
+        {
+          "image_path": "Windows/System32/config/SOFTWARE",
+          "sha256": "772d77df81f337ec29ec9d97428d116d687eed9993dc9e506f860ebf83217457"
+        },
+        {
+          "image_path": "Windows/System32/config/SECURITY",
+          "sha256": "538b5e8988c5919f71aba8f80bfc08727d548d176aa4a970e9523e9a59036fab"
+        }
+      ],
+      "BCD_templates": [
+        "Windows\\winsxs\\x86_microsoft-windows-b..nvironment-dvd-pcat_31bf3856ad364e35_6.0.6001.18000_none_9a17d163307ea9c1\\BCD",
+        "Windows\\winsxs\\x86_microsoft-windows-b..-bcdtemplate-server_31bf3856ad364e35_6.0.6001.18000_none_02fabff22d23d807\\BCD-Template",
+        "Windows\\System32\\config\\BCD-Template"
+      ]
+    },
+    {
+      "profile": "native",
+      "wim": "boot",
+      "source_index": 1,
+      "output_index": 1,
+      "operations": [
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\native-mcupdate_GenuineIntel.dll",
+          "bytes": 430592,
+          "sha256": "3582d41cbf971bdca70deed4ee00d8cfbcc56fa034bf6013560869d8cdfb62ee",
+          "image_path": "Windows\\System32\\mcupdate_GenuineIntel.dll",
+          "kind": "mcupdate",
+          "before_sha1": "f259d71e1b7603214b0dfea62d0e27fc01c0b533"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\native-winload.exe",
+          "bytes": 977920,
+          "sha256": "31d569084d6f56d4fb66d7f44381f861577024846f28c1829a9f73cbf70fb95b",
+          "image_path": "Windows\\System32\\winload.exe",
+          "kind": "winload",
+          "before_sha1": "da4b68d8fad5171af10f2166b5063ac0a475da06"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\hives\\native-boot-1-0-native",
+          "bytes": 28672,
+          "sha256": "78b90fbba68fe0b1f43d5cf05cb9cd8be77789582cf4a72e624720c1ad22f676",
+          "image_path": "Windows\\System32\\config\\BCD-Template",
+          "kind": "Server_BCD",
+          "before_sha1": "4e7ee20fdb0da19385240615228d49435333b6f0"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\native-winload.exe",
+          "bytes": 977920,
+          "sha256": "31d569084d6f56d4fb66d7f44381f861577024846f28c1829a9f73cbf70fb95b",
+          "image_path": "Windows\\System32\\Boot\\winload.exe",
+          "kind": "winload",
+          "before_sha1": "da4b68d8fad5171af10f2166b5063ac0a475da06"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\native-bootmgr",
+          "bytes": 325921,
+          "sha256": "ac191622a5e07a1b740ed7b7ec45d721af0d5c1384d0014e320b71c31dd4333a",
+          "image_path": "Windows\\Boot\\PCAT\\bootmgr",
+          "kind": "packed_bootmgr",
+          "before_sha1": "bd45c3ed80cd3b3bdd0e57e83b1fa1a29340cfaf"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\hives\\native-boot-1-1-native",
+          "bytes": 20480,
+          "sha256": "1ec4c588b58400c6b61c8fa829420e01307c5f4001ad48b94a110df876c9dfbf",
+          "image_path": "Windows\\Boot\\DVD\\PCAT\\BCD",
+          "kind": "Server_BCD",
+          "before_sha1": "ad24ad67f521bb077c5fd062e0b8bd3082966930"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\halnat.dll",
+          "bytes": 132608,
+          "sha256": "936aecd6a79621a65f59d520d0be4b3326e9f111e86de9f51956963adf3b8f37",
+          "image_path": "Windows/System32/halnat.dll",
+          "kind": "private_alias"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\hives\\native-boot-1-SYSTEM-diagnostic",
+          "bytes": 1605632,
+          "sha256": "0a4bed80183a0442b91922ad916d48a1ccadcd3b3e775811d8fad31efbb848d5",
+          "image_path": "Windows/System32/config/SYSTEM",
+          "kind": "Server_SYSTEM_AutoReboot_only",
+          "before_sha1": "054ee457b24350aae4fe419dbc34b2ada3a0764b"
+        }
+      ],
+      "preserve": [
+        {
+          "image_path": "Windows/System32/config/SAM",
+          "sha256": "5614ba83c12a8643bb78051366ee9127461da8f50cb833daa81f04777adc55fa"
+        },
+        {
+          "image_path": "Windows/System32/config/SOFTWARE",
+          "sha256": "730a0eb355736a1029528844d3e388568a404fe4fb33b5e41b640a36ad0aaf5b"
+        },
+        {
+          "image_path": "Windows/System32/config/SECURITY",
+          "sha256": "064f6889250db5febdeab2434b356a536460515bcf20be7aebb8314f47e69254"
+        }
+      ],
+      "BCD_templates": [
+        "Windows\\System32\\config\\BCD-Template",
+        "Windows\\Boot\\DVD\\PCAT\\BCD"
+      ]
+    },
+    {
+      "profile": "native",
+      "wim": "boot",
+      "source_index": 2,
+      "output_index": 2,
+      "operations": [
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\native-mcupdate_GenuineIntel.dll",
+          "bytes": 430592,
+          "sha256": "3582d41cbf971bdca70deed4ee00d8cfbcc56fa034bf6013560869d8cdfb62ee",
+          "image_path": "Windows\\System32\\mcupdate_GenuineIntel.dll",
+          "kind": "mcupdate",
+          "before_sha1": "f259d71e1b7603214b0dfea62d0e27fc01c0b533"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\native-winload.exe",
+          "bytes": 977920,
+          "sha256": "31d569084d6f56d4fb66d7f44381f861577024846f28c1829a9f73cbf70fb95b",
+          "image_path": "Windows\\System32\\winload.exe",
+          "kind": "winload",
+          "before_sha1": "da4b68d8fad5171af10f2166b5063ac0a475da06"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\hives\\native-boot-2-0-native",
+          "bytes": 28672,
+          "sha256": "e665483d4c23bec64afb00b32dae9fcab6c710b3b929f7722a3732057f30d50d",
+          "image_path": "Windows\\System32\\config\\BCD-Template",
+          "kind": "Server_BCD",
+          "before_sha1": "4e7ee20fdb0da19385240615228d49435333b6f0"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\native-winload.exe",
+          "bytes": 977920,
+          "sha256": "31d569084d6f56d4fb66d7f44381f861577024846f28c1829a9f73cbf70fb95b",
+          "image_path": "Windows\\System32\\Boot\\winload.exe",
+          "kind": "winload",
+          "before_sha1": "da4b68d8fad5171af10f2166b5063ac0a475da06"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\native-bootmgr",
+          "bytes": 325921,
+          "sha256": "ac191622a5e07a1b740ed7b7ec45d721af0d5c1384d0014e320b71c31dd4333a",
+          "image_path": "Windows\\Boot\\PCAT\\bootmgr",
+          "kind": "packed_bootmgr",
+          "before_sha1": "bd45c3ed80cd3b3bdd0e57e83b1fa1a29340cfaf"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\hives\\native-boot-2-1-native",
+          "bytes": 20480,
+          "sha256": "7dcb1068fd1ebe8ecd2552a89363d8a7a0cd0a1f493c5113a7b77cabfc630ee7",
+          "image_path": "Windows\\Boot\\DVD\\PCAT\\BCD",
+          "kind": "Server_BCD",
+          "before_sha1": "ad24ad67f521bb077c5fd062e0b8bd3082966930"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\halnat.dll",
+          "bytes": 132608,
+          "sha256": "936aecd6a79621a65f59d520d0be4b3326e9f111e86de9f51956963adf3b8f37",
+          "image_path": "Windows/System32/halnat.dll",
+          "kind": "private_alias"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\s08-native.exe",
+          "bytes": 14439,
+          "sha256": "9e3a65c0ae723053a7d70e05f437077446a1045b40e8ca30eb877a3f693483fc",
+          "image_path": "Windows/System32/s08-native.exe",
+          "kind": "profile_launcher"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\winpeshl-native.ini",
+          "bytes": 59,
+          "sha256": "f06cfe0ecb493bcd1dfd0afb47dfdd4609800e2579582ea9fda57b922cf94dfe",
+          "image_path": "Windows/System32/winpeshl.ini",
+          "kind": "profile_launcher"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\hives\\native-boot-2-SYSTEM-diagnostic",
+          "bytes": 1601536,
+          "sha256": "b91a5a3810c43a1c17dc5907189fd4d906ee1ddb0edc451f42f52bcd31b2ab14",
+          "image_path": "Windows/System32/config/SYSTEM",
+          "kind": "Server_SYSTEM_AutoReboot_only",
+          "before_sha1": "90798421ea3b6a6ce24f94ad4ce9a2c6c65b3bd9"
+        }
+      ],
+      "preserve": [
+        {
+          "image_path": "Windows/System32/config/SAM",
+          "sha256": "5614ba83c12a8643bb78051366ee9127461da8f50cb833daa81f04777adc55fa"
+        },
+        {
+          "image_path": "Windows/System32/config/SOFTWARE",
+          "sha256": "7db2d2b2709b013d2dc3d63ef46f44e33bd25f69dc3f3c01616180eb445b1c6e"
+        },
+        {
+          "image_path": "Windows/System32/config/SECURITY",
+          "sha256": "064f6889250db5febdeab2434b356a536460515bcf20be7aebb8314f47e69254"
+        }
+      ],
+      "BCD_templates": [
+        "Windows\\System32\\config\\BCD-Template",
+        "Windows\\Boot\\DVD\\PCAT\\BCD"
+      ]
+    },
+    {
+      "profile": "native",
+      "wim": "install",
+      "source_index": 2,
+      "output_index": 1,
+      "operations": [
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\native-mcupdate_GenuineIntel.dll",
+          "bytes": 430592,
+          "sha256": "3582d41cbf971bdca70deed4ee00d8cfbcc56fa034bf6013560869d8cdfb62ee",
+          "image_path": "Windows\\winsxs\\x86_microsoft-windows-m..update-genuineintel_31bf3856ad364e35_6.0.6002.18005_none_beab856daf6f1990\\mcupdate_GenuineIntel.dll",
+          "kind": "mcupdate",
+          "before_sha1": "f259d71e1b7603214b0dfea62d0e27fc01c0b533"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\native-winload.exe",
+          "bytes": 977920,
+          "sha256": "31d569084d6f56d4fb66d7f44381f861577024846f28c1829a9f73cbf70fb95b",
+          "image_path": "Windows\\winsxs\\x86_microsoft-windows-b..vironment-os-loader_31bf3856ad364e35_6.0.6002.18005_none_5d12333e69c8ab94\\winload.exe",
+          "kind": "winload",
+          "before_sha1": "da4b68d8fad5171af10f2166b5063ac0a475da06"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\native-bootmgr",
+          "bytes": 325921,
+          "sha256": "ac191622a5e07a1b740ed7b7ec45d721af0d5c1384d0014e320b71c31dd4333a",
+          "image_path": "Windows\\winsxs\\x86_microsoft-windows-b..re-bootmanager-pcat_31bf3856ad364e35_6.0.6002.18005_none_c5152b8fb0524e56\\bootmgr",
+          "kind": "packed_bootmgr",
+          "before_sha1": "bd45c3ed80cd3b3bdd0e57e83b1fa1a29340cfaf"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\hives\\native-install-2-0-native",
+          "bytes": 20480,
+          "sha256": "aea0af4498c9b074235ca35eead5a30fa5cc521635306dec6b12adad6135f6b3",
+          "image_path": "Windows\\winsxs\\x86_microsoft-windows-b..nvironment-dvd-pcat_31bf3856ad364e35_6.0.6001.18000_none_9a17d163307ea9c1\\BCD",
+          "kind": "Server_BCD",
+          "before_sha1": "ad24ad67f521bb077c5fd062e0b8bd3082966930"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\native-winload.exe",
+          "bytes": 977920,
+          "sha256": "31d569084d6f56d4fb66d7f44381f861577024846f28c1829a9f73cbf70fb95b",
+          "image_path": "Windows\\winsxs\\x86_microsoft-windows-b..environment-windows_31bf3856ad364e35_6.0.6002.18005_none_6b24103689ec6965\\winload.exe",
+          "kind": "winload",
+          "before_sha1": "da4b68d8fad5171af10f2166b5063ac0a475da06"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\hives\\native-install-2-1-native",
+          "bytes": 32768,
+          "sha256": "1ef13c8f46318174d5bec6394013cbcf6620449be6b2b617ac643fc66bb6f561",
+          "image_path": "Windows\\winsxs\\x86_microsoft-windows-b..-bcdtemplate-server_31bf3856ad364e35_6.0.6001.18000_none_02fabff22d23d807\\BCD-Template",
+          "kind": "Server_BCD",
+          "before_sha1": "b450cadd51382fca1bf2ef3e5df1614880230e70"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\native-winload.exe",
+          "bytes": 977920,
+          "sha256": "31d569084d6f56d4fb66d7f44381f861577024846f28c1829a9f73cbf70fb95b",
+          "image_path": "Windows\\winsxs\\Backup\\x86_microsoft-windows-b..environment-windows_31bf3856ad364e35_6.0.6002.18005_none_6b24103689ec6965_winload.exe_75835076",
+          "kind": "winload",
+          "before_sha1": "da4b68d8fad5171af10f2166b5063ac0a475da06"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\native-bootmgr",
+          "bytes": 325921,
+          "sha256": "ac191622a5e07a1b740ed7b7ec45d721af0d5c1384d0014e320b71c31dd4333a",
+          "image_path": "Windows\\winsxs\\Backup\\x86_microsoft-windows-b..re-bootmanager-pcat_31bf3856ad364e35_6.0.6002.18005_none_c5152b8fb0524e56_bootmgr_07e7e7fe",
+          "kind": "packed_bootmgr",
+          "before_sha1": "bd45c3ed80cd3b3bdd0e57e83b1fa1a29340cfaf"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\native-winload.exe",
+          "bytes": 977920,
+          "sha256": "31d569084d6f56d4fb66d7f44381f861577024846f28c1829a9f73cbf70fb95b",
+          "image_path": "Windows\\winsxs\\Backup\\x86_microsoft-windows-b..vironment-os-loader_31bf3856ad364e35_6.0.6002.18005_none_5d12333e69c8ab94_winload.exe_75835076",
+          "kind": "winload",
+          "before_sha1": "da4b68d8fad5171af10f2166b5063ac0a475da06"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\native-mcupdate_GenuineIntel.dll",
+          "bytes": 430592,
+          "sha256": "3582d41cbf971bdca70deed4ee00d8cfbcc56fa034bf6013560869d8cdfb62ee",
+          "image_path": "Windows\\winsxs\\Backup\\x86_microsoft-windows-m..update-genuineintel_31bf3856ad364e35_6.0.6002.18005_none_beab856daf6f1990_mcupdate_genuineintel.dll_940e6a7f",
+          "kind": "mcupdate",
+          "before_sha1": "f259d71e1b7603214b0dfea62d0e27fc01c0b533"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\native-mcupdate_GenuineIntel.dll",
+          "bytes": 430592,
+          "sha256": "3582d41cbf971bdca70deed4ee00d8cfbcc56fa034bf6013560869d8cdfb62ee",
+          "image_path": "Windows\\System32\\mcupdate_GenuineIntel.dll",
+          "kind": "mcupdate",
+          "before_sha1": "f259d71e1b7603214b0dfea62d0e27fc01c0b533"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\native-winload.exe",
+          "bytes": 977920,
+          "sha256": "31d569084d6f56d4fb66d7f44381f861577024846f28c1829a9f73cbf70fb95b",
+          "image_path": "Windows\\System32\\winload.exe",
+          "kind": "winload",
+          "before_sha1": "da4b68d8fad5171af10f2166b5063ac0a475da06"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\hives\\native-install-2-2-native",
+          "bytes": 49152,
+          "sha256": "c1b3598cd1c1cf41b3072afec4bf7647e65670b2fe1f126c1404f31efaf9ce99",
+          "image_path": "Windows\\System32\\config\\BCD-Template",
+          "kind": "Server_BCD",
+          "before_sha1": "ad9fa2fb75a0c454dbff1ffecd57823473f11cbc"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\native-winload.exe",
+          "bytes": 977920,
+          "sha256": "31d569084d6f56d4fb66d7f44381f861577024846f28c1829a9f73cbf70fb95b",
+          "image_path": "Windows\\System32\\Boot\\winload.exe",
+          "kind": "winload",
+          "before_sha1": "da4b68d8fad5171af10f2166b5063ac0a475da06"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\native-bootmgr",
+          "bytes": 325921,
+          "sha256": "ac191622a5e07a1b740ed7b7ec45d721af0d5c1384d0014e320b71c31dd4333a",
+          "image_path": "Windows\\Boot\\PCAT\\bootmgr",
+          "kind": "packed_bootmgr",
+          "before_sha1": "bd45c3ed80cd3b3bdd0e57e83b1fa1a29340cfaf"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\halnat.dll",
+          "bytes": 132608,
+          "sha256": "936aecd6a79621a65f59d520d0be4b3326e9f111e86de9f51956963adf3b8f37",
+          "image_path": "Windows/System32/halnat.dll",
+          "kind": "private_alias"
+        },
+        {
+          "source": "C:\\Users\\user\\Downloads\\server2008-486\\hives\\native-install-2-SYSTEM-diagnostic",
+          "bytes": 5619712,
+          "sha256": "82a34e1c39afe113e72ae1de0e015c31d2bb792b79cdd8a13ab51223f1d5ea49",
+          "image_path": "Windows/System32/config/SYSTEM",
+          "kind": "Server_SYSTEM_AutoReboot_only",
+          "before_sha1": "85b93e5655b94933b903de2f01af048332d0968e"
+        }
+      ],
+      "preserve": [
+        {
+          "image_path": "Windows/System32/config/SAM",
+          "sha256": "8813bf0faade875c0502f12f06781f0b267b96f2229e790753bce7f9c0b8011c"
+        },
+        {
+          "image_path": "Windows/System32/config/SOFTWARE",
+          "sha256": "772d77df81f337ec29ec9d97428d116d687eed9993dc9e506f860ebf83217457"
+        },
+        {
+          "image_path": "Windows/System32/config/SECURITY",
+          "sha256": "538b5e8988c5919f71aba8f80bfc08727d548d176aa4a970e9523e9a59036fab"
+        }
+      ],
+      "BCD_templates": [
+        "Windows\\winsxs\\x86_microsoft-windows-b..nvironment-dvd-pcat_31bf3856ad364e35_6.0.6001.18000_none_9a17d163307ea9c1\\BCD",
+        "Windows\\winsxs\\x86_microsoft-windows-b..-bcdtemplate-server_31bf3856ad364e35_6.0.6001.18000_none_02fabff22d23d807\\BCD-Template",
+        "Windows\\System32\\config\\BCD-Template"
+      ]
+    }
+  ],
+  "DVD_BCD": {
+    "486": {
+      "source": "C:\\Users\\user\\Downloads\\server2008-486\\hives\\DVD-486",
+      "bytes": 20480,
+      "sha256": "ea2f808242d515ef8de440e10f78a59aa704d608f8a3ad09d4402f8a106811d4"
+    },
+    "native": {
+      "source": "C:\\Users\\user\\Downloads\\server2008-486\\hives\\DVD-native",
+      "bytes": 20480,
+      "sha256": "d1fd7e4a88d9a5e0ec7587da858ce7d99765178fcd72c3b2a53b87e90b35bc45"
+    }
+  },
+  "embedded_WIMs": [],
+  "all_component_aliases_selected_by_original_SHA1_and_confirmed_SHA256": true,
+  "source_WIMs_modified": false
+}

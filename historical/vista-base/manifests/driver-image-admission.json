@@ -1,0 +1,502 @@
+{
+  "utc": "2026-12-01T06:09:03.354950+00:00",
+  "runtime_Vista_test_pending": true,
+  "scope": "Read-only image format validation by host kernel, not a guest driver load test. Candidate only extends new-section zero-filled virtual extent without changing executable bytes or addresses.",
+  "components": [
+    {
+      "driver": "dfsc.sys",
+      "source": "$WORKSPACE/vista-486-r13\\inputs\\originals\\drivers\\dfsc.sys-d404ee45efc2",
+      "rc3": "$WORKSPACE/vista-486-r13\\drivers\\dfsc.sys-d404ee45efc2",
+      "candidate": "$WORKSPACE/vista-486-r13\\drivers-rc4-admission\\dfsc.sys-d404ee45efc2",
+      "rc3_sha256": "7107f1625719d2eb273ada81f766736b06674229f1142f2f6a46ccc2c74c217f",
+      "candidate_sha256": "afcf117cf6d341243a01bbc24cb41d801253dde23bf0010e36a5e928e7c5e20b",
+      "changes": [
+        {
+          "section": ".w7dcas",
+          "field": "VirtualSize",
+          "old": 586,
+          "new": 28672,
+          "gap_bytes": 24576,
+          "existing_virtual_addresses_preserved": true
+        }
+      ],
+      "original_admission": {
+        "NTSTATUS": "0x0",
+        "section_created": true,
+        "mode": "SEC_IMAGE_NO_EXECUTE; section queried only, never mapped/executed; driver never loaded"
+      },
+      "rc3_admission": {
+        "NTSTATUS": "0xc000007b",
+        "section_created": false,
+        "mode": "SEC_IMAGE_NO_EXECUTE; section queried only, never mapped/executed; driver never loaded"
+      },
+      "candidate_admission": {
+        "NTSTATUS": "0x0",
+        "section_created": true,
+        "mode": "SEC_IMAGE_NO_EXECUTE; section queried only, never mapped/executed; driver never loaded"
+      }
+    },
+    {
+      "driver": "fltMgr.sys",
+      "source": "$WORKSPACE/vista-486-r13\\inputs\\originals\\drivers\\fltmgr.sys-82f8aa6ad2b5",
+      "rc3": "$WORKSPACE/vista-486-r13\\drivers\\fltmgr.sys-82f8aa6ad2b5",
+      "candidate": "$WORKSPACE/vista-486-r13\\drivers-rc4-admission\\fltmgr.sys-82f8aa6ad2b5",
+      "rc3_sha256": "a6cca55c27de3d3d7d751b487c525a6e5683421452e89338cfbf3fd34b74d8e3",
+      "candidate_sha256": "627053c1782845a8793df1a31033d81390b6e325d93c978909a5a7e7fdaeaa14",
+      "changes": [
+        {
+          "section": ".w7dcas",
+          "field": "VirtualSize",
+          "old": 530,
+          "new": 36864,
+          "gap_bytes": 32768,
+          "existing_virtual_addresses_preserved": true
+        }
+      ],
+      "original_admission": {
+        "NTSTATUS": "0x0",
+        "section_created": true,
+        "mode": "SEC_IMAGE_NO_EXECUTE; section queried only, never mapped/executed; driver never loaded"
+      },
+      "rc3_admission": {
+        "NTSTATUS": "0xc000007b",
+        "section_created": false,
+        "mode": "SEC_IMAGE_NO_EXECUTE; section queried only, never mapped/executed; driver never loaded"
+      },
+      "candidate_admission": {
+        "NTSTATUS": "0x0",
+        "section_created": true,
+        "mode": "SEC_IMAGE_NO_EXECUTE; section queried only, never mapped/executed; driver never loaded"
+      }
+    },
+    {
+      "driver": "ksecdd.sys",
+      "source": "$WORKSPACE/vista-486-r13\\inputs\\originals\\drivers\\ksecdd.sys-bf5db329ce01",
+      "rc3": "$WORKSPACE/vista-486-r13\\drivers\\ksecdd.sys-bf5db329ce01",
+      "candidate": "$WORKSPACE/vista-486-r13\\drivers-rc4-admission\\ksecdd.sys-bf5db329ce01",
+      "rc3_sha256": "e2d733d57d2abe0502c2109c66b8c72efb3d64028fdf3e3953d596578cf5ca26",
+      "candidate_sha256": "042c3b065d61a71a7bac0d04372f5d0192624d9bc7dd1d441841b445fe4f8374",
+      "changes": [
+        {
+          "section": ".w7dcas",
+          "field": "VirtualSize",
+          "old": 550,
+          "new": 49152,
+          "gap_bytes": 45056,
+          "existing_virtual_addresses_preserved": true
+        }
+      ],
+      "original_admission": {
+        "NTSTATUS": "0x0",
+        "section_created": true,
+        "mode": "SEC_IMAGE_NO_EXECUTE; section queried only, never mapped/executed; driver never loaded"
+      },
+      "rc3_admission": {
+        "NTSTATUS": "0xc000007b",
+        "section_created": false,
+        "mode": "SEC_IMAGE_NO_EXECUTE; section queried only, never mapped/executed; driver never loaded"
+      },
+      "candidate_admission": {
+        "NTSTATUS": "0x0",
+        "section_created": true,
+        "mode": "SEC_IMAGE_NO_EXECUTE; section queried only, never mapped/executed; driver never loaded"
+      }
+    },
+    {
+      "driver": "mrxsmb20.sys",
+      "source": "$WORKSPACE/vista-486-r13\\inputs\\originals\\drivers\\mrxsmb20.sys-d0efcb665532",
+      "rc3": "$WORKSPACE/vista-486-r13\\drivers\\mrxsmb20.sys-d0efcb665532",
+      "candidate": "$WORKSPACE/vista-486-r13\\drivers-rc4-admission\\mrxsmb20.sys-d0efcb665532",
+      "rc3_sha256": "8f02baae3f9e6a4645c269bdfbbd1fa4c72f30ca2bd19ad3b18a364e35118c59",
+      "candidate_sha256": "ba8a4b884902c273c290e9118696228aa605263126bc64e19e7241b0f54afbce",
+      "changes": [
+        {
+          "section": ".w7dcas",
+          "field": "VirtualSize",
+          "old": 766,
+          "new": 24576,
+          "gap_bytes": 20480,
+          "existing_virtual_addresses_preserved": true
+        }
+      ],
+      "original_admission": {
+        "NTSTATUS": "0x0",
+        "section_created": true,
+        "mode": "SEC_IMAGE_NO_EXECUTE; section queried only, never mapped/executed; driver never loaded"
+      },
+      "rc3_admission": {
+        "NTSTATUS": "0xc000007b",
+        "section_created": false,
+        "mode": "SEC_IMAGE_NO_EXECUTE; section queried only, never mapped/executed; driver never loaded"
+      },
+      "candidate_admission": {
+        "NTSTATUS": "0x0",
+        "section_created": true,
+        "mode": "SEC_IMAGE_NO_EXECUTE; section queried only, never mapped/executed; driver never loaded"
+      }
+    },
+    {
+      "driver": "netio.sys",
+      "source": "$WORKSPACE/vista-486-r13\\inputs\\originals\\drivers\\netio.sys-4349cf595116",
+      "rc3": "$WORKSPACE/vista-486-r13\\drivers\\netio.sys-4349cf595116",
+      "candidate": "$WORKSPACE/vista-486-r13\\drivers-rc4-admission\\netio.sys-4349cf595116",
+      "rc3_sha256": "a21321a9f4f94c698125f163cc6b8119961eff6495be798ba10749eaf57df708",
+      "candidate_sha256": "9dc470388115bb8af7fd4bfed0f3d347a82b7f55f5a8fbcbb9dd9cc4b710c2ad",
+      "changes": [
+        {
+          "section": ".w7dcas",
+          "field": "VirtualSize",
+          "old": 570,
+          "new": 36864,
+          "gap_bytes": 32768,
+          "existing_virtual_addresses_preserved": true
+        }
+      ],
+      "original_admission": {
+        "NTSTATUS": "0x0",
+        "section_created": true,
+        "mode": "SEC_IMAGE_NO_EXECUTE; section queried only, never mapped/executed; driver never loaded"
+      },
+      "rc3_admission": {
+        "NTSTATUS": "0xc000007b",
+        "section_created": false,
+        "mode": "SEC_IMAGE_NO_EXECUTE; section queried only, never mapped/executed; driver never loaded"
+      },
+      "candidate_admission": {
+        "NTSTATUS": "0x0",
+        "section_created": true,
+        "mode": "SEC_IMAGE_NO_EXECUTE; section queried only, never mapped/executed; driver never loaded"
+      }
+    },
+    {
+      "driver": "ntfs.sys",
+      "source": "$WORKSPACE/vista-486-r13\\inputs\\originals\\drivers\\ntfs.sys-18c3d8c0f127",
+      "rc3": "$WORKSPACE/vista-486-r13\\drivers\\ntfs.sys-18c3d8c0f127",
+      "candidate": "$WORKSPACE/vista-486-r13\\drivers-rc4-admission\\ntfs.sys-18c3d8c0f127",
+      "rc3_sha256": "a209f28c0195ee163cabcdb4d14df0ff185b05f9181c23d14c41e48d08e6971a",
+      "candidate_sha256": "d8babf037ef1e7dc5adaed9d4dba3b811d88569fd03adc6a59f5d113a089ed17",
+      "changes": [
+        {
+          "section": ".w7dcas",
+          "field": "VirtualSize",
+          "old": 1262,
+          "new": 143360,
+          "gap_bytes": 139264,
+          "existing_virtual_addresses_preserved": true
+        }
+      ],
+      "original_admission": {
+        "NTSTATUS": "0x0",
+        "section_created": true,
+        "mode": "SEC_IMAGE_NO_EXECUTE; section queried only, never mapped/executed; driver never loaded"
+      },
+      "rc3_admission": {
+        "NTSTATUS": "0xc000007b",
+        "section_created": false,
+        "mode": "SEC_IMAGE_NO_EXECUTE; section queried only, never mapped/executed; driver never loaded"
+      },
+      "candidate_admission": {
+        "NTSTATUS": "0x0",
+        "section_created": true,
+        "mode": "SEC_IMAGE_NO_EXECUTE; section queried only, never mapped/executed; driver never loaded"
+      }
+    },
+    {
+      "driver": "tcpip.sys",
+      "source": "$WORKSPACE/vista-486-r13\\inputs\\originals\\drivers\\tcpip.sys-cdca7dce6894",
+      "rc3": "$WORKSPACE/vista-486-r13\\drivers\\tcpip.sys-cdca7dce6894",
+      "candidate": "$WORKSPACE/vista-486-r13\\drivers-rc4-admission\\tcpip.sys-cdca7dce6894",
+      "rc3_sha256": "8e78fc396ba9dc52b86557c1fc5c547a45a07fcb3bb6288abbad249eb7bc5053",
+      "candidate_sha256": "dee05718f57ba7fc0f098b94df117dd87cd6ce6aebaf9b84f8189ca87d44cda5",
+      "changes": [
+        {
+          "section": ".w7dcas",
+          "field": "VirtualSize",
+          "old": 1134,
+          "new": 122880,
+          "gap_bytes": 118784,
+          "existing_virtual_addresses_preserved": true
+        }
+      ],
+      "original_admission": {
+        "NTSTATUS": "0x0",
+        "section_created": true,
+        "mode": "SEC_IMAGE_NO_EXECUTE; section queried only, never mapped/executed; driver never loaded"
+      },
+      "rc3_admission": {
+        "NTSTATUS": "0xc000007b",
+        "section_created": false,
+        "mode": "SEC_IMAGE_NO_EXECUTE; section queried only, never mapped/executed; driver never loaded"
+      },
+      "candidate_admission": {
+        "NTSTATUS": "0x0",
+        "section_created": true,
+        "mode": "SEC_IMAGE_NO_EXECUTE; section queried only, never mapped/executed; driver never loaded"
+      }
+    },
+    {
+      "driver": "wanarp.sys",
+      "source": "$WORKSPACE/vista-486-r13\\inputs\\originals\\drivers\\wanarp.sys-350addcefaa3",
+      "rc3": "$WORKSPACE/vista-486-r13\\drivers\\wanarp.sys-350addcefaa3",
+      "candidate": "$WORKSPACE/vista-486-r13\\drivers-rc4-admission\\wanarp.sys-350addcefaa3",
+      "rc3_sha256": "b13635c88ccb2c3b1f93656017862ab5fc37da9ba97b221f7a91689fda89e241",
+      "candidate_sha256": "e1d52c8ef63a0219934174fc56ce836405816143fa5b33de1ef42dfbfc471e84",
+      "changes": [
+        {
+          "section": ".w7dcas",
+          "field": "VirtualSize",
+          "old": 710,
+          "new": 28672,
+          "gap_bytes": 24576,
+          "existing_virtual_addresses_preserved": true
+        }
+      ],
+      "original_admission": {
+        "NTSTATUS": "0x0",
+        "section_created": true,
+        "mode": "SEC_IMAGE_NO_EXECUTE; section queried only, never mapped/executed; driver never loaded"
+      },
+      "rc3_admission": {
+        "NTSTATUS": "0xc000007b",
+        "section_created": false,
+        "mode": "SEC_IMAGE_NO_EXECUTE; section queried only, never mapped/executed; driver never loaded"
+      },
+      "candidate_admission": {
+        "NTSTATUS": "0x0",
+        "section_created": true,
+        "mode": "SEC_IMAGE_NO_EXECUTE; section queried only, never mapped/executed; driver never loaded"
+      }
+    },
+    {
+      "driver": "Netft.sys",
+      "source": "$WORKSPACE/vista-486-r13\\inputs\\originals\\drivers\\netft.sys-511e00a3de01",
+      "rc3": "$WORKSPACE/vista-486-r13\\drivers\\netft.sys-511e00a3de01",
+      "candidate": "$WORKSPACE/vista-486-r13\\drivers-rc4-admission\\netft.sys-511e00a3de01",
+      "rc3_sha256": "26302196e329dce3031d3826ab8db0a763f6f406a3f0aedfa4c4f98d1523574c",
+      "candidate_sha256": "5040671c117e11e60fd6b0fe2ac44fdeecaf08a1a74be02283464377a97ad44d",
+      "changes": [
+        {
+          "section": ".w7dcas",
+          "field": "VirtualSize",
+          "old": 798,
+          "new": 24576,
+          "gap_bytes": 20480,
+          "existing_virtual_addresses_preserved": true
+        }
+      ],
+      "original_admission": {
+        "NTSTATUS": "0x0",
+        "section_created": true,
+        "mode": "SEC_IMAGE_NO_EXECUTE; section queried only, never mapped/executed; driver never loaded"
+      },
+      "rc3_admission": {
+        "NTSTATUS": "0xc000007b",
+        "section_created": false,
+        "mode": "SEC_IMAGE_NO_EXECUTE; section queried only, never mapped/executed; driver never loaded"
+      },
+      "candidate_admission": {
+        "NTSTATUS": "0x0",
+        "section_created": true,
+        "mode": "SEC_IMAGE_NO_EXECUTE; section queried only, never mapped/executed; driver never loaded"
+      }
+    },
+    {
+      "driver": "srvnet.sys",
+      "source": "$WORKSPACE/vista-486-r13\\inputs\\originals\\drivers\\srvnet.sys-c5eeb8dbb796",
+      "rc3": "$WORKSPACE/vista-486-r13\\drivers\\srvnet.sys-c5eeb8dbb796",
+      "candidate": "$WORKSPACE/vista-486-r13\\drivers-rc4-admission\\srvnet.sys-c5eeb8dbb796",
+      "rc3_sha256": "d66694f8d7cbce869620d5da88374eb90c716db25774b234a28f5be1bf9c8952",
+      "candidate_sha256": "80b5758e24ff5e697c32a32779ac69d3433a80c56a638b88b7ffcb943cd4e7d6",
+      "changes": [
+        {
+          "section": ".w7dcas",
+          "field": "VirtualSize",
+          "old": 610,
+          "new": 32768,
+          "gap_bytes": 28672,
+          "existing_virtual_addresses_preserved": true
+        }
+      ],
+      "original_admission": {
+        "NTSTATUS": "0x0",
+        "section_created": true,
+        "mode": "SEC_IMAGE_NO_EXECUTE; section queried only, never mapped/executed; driver never loaded"
+      },
+      "rc3_admission": {
+        "NTSTATUS": "0xc000007b",
+        "section_created": false,
+        "mode": "SEC_IMAGE_NO_EXECUTE; section queried only, never mapped/executed; driver never loaded"
+      },
+      "candidate_admission": {
+        "NTSTATUS": "0x0",
+        "section_created": true,
+        "mode": "SEC_IMAGE_NO_EXECUTE; section queried only, never mapped/executed; driver never loaded"
+      }
+    },
+    {
+      "driver": "pacer.sys",
+      "source": "$WORKSPACE/vista-486-r13\\inputs\\originals\\drivers\\pacer.sys-4dde5ec0c721",
+      "rc3": "$WORKSPACE/vista-486-r13\\drivers\\pacer.sys-4dde5ec0c721",
+      "candidate": "$WORKSPACE/vista-486-r13\\drivers-rc4-admission\\pacer.sys-4dde5ec0c721",
+      "rc3_sha256": "cad31170bb089da1365daf038887c00e1dc9cafd9f60fb6ab042ba8fe84dd136",
+      "candidate_sha256": "7cf4a3db4b862626b79f9b9ec8a75dba42513b1996cd6906da3cda5cb2446f25",
+      "changes": [
+        {
+          "section": ".w7dcas",
+          "field": "VirtualSize",
+          "old": 3328,
+          "new": 24576,
+          "gap_bytes": 20480,
+          "existing_virtual_addresses_preserved": true
+        }
+      ],
+      "original_admission": {
+        "NTSTATUS": "0x0",
+        "section_created": true,
+        "mode": "SEC_IMAGE_NO_EXECUTE; section queried only, never mapped/executed; driver never loaded"
+      },
+      "rc3_admission": {
+        "NTSTATUS": "0xc000007b",
+        "section_created": false,
+        "mode": "SEC_IMAGE_NO_EXECUTE; section queried only, never mapped/executed; driver never loaded"
+      },
+      "candidate_admission": {
+        "NTSTATUS": "0x0",
+        "section_created": true,
+        "mode": "SEC_IMAGE_NO_EXECUTE; section queried only, never mapped/executed; driver never loaded"
+      }
+    },
+    {
+      "driver": "dxgkrnl.sys",
+      "source": "$WORKSPACE/vista-486-r13\\inputs\\originals\\drivers\\dxgkrnl.sys-fbe0426e51b8",
+      "rc3": "$WORKSPACE/vista-486-r13\\drivers\\dxgkrnl.sys-fbe0426e51b8",
+      "candidate": "$WORKSPACE/vista-486-r13\\drivers-rc4-admission\\dxgkrnl.sys-fbe0426e51b8",
+      "rc3_sha256": "28175c60b76613d0dbda63a5d334dee95899e9bb416e308538acb36db4a5f29e",
+      "candidate_sha256": "9d6b84a5dc235082e02d915c2528647067102ce0b133144af98f2c9140ed2b39",
+      "changes": [
+        {
+          "section": ".w7dcas",
+          "field": "VirtualSize",
+          "old": 21652,
+          "new": 94208,
+          "gap_bytes": 69632,
+          "existing_virtual_addresses_preserved": true
+        }
+      ],
+      "original_admission": {
+        "NTSTATUS": "0x0",
+        "section_created": true,
+        "mode": "SEC_IMAGE_NO_EXECUTE; section queried only, never mapped/executed; driver never loaded"
+      },
+      "rc3_admission": {
+        "NTSTATUS": "0xc000007b",
+        "section_created": false,
+        "mode": "SEC_IMAGE_NO_EXECUTE; section queried only, never mapped/executed; driver never loaded"
+      },
+      "candidate_admission": {
+        "NTSTATUS": "0x0",
+        "section_created": true,
+        "mode": "SEC_IMAGE_NO_EXECUTE; section queried only, never mapped/executed; driver never loaded"
+      }
+    },
+    {
+      "driver": "ipnat.sys",
+      "source": "$WORKSPACE/vista-486-r13\\inputs\\originals\\drivers\\ipnat.sys-8b1ed1314e4c",
+      "rc3": "$WORKSPACE/vista-486-r13\\drivers\\ipnat.sys-8b1ed1314e4c",
+      "candidate": "$WORKSPACE/vista-486-r13\\drivers-rc4-admission\\ipnat.sys-8b1ed1314e4c",
+      "rc3_sha256": "ad9d33c3906f6989922cb631fdc5f1734be42d5c52f278ecdd9a0e510cb1678b",
+      "candidate_sha256": "64b5923e08f101d396dfccc76d85c712778dba5383b7f8fde314a99ca86cb2a6",
+      "changes": [
+        {
+          "section": ".w7dcas",
+          "field": "VirtualSize",
+          "old": 610,
+          "new": 32768,
+          "gap_bytes": 28672,
+          "existing_virtual_addresses_preserved": true
+        }
+      ],
+      "original_admission": {
+        "NTSTATUS": "0x0",
+        "section_created": true,
+        "mode": "SEC_IMAGE_NO_EXECUTE; section queried only, never mapped/executed; driver never loaded"
+      },
+      "rc3_admission": {
+        "NTSTATUS": "0xc000007b",
+        "section_created": false,
+        "mode": "SEC_IMAGE_NO_EXECUTE; section queried only, never mapped/executed; driver never loaded"
+      },
+      "candidate_admission": {
+        "NTSTATUS": "0x0",
+        "section_created": true,
+        "mode": "SEC_IMAGE_NO_EXECUTE; section queried only, never mapped/executed; driver never loaded"
+      }
+    },
+    {
+      "driver": "http.sys",
+      "source": "$WORKSPACE/vista-486-r13\\inputs\\originals\\drivers\\http.sys-14943818c442",
+      "rc3": "$WORKSPACE/vista-486-r13\\drivers\\http.sys-14943818c442",
+      "candidate": "$WORKSPACE/vista-486-r13\\drivers-rc4-admission\\http.sys-14943818c442",
+      "rc3_sha256": "7fad6c39a44ad644b65d5133897d0bd5490fac868eb71ba74652eeb53cee3e2f",
+      "candidate_sha256": "df01db6f2e960c866e5d744582e961fc9829147b4ad8f0d22234f9ed766582d9",
+      "changes": [
+        {
+          "section": ".w7dcas",
+          "field": "VirtualSize",
+          "old": 834,
+          "new": 65536,
+          "gap_bytes": 61440,
+          "existing_virtual_addresses_preserved": true
+        }
+      ],
+      "original_admission": {
+        "NTSTATUS": "0x0",
+        "section_created": true,
+        "mode": "SEC_IMAGE_NO_EXECUTE; section queried only, never mapped/executed; driver never loaded"
+      },
+      "rc3_admission": {
+        "NTSTATUS": "0xc000007b",
+        "section_created": false,
+        "mode": "SEC_IMAGE_NO_EXECUTE; section queried only, never mapped/executed; driver never loaded"
+      },
+      "candidate_admission": {
+        "NTSTATUS": "0x0",
+        "section_created": true,
+        "mode": "SEC_IMAGE_NO_EXECUTE; section queried only, never mapped/executed; driver never loaded"
+      }
+    },
+    {
+      "driver": "ecache.sys",
+      "source": "$WORKSPACE/vista-486-r13\\inputs\\originals\\drivers\\ecache.sys-f3e9cf5d8e91",
+      "rc3": "$WORKSPACE/vista-486-r13\\drivers\\ecache.sys-f3e9cf5d8e91",
+      "candidate": "$WORKSPACE/vista-486-r13\\drivers-rc4-admission\\ecache.sys-f3e9cf5d8e91",
+      "rc3_sha256": "106d1eced99b20e9877f207528a4c58caac277b4d72e5e58a896c5ad4179c21d",
+      "candidate_sha256": "31d750fd18ef4fe56a617f944dd723faa87e5f0f2e2bff819985806c3af8f5a7",
+      "changes": [
+        {
+          "section": ".w7dcas",
+          "field": "VirtualSize",
+          "old": 1042,
+          "new": 40960,
+          "gap_bytes": 36864,
+          "existing_virtual_addresses_preserved": true
+        }
+      ],
+      "original_admission": {
+        "NTSTATUS": "0x0",
+        "section_created": true,
+        "mode": "SEC_IMAGE_NO_EXECUTE; section queried only, never mapped/executed; driver never loaded"
+      },
+      "rc3_admission": {
+        "NTSTATUS": "0xc000007b",
+        "section_created": false,
+        "mode": "SEC_IMAGE_NO_EXECUTE; section queried only, never mapped/executed; driver never loaded"
+      },
+      "candidate_admission": {
+        "NTSTATUS": "0x0",
+        "section_created": true,
+        "mode": "SEC_IMAGE_NO_EXECUTE; section queried only, never mapped/executed; driver never loaded"
+      }
+    }
+  ]
+}

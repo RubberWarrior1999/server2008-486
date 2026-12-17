@@ -1,0 +1,27 @@
+{
+  "utc": "2026-12-01T03:24:25.422810+00:00",
+  "path": "$WORKSPACE/vista-486-r13\\bin\\CI.phase2-r13rc3.dll",
+  "sha256": "4b017967acb9050079a14a250497d968329b2f75ebfa0947103e0ee7a87ebfdc",
+  "bytes": 606720,
+  "source": "$WORKSPACE/vista-486-r13\\inputs\\originals\\Vista-CI.r13.dll",
+  "source_sha256": "a4473ddbe7cfdb603178a25dc2eeb1f47ca16e97024911dfe63c30380d866e2c",
+  "hook_rva": 16423,
+  "before": "e832feffff",
+  "after": "e9d4cf0d00",
+  "trampoline_rva": 921600,
+  "labels": {
+    "entry": 921600,
+    "native": 921678,
+    "failed": 921690
+  },
+  "native_continuation_rva": 16428,
+  "native_failure_epilog_rva": 17700,
+  "native_phase2_rva": 828882,
+  "symbols_report": "symbols-v13-Vista-CI.dll.json",
+  "scope": "Only when CI enforcement mask 6 is zero and MinCrypK callbacks are null. Execute native CiInitializePhase2 before GRL/catalog work. Native enabled and already initialized paths unchanged. Failed initialization marks PEAuth untrusted and returns FALSE through the native callback epilog.",
+  "native_CPUID_guards_preserved": true,
+  "kernel_CI_policy_changed": false,
+  "runtime_validated": true,
+  "runtime_validation_scope": "Native CI phase2 initialized, callback table ready, hook bytes verified, PnP reached drvinst without the prior 0x7E; full installation remains pending",
+  "runtime_report": "runtime-ci-phase2.json"
+}

@@ -1,0 +1,22 @@
+{
+  "utc": "2026-12-01T21:14:41.331152+00:00",
+  "pid": 27992,
+  "engine": "new-fixed-umc",
+  "read_only": true,
+  "status": "pass",
+  "observations": [
+    {
+      "RAM_base": "0x250df6c0000",
+      "status_code": 1,
+      "completed_products": 16384,
+      "failed_case": 0,
+      "failed_word_offset": 0,
+      "actual": "0x0",
+      "expected": "0x0",
+      "start_TSC": 1864942447,
+      "end_TSC": 1886083978,
+      "emulated_cycles": 21141531
+    }
+  ],
+  "suite": "arithmetic-timing"
+}

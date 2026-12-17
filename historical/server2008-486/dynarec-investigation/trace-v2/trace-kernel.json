@@ -1,0 +1,68 @@
+{
+  "status": "built",
+  "source_sha256": "45c9cb0604b9da7ba15e8824ff4b446064ab40ffa8412679a49ec16eaf36f7fc",
+  "path": "C:\\Users\\user\\Downloads\\server2008-486\\dynarec-investigation\\trace-v2\\ntoskrnl-lsass-trace.exe",
+  "sha256": "949b9ab261f3d196d3431640e96e4c09d58cb5187cdb11cf259a7489122b38cf",
+  "code_rva": 3846144,
+  "state_rva": 3850240,
+  "record_bytes": 256,
+  "capacity": 64,
+  "hooks": [
+    {
+      "event": 1,
+      "name": "KiDispatchException",
+      "rva": 204237,
+      "trampoline": 3846144,
+      "length": 5,
+      "before": "6894030000"
+    },
+    {
+      "event": 2,
+      "name": "NtTerminateProcess",
+      "rva": 2199391,
+      "trampoline": 3846440,
+      "length": 5,
+      "before": "8bff558bec"
+    },
+    {
+      "event": 3,
+      "name": "NtTerminateThread",
+      "rva": 1867921,
+      "trampoline": 3846766,
+      "length": 5,
+      "before": "8bff558bec"
+    }
+  ],
+  "labels": {
+    "KiDispatchException_entry": 3846144,
+    "KiDispatchException_done": 3846428,
+    "NtTerminateProcess_entry": 3846440,
+    "NtTerminateProcess_no_trap": 3846679,
+    "NtTerminateProcess_hold": 3846744,
+    "NtTerminateProcess_done": 3846754,
+    "NtTerminateThread_entry": 3846766,
+    "NtTerminateThread_no_trap": 3847005,
+    "NtTerminateThread_hold": 3847070,
+    "NtTerminateThread_done": 3847080
+  },
+  "removed_raw_gaps": [
+    {
+      "offset": 3540992,
+      "bytes": 8704,
+      "sha256": "614e5070d0741118679a8710867258801ec65755f7cc62c83e2d59604c71cde0"
+    }
+  ],
+  "diagnostic_only": true,
+  "original_CPU_paths_preserved": true,
+  "hold_before_error_termination_only": true,
+  "source_OS_or_release_ISO_modified": false,
+  "UP_non_PAE_only": true,
+  "offsets": {
+    "process": 324,
+    "image": 332,
+    "pid": 156,
+    "tid": 528,
+    "teb": 132,
+    "trap_frame": 288
+  }
+}

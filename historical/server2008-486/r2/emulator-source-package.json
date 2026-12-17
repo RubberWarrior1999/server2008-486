@@ -1,0 +1,32 @@
+{
+  "path": "C:\\Users\\user\\Downloads\\server2008-486\\r2\\86Box-CMPXCHG8B-source.zip",
+  "sha256": "5710ccf054bba84944cd876d718b77add74f3bbdaf083a9574ce9e387e353517",
+  "bytes": 17160450,
+  "files": [
+    {
+      "path": "src/cpu/x86_ops_atomic.h",
+      "original_sha256": "bcb07f5e5f8ca1e099c6c1abe7c559b8527e23547f759d076ec1440cf5f6a3f7",
+      "patched_sha256": "8a175fd159fb9f1e752bbdbbfa39708ea18a4816c54e558874c36151322414d9"
+    },
+    {
+      "path": "src/chipset/umc_8886.c",
+      "original_sha256": "fa9353d3d2c8ce48825b4b58b7c23f4e325ff99d8e2f887c530b5148bc094c13",
+      "patched_sha256": "008e34819d7d0e41e83ab8ad557b3e5995d3a13883c53eb0a90fd24ddbffb42d"
+    },
+    {
+      "path": "src/cpu/808x.c",
+      "original_sha256": "fc0306bed0c4622c011c62ad8e87ab1175e2c2dd346ffbba847d836d5d6758f9",
+      "patched_sha256": "5481eb752dd974a9ec67c6088deb47d4d42e93bb3305c7fbd997314427e9d714"
+    },
+    {
+      "path": "CMakeLists.txt",
+      "original_sha256": "6dde183af1e0c6c2ee2e11370a1279f92f4939339b8858a09cd369af4670e72c",
+      "patched_sha256": "1a5d5e2d194d3f3ea5a39af3cdd4ba1821e1ec0e55eae4a316a2842cd8c5ede4"
+    }
+  ],
+  "contains_Windows_binaries_or_memory": false,
+  "documentation_refreshed_utf8": true,
+  "previous_documentation_archive_sha256": "d638cd6e6a2e511315037d9659284819b107ebe3659a57445ccaccd0f6e4f662",
+  "source_and_applier_unchanged": true,
+  "documentation_includes_successful_Next_tests": true
+}

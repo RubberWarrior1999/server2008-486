@@ -1,0 +1,422 @@
+{
+  "source_sha256": "a4a1054ff7335a55d8e05b8122fca8e7d9cf9029ad5c05a4fab81c1a0431de7f",
+  "scope": "Disassembly at two observed instruction pointers in exact original PIDGENX; no private symbol names available",
+  "observations": [
+    {
+      "observed_RVA": "0xf66a9",
+      "instructions": [
+        {
+          "rva": "0xf66a9",
+          "mnemonic": "mov",
+          "operands": "edi, dword ptr [ebp - 0x2c]"
+        },
+        {
+          "rva": "0xf66ac",
+          "mnemonic": "mov",
+          "operands": "esi, dword ptr [edi + edx]"
+        },
+        {
+          "rva": "0xf66af",
+          "mnemonic": "mov",
+          "operands": "eax, dword ptr [ebp - 0x14]"
+        },
+        {
+          "rva": "0xf66b2",
+          "mnemonic": "mov",
+          "operands": "eax, dword ptr [edx + eax]"
+        },
+        {
+          "rva": "0xf66b5",
+          "mnemonic": "mov",
+          "operands": "ecx, dword ptr [edx]"
+        },
+        {
+          "rva": "0xf66b7",
+          "mnemonic": "mov",
+          "operands": "dword ptr [ebp - 0x24], eax"
+        },
+        {
+          "rva": "0xf66ba",
+          "mnemonic": "sub",
+          "operands": "eax, esi"
+        },
+        {
+          "rva": "0xf66bc",
+          "mnemonic": "sub",
+          "operands": "eax, dword ptr [ebp - 0x1c]"
+        },
+        {
+          "rva": "0xf66bf",
+          "mnemonic": "mov",
+          "operands": "edi, esi"
+        },
+        {
+          "rva": "0xf66c1",
+          "mnemonic": "xor",
+          "operands": "eax, dword ptr [ebp - 0x24]"
+        },
+        {
+          "rva": "0xf66c4",
+          "mnemonic": "xor",
+          "operands": "edi, dword ptr [ebp - 0x24]"
+        },
+        {
+          "rva": "0xf66c7",
+          "mnemonic": "or",
+          "operands": "eax, edi"
+        },
+        {
+          "rva": "0xf66c9",
+          "mnemonic": "xor",
+          "operands": "eax, dword ptr [ebp - 0x24]"
+        },
+        {
+          "rva": "0xf66cc",
+          "mnemonic": "shr",
+          "operands": "eax, 0x1f"
+        },
+        {
+          "rva": "0xf66cf",
+          "mnemonic": "mov",
+          "operands": "dword ptr [ebp - 0x1c], eax"
+        },
+        {
+          "rva": "0xf66d2",
+          "mnemonic": "mov",
+          "operands": "eax, ecx"
+        },
+        {
+          "rva": "0xf66d4",
+          "mnemonic": "sub",
+          "operands": "eax, esi"
+        },
+        {
+          "rva": "0xf66d6",
+          "mnemonic": "sub",
+          "operands": "eax, dword ptr [ebp - 0x28]"
+        },
+        {
+          "rva": "0xf66d9",
+          "mnemonic": "xor",
+          "operands": "esi, ecx"
+        },
+        {
+          "rva": "0xf66db",
+          "mnemonic": "xor",
+          "operands": "eax, ecx"
+        },
+        {
+          "rva": "0xf66dd",
+          "mnemonic": "or",
+          "operands": "eax, esi"
+        },
+        {
+          "rva": "0xf66df",
+          "mnemonic": "mov",
+          "operands": "esi, dword ptr [ebp - 0x24]"
+        },
+        {
+          "rva": "0xf66e2",
+          "mnemonic": "xor",
+          "operands": "eax, ecx"
+        },
+        {
+          "rva": "0xf66e4",
+          "mnemonic": "shr",
+          "operands": "eax, 0x1f"
+        },
+        {
+          "rva": "0xf66e7",
+          "mnemonic": "mov",
+          "operands": "dword ptr [ebp - 0x28], eax"
+        },
+        {
+          "rva": "0xf66ea",
+          "mnemonic": "mov",
+          "operands": "eax, esi"
+        },
+        {
+          "rva": "0xf66ec",
+          "mnemonic": "sub",
+          "operands": "eax, ecx"
+        },
+        {
+          "rva": "0xf66ee",
+          "mnemonic": "sub",
+          "operands": "eax, dword ptr [ebp - 4]"
+        },
+        {
+          "rva": "0xf66f1",
+          "mnemonic": "xor",
+          "operands": "ecx, esi"
+        },
+        {
+          "rva": "0xf66f3",
+          "mnemonic": "mov",
+          "operands": "edi, eax"
+        },
+        {
+          "rva": "0xf66f5",
+          "mnemonic": "xor",
+          "operands": "edi, esi"
+        },
+        {
+          "rva": "0xf66f7",
+          "mnemonic": "or",
+          "operands": "edi, ecx"
+        },
+        {
+          "rva": "0xf66f9",
+          "mnemonic": "xor",
+          "operands": "edi, esi"
+        },
+        {
+          "rva": "0xf66fb",
+          "mnemonic": "mov",
+          "operands": "esi, dword ptr [ebp - 0x30]"
+        },
+        {
+          "rva": "0xf66fe",
+          "mnemonic": "shr",
+          "operands": "edi, 0x1f"
+        },
+        {
+          "rva": "0xf6701",
+          "mnemonic": "mov",
+          "operands": "dword ptr [edx + esi], eax"
+        },
+        {
+          "rva": "0xf6704",
+          "mnemonic": "mov",
+          "operands": "ecx, edi"
+        },
+        {
+          "rva": "0xf6706",
+          "mnemonic": "add",
+          "operands": "edx, 4"
+        },
+        {
+          "rva": "0xf6709",
+          "mnemonic": "dec",
+          "operands": "dword ptr [ebp - 0x18]"
+        },
+        {
+          "rva": "0xf670c",
+          "mnemonic": "mov",
+          "operands": "dword ptr [ebp - 4], ecx"
+        },
+        {
+          "rva": "0xf670f",
+          "mnemonic": "jne",
+          "operands": "0xf66a9"
+        },
+        {
+          "rva": "0xf6711",
+          "mnemonic": "mov",
+          "operands": "eax, dword ptr [ebp - 0x28]"
+        },
+        {
+          "rva": "0xf6714",
+          "mnemonic": "mov",
+          "operands": "edx, dword ptr [ebp - 0x1c]"
+        }
+      ]
+    },
+    {
+      "observed_RVA": "0xf8517",
+      "instructions": [
+        {
+          "rva": "0xf8517",
+          "mnemonic": "mov",
+          "operands": "eax, ecx"
+        },
+        {
+          "rva": "0xf8519",
+          "mnemonic": "mul",
+          "operands": "dword ptr [edx]"
+        },
+        {
+          "rva": "0xf851b",
+          "mnemonic": "add",
+          "operands": "ebx, 4"
+        },
+        {
+          "rva": "0xf851e",
+          "mnemonic": "mov",
+          "operands": "dword ptr [ebp - 0x58], edx"
+        },
+        {
+          "rva": "0xf8521",
+          "mnemonic": "mov",
+          "operands": "edx, dword ptr [ebx]"
+        },
+        {
+          "rva": "0xf8523",
+          "mnemonic": "mov",
+          "operands": "dword ptr [ebp - 0x34], ebx"
+        },
+        {
+          "rva": "0xf8526",
+          "mnemonic": "xor",
+          "operands": "ebx, ebx"
+        },
+        {
+          "rva": "0xf8528",
+          "mnemonic": "add",
+          "operands": "eax, edx"
+        },
+        {
+          "rva": "0xf852a",
+          "mnemonic": "adc",
+          "operands": "dword ptr [ebp - 0x58], ebx"
+        },
+        {
+          "rva": "0xf852d",
+          "mnemonic": "mov",
+          "operands": "ebx, dword ptr [ebp - 4]"
+        },
+        {
+          "rva": "0xf8530",
+          "mnemonic": "xor",
+          "operands": "edx, edx"
+        },
+        {
+          "rva": "0xf8532",
+          "mnemonic": "add",
+          "operands": "eax, dword ptr [ebp - 8]"
+        },
+        {
+          "rva": "0xf8535",
+          "mnemonic": "mov",
+          "operands": "dword ptr [ebp - 0x4c], eax"
+        },
+        {
+          "rva": "0xf8538",
+          "mnemonic": "mov",
+          "operands": "eax, dword ptr [ebp - 0x58]"
+        },
+        {
+          "rva": "0xf853b",
+          "mnemonic": "adc",
+          "operands": "eax, edx"
+        },
+        {
+          "rva": "0xf853d",
+          "mnemonic": "mov",
+          "operands": "edx, dword ptr [ebp - 0x44]"
+        },
+        {
+          "rva": "0xf8540",
+          "mnemonic": "add",
+          "operands": "dword ptr [ebp - 0xc], 4"
+        },
+        {
+          "rva": "0xf8544",
+          "mnemonic": "dec",
+          "operands": "dword ptr [ebp - 0x24]"
+        },
+        {
+          "rva": "0xf8547",
+          "mnemonic": "mov",
+          "operands": "dword ptr [ebp - 0x48], eax"
+        },
+        {
+          "rva": "0xf854a",
+          "mnemonic": "mov",
+          "operands": "eax, dword ptr [ebp - 0x20]"
+        },
+        {
+          "rva": "0xf854d",
+          "mnemonic": "mov",
+          "operands": "dword ptr [ebx + eax], edx"
+        },
+        {
+          "rva": "0xf8550",
+          "mnemonic": "mov",
+          "operands": "edx, dword ptr [ebp - 0x4c]"
+        },
+        {
+          "rva": "0xf8553",
+          "mnemonic": "mov",
+          "operands": "ebx, dword ptr [ebp - 0x34]"
+        },
+        {
+          "rva": "0xf8556",
+          "mnemonic": "mov",
+          "operands": "dword ptr [eax], edx"
+        },
+        {
+          "rva": "0xf8558",
+          "mnemonic": "mov",
+          "operands": "eax, dword ptr [ebp - 0x40]"
+        },
+        {
+          "rva": "0xf855b",
+          "mnemonic": "mov",
+          "operands": "edx, dword ptr [ebp - 0x48]"
+        },
+        {
+          "rva": "0xf855e",
+          "mnemonic": "mov",
+          "operands": "dword ptr [ebp + 0x14], eax"
+        },
+        {
+          "rva": "0xf8561",
+          "mnemonic": "mov",
+          "operands": "dword ptr [ebp - 8], edx"
+        },
+        {
+          "rva": "0xf8564",
+          "mnemonic": "mov",
+          "operands": "dword ptr [ebp - 0x20], ebx"
+        },
+        {
+          "rva": "0xf8567",
+          "mnemonic": "jne",
+          "operands": "0xf84db"
+        },
+        {
+          "rva": "0xf856d",
+          "mnemonic": "inc",
+          "operands": "dword ptr [ebp - 0x14]"
+        },
+        {
+          "rva": "0xf8570",
+          "mnemonic": "mov",
+          "operands": "ecx, dword ptr [ebp - 0x28]"
+        },
+        {
+          "rva": "0xf8573",
+          "mnemonic": "cmp",
+          "operands": "dword ptr [ebp - 0x14], ecx"
+        },
+        {
+          "rva": "0xf8576",
+          "mnemonic": "mov",
+          "operands": "dword ptr [edi - 4], eax"
+        },
+        {
+          "rva": "0xf8579",
+          "mnemonic": "mov",
+          "operands": "eax, dword ptr [ebp - 0x3c]"
+        },
+        {
+          "rva": "0xf857c",
+          "mnemonic": "mov",
+          "operands": "dword ptr [eax], edx"
+        },
+        {
+          "rva": "0xf857e",
+          "mnemonic": "jne",
+          "operands": "0xf8477"
+        },
+        {
+          "rva": "0xf8584",
+          "mnemonic": "push",
+          "operands": "dword ptr [ebp + 0x1c]"
+        }
+      ]
+    }
+  ],
+  "Windows_component_modified": false
+}

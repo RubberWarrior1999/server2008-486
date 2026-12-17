@@ -1,0 +1,353 @@
+{
+  "status": "pass",
+  "candidate_sha256": "d58aebf0bf4d1097e71a7fdefe8f71082b9e8efa1ba150aec50d5795fe45adae",
+  "cases": 32,
+  "machine_code_executed": true,
+  "original_registers_flags_and_prologue_preserved": true,
+  "results": [
+    {
+      "event": 1,
+      "base": "0x82000000",
+      "flags": "0x202",
+      "code": "0xc0000005",
+      "mode": 1,
+      "name": "lsass.exe",
+      "logged": true,
+      "hold_observed": []
+    },
+    {
+      "event": 1,
+      "base": "0x82000000",
+      "flags": "0x246",
+      "code": "0xc0000005",
+      "mode": 1,
+      "name": "lsass.exe",
+      "logged": true,
+      "hold_observed": []
+    },
+    {
+      "event": 1,
+      "base": "0x82000000",
+      "flags": "0x646",
+      "code": "0xc0000005",
+      "mode": 1,
+      "name": "lsass.exe",
+      "logged": true,
+      "hold_observed": []
+    },
+    {
+      "event": 1,
+      "base": "0x82000000",
+      "flags": "0x246",
+      "code": "0xc000001d",
+      "mode": 1,
+      "name": "lsass.exe",
+      "logged": false,
+      "hold_observed": []
+    },
+    {
+      "event": 1,
+      "base": "0x82000000",
+      "flags": "0x246",
+      "code": "0xc0000005",
+      "mode": 1,
+      "name": "smss.exe",
+      "logged": false,
+      "hold_observed": []
+    },
+    {
+      "event": 1,
+      "base": "0x82000000",
+      "flags": "0x246",
+      "code": "0xc0000005",
+      "mode": 0,
+      "name": "lsass.exe",
+      "logged": false,
+      "hold_observed": []
+    },
+    {
+      "event": 1,
+      "base": "0x89000000",
+      "flags": "0x202",
+      "code": "0xc0000005",
+      "mode": 1,
+      "name": "lsass.exe",
+      "logged": true,
+      "hold_observed": []
+    },
+    {
+      "event": 1,
+      "base": "0x89000000",
+      "flags": "0x246",
+      "code": "0xc0000005",
+      "mode": 1,
+      "name": "lsass.exe",
+      "logged": true,
+      "hold_observed": []
+    },
+    {
+      "event": 1,
+      "base": "0x89000000",
+      "flags": "0x646",
+      "code": "0xc0000005",
+      "mode": 1,
+      "name": "lsass.exe",
+      "logged": true,
+      "hold_observed": []
+    },
+    {
+      "event": 1,
+      "base": "0x89000000",
+      "flags": "0x246",
+      "code": "0xc000001d",
+      "mode": 1,
+      "name": "lsass.exe",
+      "logged": false,
+      "hold_observed": []
+    },
+    {
+      "event": 1,
+      "base": "0x89000000",
+      "flags": "0x246",
+      "code": "0xc0000005",
+      "mode": 1,
+      "name": "smss.exe",
+      "logged": false,
+      "hold_observed": []
+    },
+    {
+      "event": 1,
+      "base": "0x89000000",
+      "flags": "0x246",
+      "code": "0xc0000005",
+      "mode": 0,
+      "name": "lsass.exe",
+      "logged": false,
+      "hold_observed": []
+    },
+    {
+      "event": 2,
+      "base": "0x82000000",
+      "flags": "0x202",
+      "code": "0xc0000005",
+      "mode": 1,
+      "name": "lsass.exe",
+      "logged": true,
+      "hold_observed": [
+        2
+      ]
+    },
+    {
+      "event": 2,
+      "base": "0x82000000",
+      "flags": "0x246",
+      "code": "0xc0000005",
+      "mode": 1,
+      "name": "lsass.exe",
+      "logged": true,
+      "hold_observed": [
+        2
+      ]
+    },
+    {
+      "event": 2,
+      "base": "0x82000000",
+      "flags": "0x646",
+      "code": "0xc0000005",
+      "mode": 1,
+      "name": "lsass.exe",
+      "logged": true,
+      "hold_observed": [
+        2
+      ]
+    },
+    {
+      "event": 2,
+      "base": "0x82000000",
+      "flags": "0x246",
+      "code": "0xc000001d",
+      "mode": 1,
+      "name": "lsass.exe",
+      "logged": false,
+      "hold_observed": []
+    },
+    {
+      "event": 2,
+      "base": "0x82000000",
+      "flags": "0x246",
+      "code": "0xc0000005",
+      "mode": 1,
+      "name": "smss.exe",
+      "logged": false,
+      "hold_observed": []
+    },
+    {
+      "event": 2,
+      "base": "0x89000000",
+      "flags": "0x202",
+      "code": "0xc0000005",
+      "mode": 1,
+      "name": "lsass.exe",
+      "logged": true,
+      "hold_observed": [
+        2
+      ]
+    },
+    {
+      "event": 2,
+      "base": "0x89000000",
+      "flags": "0x246",
+      "code": "0xc0000005",
+      "mode": 1,
+      "name": "lsass.exe",
+      "logged": true,
+      "hold_observed": [
+        2
+      ]
+    },
+    {
+      "event": 2,
+      "base": "0x89000000",
+      "flags": "0x646",
+      "code": "0xc0000005",
+      "mode": 1,
+      "name": "lsass.exe",
+      "logged": true,
+      "hold_observed": [
+        2
+      ]
+    },
+    {
+      "event": 2,
+      "base": "0x89000000",
+      "flags": "0x246",
+      "code": "0xc000001d",
+      "mode": 1,
+      "name": "lsass.exe",
+      "logged": false,
+      "hold_observed": []
+    },
+    {
+      "event": 2,
+      "base": "0x89000000",
+      "flags": "0x246",
+      "code": "0xc0000005",
+      "mode": 1,
+      "name": "smss.exe",
+      "logged": false,
+      "hold_observed": []
+    },
+    {
+      "event": 3,
+      "base": "0x82000000",
+      "flags": "0x202",
+      "code": "0xc0000005",
+      "mode": 1,
+      "name": "lsass.exe",
+      "logged": true,
+      "hold_observed": [
+        3
+      ]
+    },
+    {
+      "event": 3,
+      "base": "0x82000000",
+      "flags": "0x246",
+      "code": "0xc0000005",
+      "mode": 1,
+      "name": "lsass.exe",
+      "logged": true,
+      "hold_observed": [
+        3
+      ]
+    },
+    {
+      "event": 3,
+      "base": "0x82000000",
+      "flags": "0x646",
+      "code": "0xc0000005",
+      "mode": 1,
+      "name": "lsass.exe",
+      "logged": true,
+      "hold_observed": [
+        3
+      ]
+    },
+    {
+      "event": 3,
+      "base": "0x82000000",
+      "flags": "0x246",
+      "code": "0xc000001d",
+      "mode": 1,
+      "name": "lsass.exe",
+      "logged": false,
+      "hold_observed": []
+    },
+    {
+      "event": 3,
+      "base": "0x82000000",
+      "flags": "0x246",
+      "code": "0xc0000005",
+      "mode": 1,
+      "name": "smss.exe",
+      "logged": false,
+      "hold_observed": []
+    },
+    {
+      "event": 3,
+      "base": "0x89000000",
+      "flags": "0x202",
+      "code": "0xc0000005",
+      "mode": 1,
+      "name": "lsass.exe",
+      "logged": true,
+      "hold_observed": [
+        3
+      ]
+    },
+    {
+      "event": 3,
+      "base": "0x89000000",
+      "flags": "0x246",
+      "code": "0xc0000005",
+      "mode": 1,
+      "name": "lsass.exe",
+      "logged": true,
+      "hold_observed": [
+        3
+      ]
+    },
+    {
+      "event": 3,
+      "base": "0x89000000",
+      "flags": "0x646",
+      "code": "0xc0000005",
+      "mode": 1,
+      "name": "lsass.exe",
+      "logged": true,
+      "hold_observed": [
+        3
+      ]
+    },
+    {
+      "event": 3,
+      "base": "0x89000000",
+      "flags": "0x246",
+      "code": "0xc000001d",
+      "mode": 1,
+      "name": "lsass.exe",
+      "logged": false,
+      "hold_observed": []
+    },
+    {
+      "event": 3,
+      "base": "0x89000000",
+      "flags": "0x246",
+      "code": "0xc0000005",
+      "mode": 1,
+      "name": "smss.exe",
+      "logged": false,
+      "hold_observed": []
+    }
+  ]
+}

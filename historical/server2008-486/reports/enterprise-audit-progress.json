@@ -1,0 +1,32 @@
+{
+  "images": [
+    {
+      "wim": "boot",
+      "index": 1,
+      "files": 3734,
+      "selected": 1072
+    },
+    {
+      "wim": "boot",
+      "index": 2,
+      "files": 4722,
+      "selected": 1248
+    },
+    {
+      "wim": "install",
+      "index": 2,
+      "files": 49502,
+      "selected": 8459
+    }
+  ],
+  "counts": {
+    "paths": 10779,
+    "unique_x86_PE": 5378,
+    "wrmsr": 5843,
+    "rdmsr": 4754,
+    "cpuid": 5827,
+    "rdtsc": 5895,
+    "cmpxchg8b": 2738,
+    "cr4": 989
+  }
+}

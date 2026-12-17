@@ -1,0 +1,842 @@
+{
+  "generated_utc": "2026-11-29T02:13:01.068977+00:00",
+  "status": "pit_r10_components_tested",
+  "replacements": [
+    {
+      "component": "hal",
+      "source": "$WORKSPACE/vista-486-plan-20261026\\ejecuciones\\20261128-I486-advanced-first\\hal486.pit-r9.dll",
+      "source_sha256": "6abec2e27c861306a562ef1c3c5fd2e974c736467b2493a83fac30e0a655ac32",
+      "destination": "$WORKSPACE/vista-486-plan-20261026\\ejecuciones\\20261128-I486-advanced-first\\hal486.pit-r10.dll",
+      "sha256": "5256b3e5452da0b1919009f1c749d38215a9d35f64e0cfb7d1525a1623f8ef19",
+      "embedded_sha256": "5256b3e5452da0b1919009f1c749d38215a9d35f64e0cfb7d1525a1623f8ef19",
+      "bytes": 211456,
+      "hooks": [
+        {
+          "name": "pit2",
+          "site": "0x3d15a",
+          "before": "85db0f84a000000081fbf1ff00000f8794000000",
+          "after": "e9a14e0000909090909090909090909090909090"
+        },
+        {
+          "name": "hal_pit0",
+          "site": "0x3d1a3",
+          "before": "85ff0f845700000081ffad2e00000f874b000000",
+          "after": "e97d4e0000909090909090909090909090909090"
+        }
+      ],
+      "new_labels": {
+        "pit2_boundary_retry": "0x42000",
+        "hal_pit0_boundary_retry": "0x42025"
+      },
+      "actual_pe_tests": [
+        {
+          "base": "0x400000",
+          "owned": false,
+          "mode": 3,
+          "pattern": [
+            1,
+            0,
+            -1,
+            0
+          ],
+          "calls": 5,
+          "actual_pe_clock_entry": "0x43d000",
+          "abi_flags_counter": "pass",
+          "scenario": "biased_mode2"
+        },
+        {
+          "base": "0x400000",
+          "owned": false,
+          "mode": 2,
+          "pattern": [
+            -1,
+            1
+          ],
+          "calls": 5,
+          "actual_pe_clock_entry": "0x43d000",
+          "abi_flags_counter": "pass",
+          "scenario": "biased_mode2"
+        },
+        {
+          "base": "0x400000",
+          "owned": true,
+          "mode": 2,
+          "pattern": [
+            0,
+            1
+          ],
+          "calls": 5,
+          "actual_pe_clock_entry": "0x43d000",
+          "abi_flags_counter": "pass",
+          "scenario": "biased_mode2"
+        },
+        {
+          "base": "0x88000000",
+          "owned": false,
+          "mode": 3,
+          "pattern": [
+            1,
+            0,
+            -1,
+            0
+          ],
+          "calls": 5,
+          "actual_pe_clock_entry": "0x8803d000",
+          "abi_flags_counter": "pass",
+          "scenario": "biased_mode2"
+        },
+        {
+          "base": "0x88000000",
+          "owned": false,
+          "mode": 2,
+          "pattern": [
+            -1,
+            1
+          ],
+          "calls": 5,
+          "actual_pe_clock_entry": "0x8803d000",
+          "abi_flags_counter": "pass",
+          "scenario": "biased_mode2"
+        },
+        {
+          "base": "0x88000000",
+          "owned": true,
+          "mode": 2,
+          "pattern": [
+            0,
+            1
+          ],
+          "calls": 5,
+          "actual_pe_clock_entry": "0x8803d000",
+          "abi_flags_counter": "pass",
+          "scenario": "biased_mode2"
+        },
+        {
+          "base": "0x400000",
+          "owned": false,
+          "mode": 3,
+          "pattern": [
+            1,
+            0,
+            -1,
+            0
+          ],
+          "calls": 5,
+          "actual_pe_clock_entry": "0x43d000",
+          "abi_flags_counter": "pass",
+          "scenario": "pit2_first_peak"
+        },
+        {
+          "base": "0x400000",
+          "owned": false,
+          "mode": 2,
+          "pattern": [
+            -1,
+            1
+          ],
+          "calls": 5,
+          "actual_pe_clock_entry": "0x43d000",
+          "abi_flags_counter": "pass",
+          "scenario": "pit2_first_peak"
+        },
+        {
+          "base": "0x400000",
+          "owned": true,
+          "mode": 2,
+          "pattern": [
+            0,
+            1
+          ],
+          "calls": 5,
+          "actual_pe_clock_entry": "0x43d000",
+          "abi_flags_counter": "pass",
+          "scenario": "pit2_first_peak"
+        },
+        {
+          "base": "0x88000000",
+          "owned": false,
+          "mode": 3,
+          "pattern": [
+            1,
+            0,
+            -1,
+            0
+          ],
+          "calls": 5,
+          "actual_pe_clock_entry": "0x8803d000",
+          "abi_flags_counter": "pass",
+          "scenario": "pit2_first_peak"
+        },
+        {
+          "base": "0x88000000",
+          "owned": false,
+          "mode": 2,
+          "pattern": [
+            -1,
+            1
+          ],
+          "calls": 5,
+          "actual_pe_clock_entry": "0x8803d000",
+          "abi_flags_counter": "pass",
+          "scenario": "pit2_first_peak"
+        },
+        {
+          "base": "0x88000000",
+          "owned": true,
+          "mode": 2,
+          "pattern": [
+            0,
+            1
+          ],
+          "calls": 5,
+          "actual_pe_clock_entry": "0x8803d000",
+          "abi_flags_counter": "pass",
+          "scenario": "pit2_first_peak"
+        },
+        {
+          "base": "0x400000",
+          "owned": false,
+          "mode": 3,
+          "pattern": [
+            1,
+            0,
+            -1,
+            0
+          ],
+          "calls": 5,
+          "actual_pe_clock_entry": "0x43d000",
+          "abi_flags_counter": "pass",
+          "scenario": "pit0_first_boundary"
+        },
+        {
+          "base": "0x400000",
+          "owned": false,
+          "mode": 2,
+          "pattern": [
+            -1,
+            1
+          ],
+          "calls": 5,
+          "actual_pe_clock_entry": "0x43d000",
+          "abi_flags_counter": "pass",
+          "scenario": "pit0_first_boundary"
+        },
+        {
+          "base": "0x400000",
+          "owned": true,
+          "mode": 2,
+          "pattern": [
+            0,
+            1
+          ],
+          "calls": 5,
+          "actual_pe_clock_entry": "0x43d000",
+          "abi_flags_counter": "pass",
+          "scenario": "pit0_first_boundary"
+        },
+        {
+          "base": "0x88000000",
+          "owned": false,
+          "mode": 3,
+          "pattern": [
+            1,
+            0,
+            -1,
+            0
+          ],
+          "calls": 5,
+          "actual_pe_clock_entry": "0x8803d000",
+          "abi_flags_counter": "pass",
+          "scenario": "pit0_first_boundary"
+        },
+        {
+          "base": "0x88000000",
+          "owned": false,
+          "mode": 2,
+          "pattern": [
+            -1,
+            1
+          ],
+          "calls": 5,
+          "actual_pe_clock_entry": "0x8803d000",
+          "abi_flags_counter": "pass",
+          "scenario": "pit0_first_boundary"
+        },
+        {
+          "base": "0x88000000",
+          "owned": true,
+          "mode": 2,
+          "pattern": [
+            0,
+            1
+          ],
+          "calls": 5,
+          "actual_pe_clock_entry": "0x8803d000",
+          "abi_flags_counter": "pass",
+          "scenario": "pit0_first_boundary"
+        }
+      ],
+      "checksums": "ImageHlp, pefile and real BOOTMGR agree",
+      "runtime_boot_validated": false
+    },
+    {
+      "component": "winload",
+      "source": "$WORKSPACE/vista-486-plan-20261026\\ejecuciones\\20261128-I486-advanced-first\\winload.pit-r9.exe",
+      "source_sha256": "27bec6a70c1d53ec6abe2e0cf5db113933bd7c8e4f13f154e6313e3f0a92c773",
+      "destination": "$WORKSPACE/vista-486-plan-20261026\\ejecuciones\\20261128-I486-advanced-first\\winload.pit-r10.exe",
+      "sha256": "20a55137d10345b470c19054174414ac6a9499be719b76e487fefac17e6c77e0",
+      "embedded_sha256": "20a55137d10345b470c19054174414ac6a9499be719b76e487fefac17e6c77e0",
+      "bytes": 1044480,
+      "hooks": [
+        {
+          "name": "pit2",
+          "site": "0x1ae15a",
+          "before": "85db0f84a000000081fbf1ff00000f8794000000",
+          "after": "e9a12e0000909090909090909090909090909090"
+        },
+        {
+          "name": "hal_pit0",
+          "site": "0x1ae1a3",
+          "before": "85ff0f845700000081ffad2e00000f874b000000",
+          "after": "e97d2e0000909090909090909090909090909090"
+        }
+      ],
+      "new_labels": {
+        "pit2_boundary_retry": "0x1b1000",
+        "hal_pit0_boundary_retry": "0x1b1025"
+      },
+      "actual_pe_tests": [
+        {
+          "base": "0x400000",
+          "owned": false,
+          "mode": 3,
+          "pattern": [
+            1,
+            0,
+            -1,
+            0
+          ],
+          "calls": 5,
+          "actual_pe_clock_entry": "0x5ae000",
+          "abi_flags_counter": "pass",
+          "scenario": "biased_mode2"
+        },
+        {
+          "base": "0x400000",
+          "owned": false,
+          "mode": 2,
+          "pattern": [
+            -1,
+            1
+          ],
+          "calls": 5,
+          "actual_pe_clock_entry": "0x5ae000",
+          "abi_flags_counter": "pass",
+          "scenario": "biased_mode2"
+        },
+        {
+          "base": "0x400000",
+          "owned": true,
+          "mode": 2,
+          "pattern": [
+            0,
+            1
+          ],
+          "calls": 5,
+          "actual_pe_clock_entry": "0x5ae000",
+          "abi_flags_counter": "pass",
+          "scenario": "biased_mode2"
+        },
+        {
+          "base": "0x88000000",
+          "owned": false,
+          "mode": 3,
+          "pattern": [
+            1,
+            0,
+            -1,
+            0
+          ],
+          "calls": 5,
+          "actual_pe_clock_entry": "0x881ae000",
+          "abi_flags_counter": "pass",
+          "scenario": "biased_mode2"
+        },
+        {
+          "base": "0x88000000",
+          "owned": false,
+          "mode": 2,
+          "pattern": [
+            -1,
+            1
+          ],
+          "calls": 5,
+          "actual_pe_clock_entry": "0x881ae000",
+          "abi_flags_counter": "pass",
+          "scenario": "biased_mode2"
+        },
+        {
+          "base": "0x88000000",
+          "owned": true,
+          "mode": 2,
+          "pattern": [
+            0,
+            1
+          ],
+          "calls": 5,
+          "actual_pe_clock_entry": "0x881ae000",
+          "abi_flags_counter": "pass",
+          "scenario": "biased_mode2"
+        },
+        {
+          "base": "0x400000",
+          "owned": false,
+          "mode": 3,
+          "pattern": [
+            1,
+            0,
+            -1,
+            0
+          ],
+          "calls": 5,
+          "actual_pe_clock_entry": "0x5ae000",
+          "abi_flags_counter": "pass",
+          "scenario": "pit2_first_peak"
+        },
+        {
+          "base": "0x400000",
+          "owned": false,
+          "mode": 2,
+          "pattern": [
+            -1,
+            1
+          ],
+          "calls": 5,
+          "actual_pe_clock_entry": "0x5ae000",
+          "abi_flags_counter": "pass",
+          "scenario": "pit2_first_peak"
+        },
+        {
+          "base": "0x400000",
+          "owned": true,
+          "mode": 2,
+          "pattern": [
+            0,
+            1
+          ],
+          "calls": 5,
+          "actual_pe_clock_entry": "0x5ae000",
+          "abi_flags_counter": "pass",
+          "scenario": "pit2_first_peak"
+        },
+        {
+          "base": "0x88000000",
+          "owned": false,
+          "mode": 3,
+          "pattern": [
+            1,
+            0,
+            -1,
+            0
+          ],
+          "calls": 5,
+          "actual_pe_clock_entry": "0x881ae000",
+          "abi_flags_counter": "pass",
+          "scenario": "pit2_first_peak"
+        },
+        {
+          "base": "0x88000000",
+          "owned": false,
+          "mode": 2,
+          "pattern": [
+            -1,
+            1
+          ],
+          "calls": 5,
+          "actual_pe_clock_entry": "0x881ae000",
+          "abi_flags_counter": "pass",
+          "scenario": "pit2_first_peak"
+        },
+        {
+          "base": "0x88000000",
+          "owned": true,
+          "mode": 2,
+          "pattern": [
+            0,
+            1
+          ],
+          "calls": 5,
+          "actual_pe_clock_entry": "0x881ae000",
+          "abi_flags_counter": "pass",
+          "scenario": "pit2_first_peak"
+        },
+        {
+          "base": "0x400000",
+          "owned": false,
+          "mode": 3,
+          "pattern": [
+            1,
+            0,
+            -1,
+            0
+          ],
+          "calls": 5,
+          "actual_pe_clock_entry": "0x5ae000",
+          "abi_flags_counter": "pass",
+          "scenario": "pit0_first_boundary"
+        },
+        {
+          "base": "0x400000",
+          "owned": false,
+          "mode": 2,
+          "pattern": [
+            -1,
+            1
+          ],
+          "calls": 5,
+          "actual_pe_clock_entry": "0x5ae000",
+          "abi_flags_counter": "pass",
+          "scenario": "pit0_first_boundary"
+        },
+        {
+          "base": "0x400000",
+          "owned": true,
+          "mode": 2,
+          "pattern": [
+            0,
+            1
+          ],
+          "calls": 5,
+          "actual_pe_clock_entry": "0x5ae000",
+          "abi_flags_counter": "pass",
+          "scenario": "pit0_first_boundary"
+        },
+        {
+          "base": "0x88000000",
+          "owned": false,
+          "mode": 3,
+          "pattern": [
+            1,
+            0,
+            -1,
+            0
+          ],
+          "calls": 5,
+          "actual_pe_clock_entry": "0x881ae000",
+          "abi_flags_counter": "pass",
+          "scenario": "pit0_first_boundary"
+        },
+        {
+          "base": "0x88000000",
+          "owned": false,
+          "mode": 2,
+          "pattern": [
+            -1,
+            1
+          ],
+          "calls": 5,
+          "actual_pe_clock_entry": "0x881ae000",
+          "abi_flags_counter": "pass",
+          "scenario": "pit0_first_boundary"
+        },
+        {
+          "base": "0x88000000",
+          "owned": true,
+          "mode": 2,
+          "pattern": [
+            0,
+            1
+          ],
+          "calls": 5,
+          "actual_pe_clock_entry": "0x881ae000",
+          "abi_flags_counter": "pass",
+          "scenario": "pit0_first_boundary"
+        }
+      ],
+      "checksums": "ImageHlp, pefile and real BOOTMGR agree",
+      "runtime_boot_validated": false
+    },
+    {
+      "component": "bootmgr",
+      "source": "$WORKSPACE/vista-486-plan-20261026\\ejecuciones\\20261128-I486-advanced-first\\BOOTMGR.pit-r9",
+      "source_sha256": "8355b8b39fbf4bd58d914a450423813807a7a59a694f2147a9e89c3545854bbb",
+      "destination": "$WORKSPACE/vista-486-plan-20261026\\ejecuciones\\20261128-I486-advanced-first\\BOOTMGR.pit-r10",
+      "sha256": "336becd10b5eb8293cfe0673acb1670f69332ab4ce875c28fa3597609dc2efe4",
+      "embedded_sha256": "3506c5b6be63d606e9da70f15042a12a90874d2a26a0dc318aa3bc057a56a09d",
+      "bytes": 328075,
+      "hooks": [
+        {
+          "name": "pit2",
+          "site": "0x12815a",
+          "before": "85db0f84a000000081fbf1ff00000f8794000000",
+          "after": "e9a12e0000909090909090909090909090909090"
+        },
+        {
+          "name": "hal_pit0",
+          "site": "0x1281a3",
+          "before": "85ff0f845700000081ffad2e00000f874b000000",
+          "after": "e97d2e0000909090909090909090909090909090"
+        }
+      ],
+      "new_labels": {
+        "pit2_boundary_retry": "0x12b000",
+        "hal_pit0_boundary_retry": "0x12b025"
+      },
+      "actual_pe_tests": [
+        {
+          "base": "0x400000",
+          "owned": false,
+          "mode": 3,
+          "pattern": [
+            1,
+            0,
+            -1,
+            0
+          ],
+          "calls": 5,
+          "actual_pe_clock_entry": "0x528000",
+          "abi_flags_counter": "pass",
+          "scenario": "biased_mode2"
+        },
+        {
+          "base": "0x400000",
+          "owned": false,
+          "mode": 2,
+          "pattern": [
+            -1,
+            1
+          ],
+          "calls": 5,
+          "actual_pe_clock_entry": "0x528000",
+          "abi_flags_counter": "pass",
+          "scenario": "biased_mode2"
+        },
+        {
+          "base": "0x400000",
+          "owned": true,
+          "mode": 2,
+          "pattern": [
+            0,
+            1
+          ],
+          "calls": 5,
+          "actual_pe_clock_entry": "0x528000",
+          "abi_flags_counter": "pass",
+          "scenario": "biased_mode2"
+        },
+        {
+          "base": "0x88000000",
+          "owned": false,
+          "mode": 3,
+          "pattern": [
+            1,
+            0,
+            -1,
+            0
+          ],
+          "calls": 5,
+          "actual_pe_clock_entry": "0x88128000",
+          "abi_flags_counter": "pass",
+          "scenario": "biased_mode2"
+        },
+        {
+          "base": "0x88000000",
+          "owned": false,
+          "mode": 2,
+          "pattern": [
+            -1,
+            1
+          ],
+          "calls": 5,
+          "actual_pe_clock_entry": "0x88128000",
+          "abi_flags_counter": "pass",
+          "scenario": "biased_mode2"
+        },
+        {
+          "base": "0x88000000",
+          "owned": true,
+          "mode": 2,
+          "pattern": [
+            0,
+            1
+          ],
+          "calls": 5,
+          "actual_pe_clock_entry": "0x88128000",
+          "abi_flags_counter": "pass",
+          "scenario": "biased_mode2"
+        },
+        {
+          "base": "0x400000",
+          "owned": false,
+          "mode": 3,
+          "pattern": [
+            1,
+            0,
+            -1,
+            0
+          ],
+          "calls": 5,
+          "actual_pe_clock_entry": "0x528000",
+          "abi_flags_counter": "pass",
+          "scenario": "pit2_first_peak"
+        },
+        {
+          "base": "0x400000",
+          "owned": false,
+          "mode": 2,
+          "pattern": [
+            -1,
+            1
+          ],
+          "calls": 5,
+          "actual_pe_clock_entry": "0x528000",
+          "abi_flags_counter": "pass",
+          "scenario": "pit2_first_peak"
+        },
+        {
+          "base": "0x400000",
+          "owned": true,
+          "mode": 2,
+          "pattern": [
+            0,
+            1
+          ],
+          "calls": 5,
+          "actual_pe_clock_entry": "0x528000",
+          "abi_flags_counter": "pass",
+          "scenario": "pit2_first_peak"
+        },
+        {
+          "base": "0x88000000",
+          "owned": false,
+          "mode": 3,
+          "pattern": [
+            1,
+            0,
+            -1,
+            0
+          ],
+          "calls": 5,
+          "actual_pe_clock_entry": "0x88128000",
+          "abi_flags_counter": "pass",
+          "scenario": "pit2_first_peak"
+        },
+        {
+          "base": "0x88000000",
+          "owned": false,
+          "mode": 2,
+          "pattern": [
+            -1,
+            1
+          ],
+          "calls": 5,
+          "actual_pe_clock_entry": "0x88128000",
+          "abi_flags_counter": "pass",
+          "scenario": "pit2_first_peak"
+        },
+        {
+          "base": "0x88000000",
+          "owned": true,
+          "mode": 2,
+          "pattern": [
+            0,
+            1
+          ],
+          "calls": 5,
+          "actual_pe_clock_entry": "0x88128000",
+          "abi_flags_counter": "pass",
+          "scenario": "pit2_first_peak"
+        },
+        {
+          "base": "0x400000",
+          "owned": false,
+          "mode": 3,
+          "pattern": [
+            1,
+            0,
+            -1,
+            0
+          ],
+          "calls": 5,
+          "actual_pe_clock_entry": "0x528000",
+          "abi_flags_counter": "pass",
+          "scenario": "pit0_first_boundary"
+        },
+        {
+          "base": "0x400000",
+          "owned": false,
+          "mode": 2,
+          "pattern": [
+            -1,
+            1
+          ],
+          "calls": 5,
+          "actual_pe_clock_entry": "0x528000",
+          "abi_flags_counter": "pass",
+          "scenario": "pit0_first_boundary"
+        },
+        {
+          "base": "0x400000",
+          "owned": true,
+          "mode": 2,
+          "pattern": [
+            0,
+            1
+          ],
+          "calls": 5,
+          "actual_pe_clock_entry": "0x528000",
+          "abi_flags_counter": "pass",
+          "scenario": "pit0_first_boundary"
+        },
+        {
+          "base": "0x88000000",
+          "owned": false,
+          "mode": 3,
+          "pattern": [
+            1,
+            0,
+            -1,
+            0
+          ],
+          "calls": 5,
+          "actual_pe_clock_entry": "0x88128000",
+          "abi_flags_counter": "pass",
+          "scenario": "pit0_first_boundary"
+        },
+        {
+          "base": "0x88000000",
+          "owned": false,
+          "mode": 2,
+          "pattern": [
+            -1,
+            1
+          ],
+          "calls": 5,
+          "actual_pe_clock_entry": "0x88128000",
+          "abi_flags_counter": "pass",
+          "scenario": "pit0_first_boundary"
+        },
+        {
+          "base": "0x88000000",
+          "owned": true,
+          "mode": 2,
+          "pattern": [
+            0,
+            1
+          ],
+          "calls": 5,
+          "actual_pe_clock_entry": "0x88128000",
+          "abi_flags_counter": "pass",
+          "scenario": "pit0_first_boundary"
+        }
+      ],
+      "checksums": "ImageHlp, pefile and real BOOTMGR agree",
+      "runtime_boot_validated": false
+    }
+  ],
+  "actual_pe_calls": 270,
+  "isolated_tests": "pit-boundary-r10-tests.json",
+  "kernel_and_ntdll_unchanged": true,
+  "scope": "Bounded re-read of PIT2 and HAL-owned PIT0 mode-2 zero or reload+1 samples. Preserve all prior phase/period checks, mode-3 guard, watchdog and budgets.",
+  "runtime_boot_validated": false
+}

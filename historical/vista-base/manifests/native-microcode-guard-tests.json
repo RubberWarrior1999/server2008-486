@@ -1,0 +1,1065 @@
+{
+  "status": "pass",
+  "candidate_sha256": "3582d41cbf971bdca70deed4ee00d8cfbcc56fa034bf6013560869d8cdfb62ee",
+  "cases": [
+    {
+      "base": "0x22200000",
+      "signature": "0x431",
+      "vendor": "GenuineIntel",
+      "outcomes": [
+        {
+          "patched": false,
+          "result": "0x431",
+          "queries": [
+            0,
+            1
+          ]
+        },
+        {
+          "patched": true,
+          "result": "0x0",
+          "queries": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "base": "0x22200000",
+      "signature": "0x431",
+      "vendor": "AuthenticAMD",
+      "outcomes": [
+        {
+          "patched": false,
+          "result": "0x0",
+          "queries": [
+            0
+          ]
+        },
+        {
+          "patched": true,
+          "result": "0x0",
+          "queries": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "base": "0x22200000",
+      "signature": "0x513",
+      "vendor": "GenuineIntel",
+      "outcomes": [
+        {
+          "patched": false,
+          "result": "0x513",
+          "queries": [
+            0,
+            1
+          ]
+        },
+        {
+          "patched": true,
+          "result": "0x0",
+          "queries": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "base": "0x22200000",
+      "signature": "0x513",
+      "vendor": "AuthenticAMD",
+      "outcomes": [
+        {
+          "patched": false,
+          "result": "0x0",
+          "queries": [
+            0
+          ]
+        },
+        {
+          "patched": true,
+          "result": "0x0",
+          "queries": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "base": "0x22200000",
+      "signature": "0x526",
+      "vendor": "GenuineIntel",
+      "outcomes": [
+        {
+          "patched": false,
+          "result": "0x526",
+          "queries": [
+            0,
+            1
+          ]
+        },
+        {
+          "patched": true,
+          "result": "0x0",
+          "queries": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "base": "0x22200000",
+      "signature": "0x526",
+      "vendor": "AuthenticAMD",
+      "outcomes": [
+        {
+          "patched": false,
+          "result": "0x0",
+          "queries": [
+            0
+          ]
+        },
+        {
+          "patched": true,
+          "result": "0x0",
+          "queries": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "base": "0x22200000",
+      "signature": "0x1530",
+      "vendor": "GenuineIntel",
+      "outcomes": [
+        {
+          "patched": false,
+          "result": "0x1530",
+          "queries": [
+            0,
+            1
+          ]
+        },
+        {
+          "patched": true,
+          "result": "0x0",
+          "queries": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "base": "0x22200000",
+      "signature": "0x1530",
+      "vendor": "AuthenticAMD",
+      "outcomes": [
+        {
+          "patched": false,
+          "result": "0x0",
+          "queries": [
+            0
+          ]
+        },
+        {
+          "patched": true,
+          "result": "0x0",
+          "queries": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "base": "0x22200000",
+      "signature": "0x1531",
+      "vendor": "GenuineIntel",
+      "outcomes": [
+        {
+          "patched": false,
+          "result": "0x1531",
+          "queries": [
+            0,
+            1
+          ]
+        },
+        {
+          "patched": true,
+          "result": "0x0",
+          "queries": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "base": "0x22200000",
+      "signature": "0x1531",
+      "vendor": "AuthenticAMD",
+      "outcomes": [
+        {
+          "patched": false,
+          "result": "0x0",
+          "queries": [
+            0
+          ]
+        },
+        {
+          "patched": true,
+          "result": "0x0",
+          "queries": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "base": "0x22200000",
+      "signature": "0x1532",
+      "vendor": "GenuineIntel",
+      "outcomes": [
+        {
+          "patched": false,
+          "result": "0x1532",
+          "queries": [
+            0,
+            1
+          ]
+        },
+        {
+          "patched": true,
+          "result": "0x0",
+          "queries": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "base": "0x22200000",
+      "signature": "0x1532",
+      "vendor": "AuthenticAMD",
+      "outcomes": [
+        {
+          "patched": false,
+          "result": "0x0",
+          "queries": [
+            0
+          ]
+        },
+        {
+          "patched": true,
+          "result": "0x0",
+          "queries": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "base": "0x22200000",
+      "signature": "0x153f",
+      "vendor": "GenuineIntel",
+      "outcomes": [
+        {
+          "patched": false,
+          "result": "0x153f",
+          "queries": [
+            0,
+            1
+          ]
+        },
+        {
+          "patched": true,
+          "result": "0x0",
+          "queries": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "base": "0x22200000",
+      "signature": "0x153f",
+      "vendor": "AuthenticAMD",
+      "outcomes": [
+        {
+          "patched": false,
+          "result": "0x0",
+          "queries": [
+            0
+          ]
+        },
+        {
+          "patched": true,
+          "result": "0x0",
+          "queries": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "base": "0x22200000",
+      "signature": "0x543",
+      "vendor": "GenuineIntel",
+      "outcomes": [
+        {
+          "patched": false,
+          "result": "0x543",
+          "queries": [
+            0,
+            1
+          ]
+        },
+        {
+          "patched": true,
+          "result": "0x0",
+          "queries": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "base": "0x22200000",
+      "signature": "0x543",
+      "vendor": "AuthenticAMD",
+      "outcomes": [
+        {
+          "patched": false,
+          "result": "0x0",
+          "queries": [
+            0
+          ]
+        },
+        {
+          "patched": true,
+          "result": "0x0",
+          "queries": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "base": "0x22200000",
+      "signature": "0x631",
+      "vendor": "GenuineIntel",
+      "outcomes": [
+        {
+          "patched": false,
+          "result": "0x631",
+          "queries": [
+            0,
+            1
+          ]
+        },
+        {
+          "patched": true,
+          "result": "0x631",
+          "queries": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "base": "0x22200000",
+      "signature": "0x631",
+      "vendor": "AuthenticAMD",
+      "outcomes": [
+        {
+          "patched": false,
+          "result": "0x0",
+          "queries": [
+            0
+          ]
+        },
+        {
+          "patched": true,
+          "result": "0x0",
+          "queries": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "base": "0x22200000",
+      "signature": "0x6f6",
+      "vendor": "GenuineIntel",
+      "outcomes": [
+        {
+          "patched": false,
+          "result": "0x6f6",
+          "queries": [
+            0,
+            1
+          ]
+        },
+        {
+          "patched": true,
+          "result": "0x6f6",
+          "queries": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "base": "0x22200000",
+      "signature": "0x6f6",
+      "vendor": "AuthenticAMD",
+      "outcomes": [
+        {
+          "patched": false,
+          "result": "0x0",
+          "queries": [
+            0
+          ]
+        },
+        {
+          "patched": true,
+          "result": "0x0",
+          "queries": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "base": "0x22200000",
+      "signature": "0xf31",
+      "vendor": "GenuineIntel",
+      "outcomes": [
+        {
+          "patched": false,
+          "result": "0xf31",
+          "queries": [
+            0,
+            1
+          ]
+        },
+        {
+          "patched": true,
+          "result": "0xf31",
+          "queries": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "base": "0x22200000",
+      "signature": "0xf31",
+      "vendor": "AuthenticAMD",
+      "outcomes": [
+        {
+          "patched": false,
+          "result": "0x0",
+          "queries": [
+            0
+          ]
+        },
+        {
+          "patched": true,
+          "result": "0x0",
+          "queries": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "base": "0x22200000",
+      "signature": "0x20f00",
+      "vendor": "GenuineIntel",
+      "outcomes": [
+        {
+          "patched": false,
+          "result": "0x20f00",
+          "queries": [
+            0,
+            1
+          ]
+        },
+        {
+          "patched": true,
+          "result": "0x20f00",
+          "queries": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "base": "0x22200000",
+      "signature": "0x20f00",
+      "vendor": "AuthenticAMD",
+      "outcomes": [
+        {
+          "patched": false,
+          "result": "0x0",
+          "queries": [
+            0
+          ]
+        },
+        {
+          "patched": true,
+          "result": "0x0",
+          "queries": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "base": "0x88a0a000",
+      "signature": "0x431",
+      "vendor": "GenuineIntel",
+      "outcomes": [
+        {
+          "patched": false,
+          "result": "0x431",
+          "queries": [
+            0,
+            1
+          ]
+        },
+        {
+          "patched": true,
+          "result": "0x0",
+          "queries": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "base": "0x88a0a000",
+      "signature": "0x431",
+      "vendor": "AuthenticAMD",
+      "outcomes": [
+        {
+          "patched": false,
+          "result": "0x0",
+          "queries": [
+            0
+          ]
+        },
+        {
+          "patched": true,
+          "result": "0x0",
+          "queries": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "base": "0x88a0a000",
+      "signature": "0x513",
+      "vendor": "GenuineIntel",
+      "outcomes": [
+        {
+          "patched": false,
+          "result": "0x513",
+          "queries": [
+            0,
+            1
+          ]
+        },
+        {
+          "patched": true,
+          "result": "0x0",
+          "queries": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "base": "0x88a0a000",
+      "signature": "0x513",
+      "vendor": "AuthenticAMD",
+      "outcomes": [
+        {
+          "patched": false,
+          "result": "0x0",
+          "queries": [
+            0
+          ]
+        },
+        {
+          "patched": true,
+          "result": "0x0",
+          "queries": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "base": "0x88a0a000",
+      "signature": "0x526",
+      "vendor": "GenuineIntel",
+      "outcomes": [
+        {
+          "patched": false,
+          "result": "0x526",
+          "queries": [
+            0,
+            1
+          ]
+        },
+        {
+          "patched": true,
+          "result": "0x0",
+          "queries": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "base": "0x88a0a000",
+      "signature": "0x526",
+      "vendor": "AuthenticAMD",
+      "outcomes": [
+        {
+          "patched": false,
+          "result": "0x0",
+          "queries": [
+            0
+          ]
+        },
+        {
+          "patched": true,
+          "result": "0x0",
+          "queries": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "base": "0x88a0a000",
+      "signature": "0x1530",
+      "vendor": "GenuineIntel",
+      "outcomes": [
+        {
+          "patched": false,
+          "result": "0x1530",
+          "queries": [
+            0,
+            1
+          ]
+        },
+        {
+          "patched": true,
+          "result": "0x0",
+          "queries": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "base": "0x88a0a000",
+      "signature": "0x1530",
+      "vendor": "AuthenticAMD",
+      "outcomes": [
+        {
+          "patched": false,
+          "result": "0x0",
+          "queries": [
+            0
+          ]
+        },
+        {
+          "patched": true,
+          "result": "0x0",
+          "queries": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "base": "0x88a0a000",
+      "signature": "0x1531",
+      "vendor": "GenuineIntel",
+      "outcomes": [
+        {
+          "patched": false,
+          "result": "0x1531",
+          "queries": [
+            0,
+            1
+          ]
+        },
+        {
+          "patched": true,
+          "result": "0x0",
+          "queries": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "base": "0x88a0a000",
+      "signature": "0x1531",
+      "vendor": "AuthenticAMD",
+      "outcomes": [
+        {
+          "patched": false,
+          "result": "0x0",
+          "queries": [
+            0
+          ]
+        },
+        {
+          "patched": true,
+          "result": "0x0",
+          "queries": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "base": "0x88a0a000",
+      "signature": "0x1532",
+      "vendor": "GenuineIntel",
+      "outcomes": [
+        {
+          "patched": false,
+          "result": "0x1532",
+          "queries": [
+            0,
+            1
+          ]
+        },
+        {
+          "patched": true,
+          "result": "0x0",
+          "queries": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "base": "0x88a0a000",
+      "signature": "0x1532",
+      "vendor": "AuthenticAMD",
+      "outcomes": [
+        {
+          "patched": false,
+          "result": "0x0",
+          "queries": [
+            0
+          ]
+        },
+        {
+          "patched": true,
+          "result": "0x0",
+          "queries": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "base": "0x88a0a000",
+      "signature": "0x153f",
+      "vendor": "GenuineIntel",
+      "outcomes": [
+        {
+          "patched": false,
+          "result": "0x153f",
+          "queries": [
+            0,
+            1
+          ]
+        },
+        {
+          "patched": true,
+          "result": "0x0",
+          "queries": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "base": "0x88a0a000",
+      "signature": "0x153f",
+      "vendor": "AuthenticAMD",
+      "outcomes": [
+        {
+          "patched": false,
+          "result": "0x0",
+          "queries": [
+            0
+          ]
+        },
+        {
+          "patched": true,
+          "result": "0x0",
+          "queries": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "base": "0x88a0a000",
+      "signature": "0x543",
+      "vendor": "GenuineIntel",
+      "outcomes": [
+        {
+          "patched": false,
+          "result": "0x543",
+          "queries": [
+            0,
+            1
+          ]
+        },
+        {
+          "patched": true,
+          "result": "0x0",
+          "queries": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "base": "0x88a0a000",
+      "signature": "0x543",
+      "vendor": "AuthenticAMD",
+      "outcomes": [
+        {
+          "patched": false,
+          "result": "0x0",
+          "queries": [
+            0
+          ]
+        },
+        {
+          "patched": true,
+          "result": "0x0",
+          "queries": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "base": "0x88a0a000",
+      "signature": "0x631",
+      "vendor": "GenuineIntel",
+      "outcomes": [
+        {
+          "patched": false,
+          "result": "0x631",
+          "queries": [
+            0,
+            1
+          ]
+        },
+        {
+          "patched": true,
+          "result": "0x631",
+          "queries": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "base": "0x88a0a000",
+      "signature": "0x631",
+      "vendor": "AuthenticAMD",
+      "outcomes": [
+        {
+          "patched": false,
+          "result": "0x0",
+          "queries": [
+            0
+          ]
+        },
+        {
+          "patched": true,
+          "result": "0x0",
+          "queries": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "base": "0x88a0a000",
+      "signature": "0x6f6",
+      "vendor": "GenuineIntel",
+      "outcomes": [
+        {
+          "patched": false,
+          "result": "0x6f6",
+          "queries": [
+            0,
+            1
+          ]
+        },
+        {
+          "patched": true,
+          "result": "0x6f6",
+          "queries": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "base": "0x88a0a000",
+      "signature": "0x6f6",
+      "vendor": "AuthenticAMD",
+      "outcomes": [
+        {
+          "patched": false,
+          "result": "0x0",
+          "queries": [
+            0
+          ]
+        },
+        {
+          "patched": true,
+          "result": "0x0",
+          "queries": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "base": "0x88a0a000",
+      "signature": "0xf31",
+      "vendor": "GenuineIntel",
+      "outcomes": [
+        {
+          "patched": false,
+          "result": "0xf31",
+          "queries": [
+            0,
+            1
+          ]
+        },
+        {
+          "patched": true,
+          "result": "0xf31",
+          "queries": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "base": "0x88a0a000",
+      "signature": "0xf31",
+      "vendor": "AuthenticAMD",
+      "outcomes": [
+        {
+          "patched": false,
+          "result": "0x0",
+          "queries": [
+            0
+          ]
+        },
+        {
+          "patched": true,
+          "result": "0x0",
+          "queries": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "base": "0x88a0a000",
+      "signature": "0x20f00",
+      "vendor": "GenuineIntel",
+      "outcomes": [
+        {
+          "patched": false,
+          "result": "0x20f00",
+          "queries": [
+            0,
+            1
+          ]
+        },
+        {
+          "patched": true,
+          "result": "0x20f00",
+          "queries": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "base": "0x88a0a000",
+      "signature": "0x20f00",
+      "vendor": "AuthenticAMD",
+      "outcomes": [
+        {
+          "patched": false,
+          "result": "0x0",
+          "queries": [
+            0
+          ]
+        },
+        {
+          "patched": true,
+          "result": "0x0",
+          "queries": [
+            0
+          ]
+        }
+      ]
+    }
+  ],
+  "actual_detector_executed": true,
+  "native_P6_plus_signature_preserved": true,
+  "native_unsupported_CPU_path_selected_for_P5": true
+}

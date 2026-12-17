@@ -1,0 +1,415 @@
+{
+  "components": {
+    "ntoskrnl.exe": {
+      "source": "$WORKSPACE/vista-486-plan-20261026\\ejecuciones\\20261128-I486-advanced-first\\nt486krn.direct-cx8-r6.exe",
+      "source_sha256": "2ba028c4d69765ef49943cf1515657365301e27c21f1e540742a4e481439bbb7",
+      "path": "$WORKSPACE/vista-486-r13\\bin\\nt486krn.exe",
+      "sha256": "40293e8a65f414a42ae3c38d72ceac1e02aea7c8db28fe2eddb7b29fe8458f45",
+      "bytes": 3649024,
+      "global_ud": {
+        "code_rva": 3973120,
+        "hook_rva": 365950,
+        "hook_original": "8b5d608b7d68",
+        "hook_detour": "e97d0a370090",
+        "native_exit_rva": 361320,
+        "labels": {
+          "wrapper": 3973120,
+          "fallback": 3973139,
+          "worker": 3973150,
+          "operand_esi": 3973527,
+          "operand_edi": 3973542,
+          "admit": 3973552,
+          "user_alignment_admitted": 3973589,
+          "allocate": 3973635,
+          "commit": 3973740,
+          "exception": 3973800,
+          "cleanup": 3973803,
+          "unlock": 3973842,
+          "free": 3973860,
+          "done": 3973868,
+          "kernel": 3973891,
+          "kernel_ebp": 3974048,
+          "kernel_esi": 3974063,
+          "kernel_edi": 3974078,
+          "kernel_pointer": 3974093,
+          "kernel_slow": 3974244,
+          "filter": 3974277,
+          "atomic": 3974283,
+          "cpu_cpuid": 3974341,
+          "cpu_leaf0": 3974375,
+          "cpu_leaf1": 3974385,
+          "cpu_store": 3974395,
+          "cpu_rdtsc": 3974412,
+          "cpu_done": 3974426,
+          "user_nolock": 3974442,
+          "nolock_esi": 3974517,
+          "nolock_edi": 3974532,
+          "kernel_nolock": 3974547,
+          "kernel_nolock_esi": 3974636,
+          "kernel_nolock_edi": 3974651
+        },
+        "symbols": {
+          "KiTrap06": 364720,
+          "KiExceptionExit": 361320,
+          "KeNumberProcessors": 1230817,
+          "_except_handler3": 425632,
+          "ProbeForRead": 1858445,
+          "IoAllocateMdl": 499413,
+          "MmProbeAndLockPages": 489748,
+          "MmMapLockedPagesSpecifyCache": 507256,
+          "MmUnmapLockedPages": 508249,
+          "MmUnlockPages": 495100,
+          "IoFreeMdl": 499698,
+          "MmUserProbeAddress": 1230556,
+          "RtlUnwind": 549747,
+          "MmIsAddressValid": 20941
+        },
+        "trap_offsets": {
+          "Eax": 68,
+          "Edx": 60,
+          "Ecx": 64,
+          "Ebx": 92,
+          "Edi": 84,
+          "Esi": 88,
+          "Ebp": 96,
+          "Eip": 104,
+          "SegCs": 108,
+          "EFlags": 112,
+          "HardwareSegSs": 120,
+          "SegDs": 56
+        },
+        "kernel_sha256": "45c9cb0604b9da7ba15e8824ff4b446064ab40ffa8412679a49ec16eaf36f7fc",
+        "bridge_sha256": "1a2166451974773e1b92da34bf446ef5805707acd71d71a717ed334980626d3a",
+        "native_entry_rva": 364720,
+        "fallback_rva": 365956,
+        "kernel_sites": {
+          "0x1e261": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0x29525": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0x2d081": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0x39969": {
+            "bytes": "f00fc70e",
+            "operand": "esi",
+            "length": 4
+          },
+          "0x4916e": {
+            "bytes": "f00fc74d00",
+            "operand": "ebp",
+            "length": 5
+          },
+          "0x4918a": {
+            "bytes": "f00fc74d00",
+            "operand": "ebp",
+            "length": 5
+          },
+          "0x5b505": {
+            "bytes": "f00fc74d00",
+            "operand": "ebp",
+            "length": 5
+          },
+          "0x5b547": {
+            "bytes": "f00fc74d00",
+            "operand": "ebp",
+            "length": 5
+          },
+          "0x5b579": {
+            "bytes": "f00fc74d00",
+            "operand": "ebp",
+            "length": 5
+          },
+          "0x5b59d": {
+            "bytes": "f00fc74d00",
+            "operand": "ebp",
+            "length": 5
+          },
+          "0x5b5ca": {
+            "bytes": "f00fc74d00",
+            "operand": "ebp",
+            "length": 5
+          },
+          "0x5b5ea": {
+            "bytes": "f00fc74d00",
+            "operand": "ebp",
+            "length": 5
+          },
+          "0x6f054": {
+            "bytes": "f00fc70e",
+            "operand": "esi",
+            "length": 4
+          },
+          "0x73f25": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0x78873": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0x7907e": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0x79b07": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0x7bb44": {
+            "bytes": "f00fc70e",
+            "operand": "esi",
+            "length": 4
+          },
+          "0x7bbd0": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0x7c45e": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0x8ccd7": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0x8cd03": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0x8f29e": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0x8f2c9": {
+            "bytes": "f00fc70e",
+            "operand": "esi",
+            "length": 4
+          },
+          "0x8f2e9": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0x8f332": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0xaa719": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0xc181f": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0xd1f81": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0xd21e5": {
+            "bytes": "f00fc70e",
+            "operand": "esi",
+            "length": 4
+          },
+          "0xd25a6": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0x18c14f": {
+            "bytes": "f00fc70e",
+            "operand": "esi",
+            "length": 4
+          },
+          "0x18cdcd": {
+            "bytes": "f00fc70e",
+            "operand": "esi",
+            "length": 4
+          },
+          "0x190326": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0x193d2b": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0x193e73": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0x193e97": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0x1a14b6": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0x1a9336": {
+            "bytes": "f00fc70e",
+            "operand": "esi",
+            "length": 4
+          },
+          "0x1b0a60": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0x1b0aeb": {
+            "bytes": "f00fc70e",
+            "operand": "esi",
+            "length": 4
+          },
+          "0x1b0b4c": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0x1b0c10": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0x1b0c3f": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0x1c5c79": {
+            "bytes": "f00fc70e",
+            "operand": "esi",
+            "length": 4
+          },
+          "0x1c5cd8": {
+            "bytes": "f00fc70e",
+            "operand": "esi",
+            "length": 4
+          },
+          "0x1c5d0a": {
+            "bytes": "f00fc70e",
+            "operand": "esi",
+            "length": 4
+          },
+          "0x1c5dac": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0x1c5dfb": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0x1f68e0": {
+            "bytes": "f00fc70e",
+            "operand": "esi",
+            "length": 4
+          },
+          "0x20315b": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0x203618": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0x20381f": {
+            "bytes": "f00fc70e",
+            "operand": "esi",
+            "length": 4
+          },
+          "0x207aee": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          },
+          "0x34f54d": {
+            "bytes": "f00fc70f",
+            "operand": "edi",
+            "length": 4
+          }
+        },
+        "user_alignment": 4,
+        "four_byte_misalignment_requires_ac_clear": true,
+        "kernel_site_policy": "validated opcode, UP and ordinary-memory admission; not a fixed-image whitelist",
+        "cpu_emulation": [
+          "CPUID: max leaf 1, family 4, FPU only, unknown vendor",
+          "RDTSC: defined synthetic-cycle helper"
+        ],
+        "cpu_emulation_does_not_claim_msr_or_simd_support": true,
+        "cycle_helper_rva": 3956736,
+        "admitted_cx8_encodings": [
+          "f00fc70e",
+          "f00fc70f",
+          "f00fc74d00",
+          "0fc70e",
+          "0fc70f",
+          "0fc74d00"
+        ],
+        "native_memory_manager_execution_validated": false
+      },
+      "55_direct_kernel_sites_preserved": true,
+      "copied_interrupt_template_preserved": true,
+      "Vista_PIT_helpers_preserved": true,
+      "clock_helper_rva": 3956736,
+      "user_alignment": 4,
+      "user_misaligned8_requires_AC_clear": true,
+      "kernel_same_page_alignment": 4,
+      "boot_validated": false,
+      "CAS4_parent_sha256": "5fa46bbed35f498966c1d4b70782f38a43d7b5e53dda3a0f067a37664b1d62ad",
+      "ci_policy": {
+        "site_rva": 1268150,
+        "trampoline_rva": 3977216,
+        "ci_enabled_rva": 1062588,
+        "labels": {
+          "ci_policy": 3977216,
+          "marker_found": 3977296,
+          "restore_registers": 3977301,
+          "original": 3977330,
+          "marker": 3977341,
+          "marker_slash": 3977358
+        },
+        "marker": "VISTA_486_CI_OFF",
+        "native_token_parser_rva": 1268178,
+        "load_options_offset": 68,
+        "native_context_offset": 16,
+        "enforcement_mask": 6,
+        "before": "8bc883c010",
+        "after": "e945562900",
+        "scope": "Guest only. Explicit marker clears enforcement bits; g_CiEnabled cleared only if enforcement bits are zero. Native CiInitialize/context path retained.",
+        "no_forged_status_success": true,
+        "host_security_settings_modified": false
+      }
+    }
+  }
+}

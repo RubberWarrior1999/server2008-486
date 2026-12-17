@@ -1,0 +1,20 @@
+{
+  "status": "pass",
+  "image_sha256": "c786cd54b0bd0ee9c1902f8441494cacd85d52b816497593b0996677d7b24e0f",
+  "oracle": "Python exact integer multiplication",
+  "scope": "Unsigned 128x128-bit products using MUL, ADD and ADC; this does not validate all PIDGENX operations or its completion",
+  "results": [
+    {
+      "engine": "interpreter",
+      "products": 16384,
+      "status": "pass",
+      "executable_sha256": "c0c07afc0a175bf6b192113b46d22e978c65362ececd9d3563ee83fe1d173af8"
+    },
+    {
+      "engine": "legacy-fixed",
+      "products": 16384,
+      "status": "pass",
+      "executable_sha256": "0d2b78eca5bde637655d8b326f1a176d3d8590023c68f08dc30c7f9b2bcd68df"
+    }
+  ]
+}

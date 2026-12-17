@@ -1,0 +1,23 @@
+{
+  "canonical_document": "README.md",
+  "old_r12_archive_modified": false,
+  "older_narrative_documents_copied_into_public_package": false,
+  "merged_topics": [
+    "r1-r12 faults and fixes",
+    "ISA/CX8/PIT and signature policy",
+    "r13 no-CPUID GRUB recovery",
+    "rejected ACPI HDD",
+    "CI 0x7E and APC 0x1",
+    "driver PE extents",
+    "WinSAT MMX",
+    "OOBE and desktop",
+    "Explorer transient error",
+    "r14 CPUID/native selector",
+    "P24T microcode 0x78",
+    "portable ISO reproduction"
+  ],
+  "previous_document_sha256": {
+    "r12": "ef36183fab7489b6e825b956454f04fad29421c820706f2b25698e8b1ef0008f",
+    "r13": "cff34f0a81357c395da8d86ba61c145d8761f5a457e65d291e809293c9cbe13a"
+  }
+}

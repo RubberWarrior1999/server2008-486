@@ -1,0 +1,85 @@
+{
+  "revision": "r2",
+  "source_sha256": "9fa2bc8eeb4e8d0d594ba6a199709db2cc79da37cdec549b047516999ff15bed",
+  "full_installation_validated": false,
+  "images": [
+    {
+      "profile": "486",
+      "wim": "boot",
+      "index": 1,
+      "file_resources": 3186,
+      "all_resource_hashes_verified": true
+    },
+    {
+      "profile": "486",
+      "wim": "boot",
+      "index": 2,
+      "file_resources": 3941,
+      "all_resource_hashes_verified": true
+    },
+    {
+      "profile": "486",
+      "wim": "install",
+      "index": 1,
+      "file_resources": 41607,
+      "all_resource_hashes_verified": true
+    },
+    {
+      "profile": "native",
+      "wim": "boot",
+      "index": 1,
+      "file_resources": 3185,
+      "all_resource_hashes_verified": true
+    },
+    {
+      "profile": "native",
+      "wim": "boot",
+      "index": 2,
+      "file_resources": 3940,
+      "all_resource_hashes_verified": true
+    },
+    {
+      "profile": "native",
+      "wim": "install",
+      "index": 1,
+      "file_resources": 41606,
+      "all_resource_hashes_verified": true
+    }
+  ],
+  "status": "pass",
+  "all_patches_reconstructed_and_verified": true,
+  "wims": [
+    {
+      "profile": "486",
+      "kind": "boot",
+      "bytes": 131922086,
+      "sha256": "59c23f38491998efb4ceb813d5e8c77db4dc4ad0ba8e3a18ce32177d3705bef6"
+    },
+    {
+      "profile": "486",
+      "kind": "install",
+      "bytes": 1497115739,
+      "sha256": "e299ea88e84706b27d68ce79802598fd991b6faf2bbbec828b1e21adadbedc2a"
+    },
+    {
+      "profile": "native",
+      "kind": "boot",
+      "bytes": 130097629,
+      "sha256": "4cbde7d5231d586063b02551f6446a8e78b67e4e4629624f87d47e3b55befabb"
+    },
+    {
+      "profile": "native",
+      "kind": "install",
+      "bytes": 1495284765,
+      "sha256": "6750fc1ee38cf4707821f2ede388027cbed34bd4e4a70f5475f88bf991adf56d"
+    }
+  ],
+  "iso": "C:\\Users\\user\\Downloads\\server2008-486\\recovery-validation\\Server2008-r2-reconstruida.iso",
+  "iso_sha256": "f149d4c0715f340d854afee2811e96e2e463a6d163d13561f0ceb165cebf1c1b",
+  "iso_bytes": 3475220480,
+  "payloads_read_back": 795,
+  "iso9660_joliet_aliases_verified": 795,
+  "boot_catalog_valid": true,
+  "historical_byte_identical_iso_expected": false,
+  "new_boot_test_performed": false
+}

@@ -1,0 +1,19 @@
+{
+  "utc": "2026-12-01T20:54:48.946985+00:00",
+  "pid": 28136,
+  "engine": "legacy-fixed",
+  "read_only": true,
+  "status": "pass",
+  "observations": [
+    {
+      "RAM_base": "0x1cbc97f0000",
+      "status_code": 1,
+      "completed_products": 16384,
+      "failed_case": 0,
+      "failed_word_offset": 0,
+      "actual": "0x0",
+      "expected": "0x0"
+    }
+  ],
+  "suite": "arithmetic"
+}

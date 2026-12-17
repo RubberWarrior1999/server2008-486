@@ -1,0 +1,1 @@
+{"utc": "2026-12-01T18:16:48.142925+00:00", "pid": 9036, "read_only": true, "count": 0, "hold_reason": 0, "records": [], "snapshot_atomic": false, "all_loaded_diagnostic_hooks_verified": true, "capture_source": "Frozen KiDispatchException entry arguments; no guest logging buffer", "original_kernel_layout_preserved": true}

@@ -1,0 +1,14 @@
+{
+  "status": "candidate_requires_runtime_validation",
+  "source": "C:\\Users\\user\\Downloads\\server2008-486\\dynarec-investigation\\engine-comparison\\86Box-6.0\\src\\cpu\\x86_ops_atomic.h",
+  "original_sha256": "bcb07f5e5f8ca1e099c6c1abe7c559b8527e23547f759d076ec1440cf5f6a3f7",
+  "patched_sha256": "8a175fd159fb9f1e752bbdbbfa39708ea18a4816c54e558874c36151322414d9",
+  "changed_source_bytes": 4,
+  "functions": [
+    "opCMPXCHG8B_a16",
+    "opCMPXCHG8B_a32"
+  ],
+  "change": "Return 1 instead of 0 on read/write abort so the generated instruction-call dispatcher exits the block",
+  "normal_success_and_compare_failure_paths_unchanged": true,
+  "evidence": "Standalone probe: legacy EAX=DEADBEEF and EIP=7D4F on #PF; interpreter EAX=11223344 and EIP=7D46 at CMPXCHG8B"
+}

@@ -1,0 +1,91 @@
+{
+  "status": "pass",
+  "candidate_sha256": "3d923aa3928cdf7baff0263c6a9920ec11bc2670ca070d28a842850c10cd737f",
+  "cases": 12,
+  "results": [
+    {
+      "load_base": "0x82000000",
+      "status": "0xc0000005",
+      "mode": 1,
+      "owner": "lsass.exe",
+      "held": true
+    },
+    {
+      "load_base": "0x82000000",
+      "status": "0xc0000374",
+      "mode": 1,
+      "owner": "lsass.exe",
+      "held": true
+    },
+    {
+      "load_base": "0x82000000",
+      "status": "0xc000001d",
+      "mode": 1,
+      "owner": "lsass.exe",
+      "held": true
+    },
+    {
+      "load_base": "0x82000000",
+      "status": "0x80000003",
+      "mode": 1,
+      "owner": "lsass.exe",
+      "held": false
+    },
+    {
+      "load_base": "0x82000000",
+      "status": "0xc0000005",
+      "mode": 0,
+      "owner": "lsass.exe",
+      "held": true
+    },
+    {
+      "load_base": "0x82000000",
+      "status": "0xc0000005",
+      "mode": 1,
+      "owner": "smss.exe",
+      "held": true
+    },
+    {
+      "load_base": "0x89000000",
+      "status": "0xc0000005",
+      "mode": 1,
+      "owner": "lsass.exe",
+      "held": true
+    },
+    {
+      "load_base": "0x89000000",
+      "status": "0xc0000374",
+      "mode": 1,
+      "owner": "lsass.exe",
+      "held": true
+    },
+    {
+      "load_base": "0x89000000",
+      "status": "0xc000001d",
+      "mode": 1,
+      "owner": "lsass.exe",
+      "held": true
+    },
+    {
+      "load_base": "0x89000000",
+      "status": "0x80000003",
+      "mode": 1,
+      "owner": "lsass.exe",
+      "held": false
+    },
+    {
+      "load_base": "0x89000000",
+      "status": "0xc0000005",
+      "mode": 0,
+      "owner": "lsass.exe",
+      "held": true
+    },
+    {
+      "load_base": "0x89000000",
+      "status": "0xc0000005",
+      "mode": 1,
+      "owner": "smss.exe",
+      "held": true
+    }
+  ]
+}

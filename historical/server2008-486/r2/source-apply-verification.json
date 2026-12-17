@@ -1,0 +1,8 @@
+{
+  "status": "pass",
+  "original_inputs_patched": 4,
+  "second_run_idempotent": true,
+  "zip": "C:\\Users\\user\\Downloads\\server2008-486\\r2\\86Box-CMPXCHG8B-source.zip",
+  "zip_sha256": "5710ccf054bba84944cd876d718b77add74f3bbdaf083a9574ce9e387e353517",
+  "source_and_applier_unchanged_after_documentation_refresh": true
+}

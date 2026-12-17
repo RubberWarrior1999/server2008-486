@@ -1,0 +1,38 @@
+--- a/src/cpu/x86_ops_atomic.h
++++ b/src/cpu/x86_ops_atomic.h
+@@ -141,7 +141,7 @@
+     temp    = geteal();
+     temp_hi = readmeml(easeg, cpu_state.eaaddr + 4);
+     if (cpu_state.abrt)
+-        return 0;
++        return 1;
+     if (EAX == temp && EDX == temp_hi) {
+         seteal(EBX);
+         writememl(easeg, cpu_state.eaaddr + 4, ECX);
+@@ -150,7 +150,7 @@
+         EDX = temp_hi;
+     }
+     if (cpu_state.abrt)
+-        return 0;
++        return 1;
+     flags_rebuild();
+     if (temp == temp2 && temp_hi == temp2_hi)
+         cpu_state.flags |= Z_FLAG;
+@@ -172,7 +172,7 @@
+     temp    = geteal();
+     temp_hi = readmeml(easeg, cpu_state.eaaddr + 4);
+     if (cpu_state.abrt)
+-        return 0;
++        return 1;
+     if (EAX == temp && EDX == temp_hi) {
+         seteal(EBX);
+         writememl(easeg, cpu_state.eaaddr + 4, ECX);
+@@ -181,7 +181,7 @@
+         EDX = temp_hi;
+     }
+     if (cpu_state.abrt)
+-        return 0;
++        return 1;
+     flags_rebuild();
+     if (temp == temp2 && temp_hi == temp2_hi)
+         cpu_state.flags |= Z_FLAG;

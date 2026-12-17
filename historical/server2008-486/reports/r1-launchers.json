@@ -1,0 +1,53 @@
+{
+  "status": "pass",
+  "profiles": [
+    {
+      "profile": "486",
+      "executable": {
+        "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\s08-486.exe",
+        "bytes": 14439,
+        "sha256": "282f238dbeaf0f042c65895fcce6280e15b41a7bbec280a70fdb70314ea67e67"
+      },
+      "winpeshl": {
+        "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\winpeshl-486.ini",
+        "bytes": 56,
+        "sha256": "602675eb5b79c1aab3fbd408bcde7caa5574e3f3685e77f0f5178df8ee1d65db"
+      },
+      "source": {
+        "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\launchers\\486\\486boot.c",
+        "bytes": 6190,
+        "sha256": "d127137feb771ff6052164fbefd0e66a1e3e8d2de04dd8d8e19b14019e2c5fc0"
+      },
+      "compiler_march": "i486",
+      "MMX_SSE_disabled": true,
+      "installfrom": "/sources/install.wim",
+      "media_marker": "/S08DVD.TAG",
+      "optional_swap_marker_compatible_with_preserved_Vista_helper": true
+    },
+    {
+      "profile": "native",
+      "executable": {
+        "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\s08-native.exe",
+        "bytes": 14439,
+        "sha256": "9e3a65c0ae723053a7d70e05f437077446a1045b40e8ca30eb877a3f693483fc"
+      },
+      "winpeshl": {
+        "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\winpeshl-native.ini",
+        "bytes": 59,
+        "sha256": "f06cfe0ecb493bcd1dfd0afb47dfdd4609800e2579582ea9fda57b922cf94dfe"
+      },
+      "source": {
+        "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\launchers\\native\\486boot.c",
+        "bytes": 6190,
+        "sha256": "e4054ade6c7dacd143ecdadb1cf2b344196af590bd781a09d8dca95e2b8c0a13"
+      },
+      "compiler_march": "i486",
+      "MMX_SSE_disabled": true,
+      "installfrom": "/NATIVEX/install.wim",
+      "media_marker": "/S08DVD.TAG",
+      "optional_swap_marker_compatible_with_preserved_Vista_helper": true
+    }
+  ],
+  "guest_disks_never_partitioned_or_formatted": true,
+  "account_or_password_not_created": true
+}

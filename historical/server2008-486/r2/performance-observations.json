@@ -1,0 +1,51 @@
+{
+  "utc": "2026-12-01T20:21:32.513528+00:00",
+  "scope": "Uncontrolled observations during different Setup phases; no claim of intrinsic Server vs Vista/7 performance",
+  "observed_UI_speed_percent": {
+    "interpreter_during_expanding_files": 38,
+    "dynarec_at_language_page": 100
+  },
+  "CPU_configuration": "P24T 83 MHz; 256 MiB RAM",
+  "interpreter_snapshot_utc": "2026-12-01T20:20:34.209498+00:00",
+  "dynarec_snapshot_utc": "2026-12-01T20:21:22.101489+00:00",
+  "interpreter_highest_user_time_thread": {
+    "pid": 876,
+    "tid": 1180,
+    "State": 5,
+    "WaitReason": 13,
+    "UserTime": 228629,
+    "KernelTime": 6263,
+    "ContextSwitches": 64698
+  },
+  "dynarec_highest_user_time_thread": {
+    "pid": 1032,
+    "tid": 1460,
+    "State": 2,
+    "WaitReason": 31,
+    "UserTime": 188602,
+    "KernelTime": 5898,
+    "ContextSwitches": 50740
+  },
+  "dynarec_worker_location_from_saved_RAM": {
+    "module": "pidgenx.dll",
+    "RVA": "0xF66A9"
+  },
+  "pidgenx_Microsoft_PDB_attempt": "HTTP 404; no symbol name inferred",
+  "full_installation_performance_benchmarked": false,
+  "fast_forward": {
+    "activated_by_user": true,
+    "reported_speed_percent_range": [
+      250,
+      260
+    ],
+    "observed_utc": "2026-12-01T20:42:38.195152+00:00",
+    "trial": "p24t-legacyfix-sourcefix",
+    "configured_CPU_unchanged": "P24T 83MHz"
+  },
+  "alternative_new_engine_fast_forward": {
+    "activated_by_user": true,
+    "trial": "p24t-newumc-sourcefix",
+    "observed_utc": "2026-12-01T21:03:43.488623+00:00",
+    "speed_percent_not_reported": true
+  }
+}

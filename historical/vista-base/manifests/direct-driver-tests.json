@@ -1,0 +1,5643 @@
+{
+  "status": "pass",
+  "generated_utc": "2026-11-30T21:53:15.665012+00:00",
+  "component_manifest_sha256": "dd5f4c92b46583a98a2ec7551fe606d047ab60e4dfda05cc7fba8d2b5278f031",
+  "driver_count": 15,
+  "direct_sites": 180,
+  "cases": 555,
+  "explicit_cpuid_model": true,
+  "actual_CAS_machine_code_executed": true,
+  "interrupt_state_and_registers_checked": true,
+  "PTE_map_is_explicit_model_not_a_real_guest_kernel": true,
+  "whole_image_pageable_drivers_retained": [
+    "msrpc.sys"
+  ],
+  "hardware_performance_measured": false,
+  "results": [
+    {
+      "name": "dfsc.sys",
+      "sha256": "7107f1625719d2eb273ada81f766736b06674229f1142f2f6a46ccc2c74c217f",
+      "cases": [
+        {
+          "native": false,
+          "cpuid_queries": [],
+          "success": true,
+          "signature": "0x400",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x480",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x1532",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x510",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x650",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x10f00",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [],
+          "success": false,
+          "signature": "0x400",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x480",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x1532",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x510",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x650",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x10f00",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [],
+          "success": true,
+          "signature": "0x400",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x480",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x1532",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x510",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x650",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x10f00",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [],
+          "success": false,
+          "signature": "0x400",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x480",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x1532",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x510",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x650",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x10f00",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "SMP",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "PDE_not_present",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "large_page",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "uncached",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "readonly",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "user_page",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": null,
+          "offset": 1
+        },
+        {
+          "fallback": true,
+          "reject": null,
+          "offset": 2
+        },
+        {
+          "fallback": true,
+          "reject": null,
+          "offset": 4092
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x430",
+          "flags": "0x46",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x430",
+          "flags": "0x246",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x430",
+          "flags": "0x40246",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0
+          ],
+          "success": true,
+          "signature": "0x530",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        }
+      ],
+      "direct_sites": 3
+    },
+    {
+      "name": "fltMgr.sys",
+      "sha256": "a6cca55c27de3d3d7d751b487c525a6e5683421452e89338cfbf3fd34b74d8e3",
+      "cases": [
+        {
+          "native": false,
+          "cpuid_queries": [],
+          "success": true,
+          "signature": "0x400",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x480",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x1532",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x510",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x650",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x10f00",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [],
+          "success": false,
+          "signature": "0x400",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x480",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x1532",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x510",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x650",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x10f00",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [],
+          "success": true,
+          "signature": "0x400",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x480",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x1532",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x510",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x650",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x10f00",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [],
+          "success": false,
+          "signature": "0x400",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x480",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x1532",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x510",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x650",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x10f00",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "SMP",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "PDE_not_present",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "large_page",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "uncached",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "readonly",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "user_page",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": null,
+          "offset": 1
+        },
+        {
+          "fallback": true,
+          "reject": null,
+          "offset": 2
+        },
+        {
+          "fallback": true,
+          "reject": null,
+          "offset": 4092
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x430",
+          "flags": "0x46",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x430",
+          "flags": "0x246",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x430",
+          "flags": "0x40246",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0
+          ],
+          "success": true,
+          "signature": "0x530",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        }
+      ],
+      "direct_sites": 1
+    },
+    {
+      "name": "ksecdd.sys",
+      "sha256": "e2d733d57d2abe0502c2109c66b8c72efb3d64028fdf3e3953d596578cf5ca26",
+      "cases": [
+        {
+          "native": false,
+          "cpuid_queries": [],
+          "success": true,
+          "signature": "0x400",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x480",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x1532",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x510",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x650",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x10f00",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [],
+          "success": false,
+          "signature": "0x400",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x480",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x1532",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x510",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x650",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x10f00",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [],
+          "success": true,
+          "signature": "0x400",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x480",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x1532",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x510",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x650",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x10f00",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [],
+          "success": false,
+          "signature": "0x400",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x480",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x1532",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x510",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x650",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x10f00",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "SMP",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "PDE_not_present",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "large_page",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "uncached",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "readonly",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "user_page",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": null,
+          "offset": 1
+        },
+        {
+          "fallback": true,
+          "reject": null,
+          "offset": 2
+        },
+        {
+          "fallback": true,
+          "reject": null,
+          "offset": 4092
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x430",
+          "flags": "0x46",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x430",
+          "flags": "0x246",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x430",
+          "flags": "0x40246",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0
+          ],
+          "success": true,
+          "signature": "0x530",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        }
+      ],
+      "direct_sites": 2
+    },
+    {
+      "name": "mrxsmb20.sys",
+      "sha256": "8f02baae3f9e6a4645c269bdfbbd1fa4c72f30ca2bd19ad3b18a364e35118c59",
+      "cases": [
+        {
+          "native": false,
+          "cpuid_queries": [],
+          "success": true,
+          "signature": "0x400",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x480",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x1532",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x510",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x650",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x10f00",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [],
+          "success": false,
+          "signature": "0x400",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x480",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x1532",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x510",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x650",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x10f00",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [],
+          "success": true,
+          "signature": "0x400",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x480",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x1532",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x510",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x650",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x10f00",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [],
+          "success": false,
+          "signature": "0x400",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x480",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x1532",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x510",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x650",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x10f00",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "SMP",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "PDE_not_present",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "large_page",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "uncached",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "readonly",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "user_page",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": null,
+          "offset": 1
+        },
+        {
+          "fallback": true,
+          "reject": null,
+          "offset": 2
+        },
+        {
+          "fallback": true,
+          "reject": null,
+          "offset": 4092
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x430",
+          "flags": "0x46",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x430",
+          "flags": "0x246",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x430",
+          "flags": "0x40246",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0
+          ],
+          "success": true,
+          "signature": "0x530",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        }
+      ],
+      "direct_sites": 11
+    },
+    {
+      "name": "netio.sys",
+      "sha256": "a21321a9f4f94c698125f163cc6b8119961eff6495be798ba10749eaf57df708",
+      "cases": [
+        {
+          "native": false,
+          "cpuid_queries": [],
+          "success": true,
+          "signature": "0x400",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x480",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x1532",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x510",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x650",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x10f00",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [],
+          "success": false,
+          "signature": "0x400",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x480",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x1532",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x510",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x650",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x10f00",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [],
+          "success": true,
+          "signature": "0x400",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x480",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x1532",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x510",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x650",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x10f00",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [],
+          "success": false,
+          "signature": "0x400",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x480",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x1532",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x510",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x650",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x10f00",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "SMP",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "PDE_not_present",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "large_page",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "uncached",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "readonly",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "user_page",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": null,
+          "offset": 1
+        },
+        {
+          "fallback": true,
+          "reject": null,
+          "offset": 2
+        },
+        {
+          "fallback": true,
+          "reject": null,
+          "offset": 4092
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x430",
+          "flags": "0x46",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x430",
+          "flags": "0x246",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x430",
+          "flags": "0x40246",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0
+          ],
+          "success": true,
+          "signature": "0x530",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        }
+      ],
+      "direct_sites": 1
+    },
+    {
+      "name": "ntfs.sys",
+      "sha256": "a209f28c0195ee163cabcdb4d14df0ff185b05f9181c23d14c41e48d08e6971a",
+      "cases": [
+        {
+          "native": false,
+          "cpuid_queries": [],
+          "success": true,
+          "signature": "0x400",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x480",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x1532",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x510",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x650",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x10f00",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [],
+          "success": false,
+          "signature": "0x400",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x480",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x1532",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x510",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x650",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x10f00",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [],
+          "success": true,
+          "signature": "0x400",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x480",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x1532",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x510",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x650",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x10f00",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [],
+          "success": false,
+          "signature": "0x400",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x480",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x1532",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x510",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x650",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x10f00",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "SMP",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "PDE_not_present",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "large_page",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "uncached",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "readonly",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "user_page",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": null,
+          "offset": 1
+        },
+        {
+          "fallback": true,
+          "reject": null,
+          "offset": 2
+        },
+        {
+          "fallback": true,
+          "reject": null,
+          "offset": 4092
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x430",
+          "flags": "0x46",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x430",
+          "flags": "0x246",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x430",
+          "flags": "0x40246",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0
+          ],
+          "success": true,
+          "signature": "0x530",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        }
+      ],
+      "direct_sites": 39
+    },
+    {
+      "name": "tcpip.sys",
+      "sha256": "8e78fc396ba9dc52b86557c1fc5c547a45a07fcb3bb6288abbad249eb7bc5053",
+      "cases": [
+        {
+          "native": false,
+          "cpuid_queries": [],
+          "success": true,
+          "signature": "0x400",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x480",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x1532",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x510",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x650",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x10f00",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [],
+          "success": false,
+          "signature": "0x400",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x480",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x1532",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x510",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x650",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x10f00",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [],
+          "success": true,
+          "signature": "0x400",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x480",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x1532",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x510",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x650",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x10f00",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [],
+          "success": false,
+          "signature": "0x400",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x480",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x1532",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x510",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x650",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x10f00",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "SMP",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "PDE_not_present",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "large_page",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "uncached",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "readonly",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "user_page",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": null,
+          "offset": 1
+        },
+        {
+          "fallback": true,
+          "reject": null,
+          "offset": 2
+        },
+        {
+          "fallback": true,
+          "reject": null,
+          "offset": 4092
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x430",
+          "flags": "0x46",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x430",
+          "flags": "0x246",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x430",
+          "flags": "0x40246",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0
+          ],
+          "success": true,
+          "signature": "0x530",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        }
+      ],
+      "direct_sites": 30
+    },
+    {
+      "name": "wanarp.sys",
+      "sha256": "b13635c88ccb2c3b1f93656017862ab5fc37da9ba97b221f7a91689fda89e241",
+      "cases": [
+        {
+          "native": false,
+          "cpuid_queries": [],
+          "success": true,
+          "signature": "0x400",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x480",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x1532",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x510",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x650",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x10f00",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [],
+          "success": false,
+          "signature": "0x400",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x480",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x1532",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x510",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x650",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x10f00",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [],
+          "success": true,
+          "signature": "0x400",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x480",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x1532",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x510",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x650",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x10f00",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [],
+          "success": false,
+          "signature": "0x400",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x480",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x1532",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x510",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x650",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x10f00",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "SMP",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "PDE_not_present",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "large_page",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "uncached",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "readonly",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "user_page",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": null,
+          "offset": 1
+        },
+        {
+          "fallback": true,
+          "reject": null,
+          "offset": 2
+        },
+        {
+          "fallback": true,
+          "reject": null,
+          "offset": 4092
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x430",
+          "flags": "0x46",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x430",
+          "flags": "0x246",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x430",
+          "flags": "0x40246",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0
+          ],
+          "success": true,
+          "signature": "0x530",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        }
+      ],
+      "direct_sites": 8
+    },
+    {
+      "name": "Netft.sys",
+      "sha256": "26302196e329dce3031d3826ab8db0a763f6f406a3f0aedfa4c4f98d1523574c",
+      "cases": [
+        {
+          "native": false,
+          "cpuid_queries": [],
+          "success": true,
+          "signature": "0x400",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x480",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x1532",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x510",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x650",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x10f00",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [],
+          "success": false,
+          "signature": "0x400",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x480",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x1532",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x510",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x650",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x10f00",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [],
+          "success": true,
+          "signature": "0x400",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x480",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x1532",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x510",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x650",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x10f00",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [],
+          "success": false,
+          "signature": "0x400",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x480",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x1532",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x510",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x650",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x10f00",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "SMP",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "PDE_not_present",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "large_page",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "uncached",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "readonly",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "user_page",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": null,
+          "offset": 1
+        },
+        {
+          "fallback": true,
+          "reject": null,
+          "offset": 2
+        },
+        {
+          "fallback": true,
+          "reject": null,
+          "offset": 4092
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x430",
+          "flags": "0x46",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x430",
+          "flags": "0x246",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x430",
+          "flags": "0x40246",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0
+          ],
+          "success": true,
+          "signature": "0x530",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        }
+      ],
+      "direct_sites": 13
+    },
+    {
+      "name": "srvnet.sys",
+      "sha256": "d66694f8d7cbce869620d5da88374eb90c716db25774b234a28f5be1bf9c8952",
+      "cases": [
+        {
+          "native": false,
+          "cpuid_queries": [],
+          "success": true,
+          "signature": "0x400",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x480",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x1532",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x510",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x650",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x10f00",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [],
+          "success": false,
+          "signature": "0x400",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x480",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x1532",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x510",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x650",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x10f00",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [],
+          "success": true,
+          "signature": "0x400",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x480",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x1532",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x510",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x650",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x10f00",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [],
+          "success": false,
+          "signature": "0x400",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x480",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x1532",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x510",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x650",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x10f00",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "SMP",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "PDE_not_present",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "large_page",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "uncached",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "readonly",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "user_page",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": null,
+          "offset": 1
+        },
+        {
+          "fallback": true,
+          "reject": null,
+          "offset": 2
+        },
+        {
+          "fallback": true,
+          "reject": null,
+          "offset": 4092
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x430",
+          "flags": "0x46",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x430",
+          "flags": "0x246",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x430",
+          "flags": "0x40246",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0
+          ],
+          "success": true,
+          "signature": "0x530",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        }
+      ],
+      "direct_sites": 2
+    },
+    {
+      "name": "pacer.sys",
+      "sha256": "cad31170bb089da1365daf038887c00e1dc9cafd9f60fb6ab042ba8fe84dd136",
+      "cases": [
+        {
+          "native": false,
+          "cpuid_queries": [],
+          "success": true,
+          "signature": "0x400",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x480",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x1532",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x510",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x650",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x10f00",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [],
+          "success": false,
+          "signature": "0x400",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x480",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x1532",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x510",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x650",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x10f00",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [],
+          "success": true,
+          "signature": "0x400",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x480",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x1532",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x510",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x650",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x10f00",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [],
+          "success": false,
+          "signature": "0x400",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x480",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x1532",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x510",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x650",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x10f00",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "SMP",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "PDE_not_present",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "large_page",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "uncached",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "readonly",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "user_page",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": null,
+          "offset": 1
+        },
+        {
+          "fallback": true,
+          "reject": null,
+          "offset": 2
+        },
+        {
+          "fallback": true,
+          "reject": null,
+          "offset": 4092
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x430",
+          "flags": "0x46",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x430",
+          "flags": "0x246",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x430",
+          "flags": "0x40246",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0
+          ],
+          "success": true,
+          "signature": "0x530",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        }
+      ],
+      "direct_sites": 3
+    },
+    {
+      "name": "dxgkrnl.sys",
+      "sha256": "28175c60b76613d0dbda63a5d334dee95899e9bb416e308538acb36db4a5f29e",
+      "cases": [
+        {
+          "native": false,
+          "cpuid_queries": [],
+          "success": true,
+          "signature": "0x400",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x480",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x1532",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x510",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x650",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x10f00",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [],
+          "success": false,
+          "signature": "0x400",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x480",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x1532",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x510",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x650",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x10f00",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [],
+          "success": true,
+          "signature": "0x400",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x480",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x1532",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x510",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x650",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x10f00",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [],
+          "success": false,
+          "signature": "0x400",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x480",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x1532",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x510",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x650",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x10f00",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "SMP",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "PDE_not_present",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "large_page",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "uncached",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "readonly",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "user_page",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": null,
+          "offset": 1
+        },
+        {
+          "fallback": true,
+          "reject": null,
+          "offset": 2
+        },
+        {
+          "fallback": true,
+          "reject": null,
+          "offset": 4092
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x430",
+          "flags": "0x46",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x430",
+          "flags": "0x246",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x430",
+          "flags": "0x40246",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0
+          ],
+          "success": true,
+          "signature": "0x530",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        }
+      ],
+      "direct_sites": 21
+    },
+    {
+      "name": "ipnat.sys",
+      "sha256": "ad9d33c3906f6989922cb631fdc5f1734be42d5c52f278ecdd9a0e510cb1678b",
+      "cases": [
+        {
+          "native": false,
+          "cpuid_queries": [],
+          "success": true,
+          "signature": "0x400",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x480",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x1532",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x510",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x650",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x10f00",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [],
+          "success": false,
+          "signature": "0x400",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x480",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x1532",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x510",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x650",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x10f00",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [],
+          "success": true,
+          "signature": "0x400",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x480",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x1532",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x510",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x650",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x10f00",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [],
+          "success": false,
+          "signature": "0x400",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x480",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x1532",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x510",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x650",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x10f00",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "SMP",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "PDE_not_present",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "large_page",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "uncached",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "readonly",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "user_page",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": null,
+          "offset": 1
+        },
+        {
+          "fallback": true,
+          "reject": null,
+          "offset": 2
+        },
+        {
+          "fallback": true,
+          "reject": null,
+          "offset": 4092
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x430",
+          "flags": "0x46",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x430",
+          "flags": "0x246",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x430",
+          "flags": "0x40246",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0
+          ],
+          "success": true,
+          "signature": "0x530",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        }
+      ],
+      "direct_sites": 1
+    },
+    {
+      "name": "http.sys",
+      "sha256": "7fad6c39a44ad644b65d5133897d0bd5490fac868eb71ba74652eeb53cee3e2f",
+      "cases": [
+        {
+          "native": false,
+          "cpuid_queries": [],
+          "success": true,
+          "signature": "0x400",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x480",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x1532",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x510",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x650",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x10f00",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [],
+          "success": false,
+          "signature": "0x400",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x480",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x1532",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x510",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x650",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x10f00",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [],
+          "success": true,
+          "signature": "0x400",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x480",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x1532",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x510",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x650",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x10f00",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [],
+          "success": false,
+          "signature": "0x400",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x480",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x1532",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x510",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x650",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x10f00",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "SMP",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "PDE_not_present",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "large_page",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "uncached",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "readonly",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "user_page",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": null,
+          "offset": 1
+        },
+        {
+          "fallback": true,
+          "reject": null,
+          "offset": 2
+        },
+        {
+          "fallback": true,
+          "reject": null,
+          "offset": 4092
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x430",
+          "flags": "0x46",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x430",
+          "flags": "0x246",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x430",
+          "flags": "0x40246",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0
+          ],
+          "success": true,
+          "signature": "0x530",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        }
+      ],
+      "direct_sites": 15
+    },
+    {
+      "name": "ecache.sys",
+      "sha256": "106d1eced99b20e9877f207528a4c58caac277b4d72e5e58a896c5ad4179c21d",
+      "cases": [
+        {
+          "native": false,
+          "cpuid_queries": [],
+          "success": true,
+          "signature": "0x400",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x480",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x1532",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x510",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x650",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x10f00",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [],
+          "success": false,
+          "signature": "0x400",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x480",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x1532",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x510",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x650",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x10f00",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [],
+          "success": true,
+          "signature": "0x400",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x480",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x1532",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x510",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x650",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x10f00",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [],
+          "success": false,
+          "signature": "0x400",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x480",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x1532",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x510",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x650",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "native": true,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": false,
+          "signature": "0x10f00",
+          "flags": "0x297",
+          "base": "0xa4000000",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "SMP",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "PDE_not_present",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "large_page",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "uncached",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "readonly",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": "user_page",
+          "offset": 4
+        },
+        {
+          "fallback": true,
+          "reject": null,
+          "offset": 1
+        },
+        {
+          "fallback": true,
+          "reject": null,
+          "offset": 2
+        },
+        {
+          "fallback": true,
+          "reject": null,
+          "offset": 4092
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x430",
+          "flags": "0x46",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x430",
+          "flags": "0x246",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0,
+            1
+          ],
+          "success": true,
+          "signature": "0x430",
+          "flags": "0x40246",
+          "base": "0x82000000",
+          "offset": 4
+        },
+        {
+          "native": false,
+          "cpuid_queries": [
+            0
+          ],
+          "success": true,
+          "signature": "0x530",
+          "flags": "0x297",
+          "base": "0x82000000",
+          "offset": 4
+        }
+      ],
+      "direct_sites": 30
+    }
+  ]
+}

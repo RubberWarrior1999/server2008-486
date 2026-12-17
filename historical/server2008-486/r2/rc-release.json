@@ -1,0 +1,11 @@
+{
+  "status": "RC_boot_and_Next_validated_full_installation_pending",
+  "ISO": "C:\\Users\\user\\Downloads\\Windows-Server-2008-SP2-x86-Enterprise-486-Pentium-ACPI-r2-rc1.iso",
+  "sha256": "bc2add6dcfc5c461eb62cd9fc6dbac1f7d2bbd84fc5c87bd389649713c69a27c",
+  "bytes": 3475220480,
+  "same_tested_file": "C:\\Users\\user\\Downloads\\server2008-486\\dynarec-investigation\\media-fix\\Server2008-native-source-test.iso",
+  "NTFS_hardlink_no_duplicate_data": true,
+  "host_emulator": "emulator-legacy/86Box.exe",
+  "host_sha256": "0d2b78eca5bde637655d8b326f1a176d3d8590023c68f08dc30c7f9b2bcd68df",
+  "full_installation_validated": false
+}

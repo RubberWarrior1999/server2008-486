@@ -1,0 +1,7 @@
+{
+  "status": "pass",
+  "path": "C:\\Users\\user\\Downloads\\server2008-486\\dynarec-investigation\\media-fix\\native-source-boot.wim",
+  "sha256": "3e4829372a6f4e0c995ac2b7514244effa4c07ed6f32144544e99bf9f018fb5c",
+  "candidate_sha256": "bc553a0ace2e434f312afd1813d3bf356b3ff3543c6534f0d1c904782e12c9e0",
+  "original_boot_sha256": "7e505b1d2af1f03343dd226f36e9adcb28d419b957e513589feb9171e525371a"
+}

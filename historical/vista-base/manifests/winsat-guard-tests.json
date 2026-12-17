@@ -1,0 +1,440 @@
+{
+  "utc": "2026-12-01T05:56:22.391692+00:00",
+  "status": "pass",
+  "cases": 48,
+  "rows": [
+    {
+      "function": "WinSAT::MediaOp::Start",
+      "base": "0x1000000",
+      "CPUID": false,
+      "maximum_leaf": 0,
+      "MMX": false,
+      "flags": "0x202",
+      "route": "unsupported"
+    },
+    {
+      "function": "WinSAT::MediaOp::Start",
+      "base": "0x1000000",
+      "CPUID": false,
+      "maximum_leaf": 0,
+      "MMX": false,
+      "flags": "0x247",
+      "route": "unsupported"
+    },
+    {
+      "function": "WinSAT::MediaOp::Start",
+      "base": "0x1000000",
+      "CPUID": false,
+      "maximum_leaf": 0,
+      "MMX": true,
+      "flags": "0x202",
+      "route": "unsupported"
+    },
+    {
+      "function": "WinSAT::MediaOp::Start",
+      "base": "0x1000000",
+      "CPUID": false,
+      "maximum_leaf": 0,
+      "MMX": true,
+      "flags": "0x247",
+      "route": "unsupported"
+    },
+    {
+      "function": "WinSAT::MediaOp::Start",
+      "base": "0x1000000",
+      "CPUID": true,
+      "maximum_leaf": 0,
+      "MMX": false,
+      "flags": "0x202",
+      "route": "unsupported"
+    },
+    {
+      "function": "WinSAT::MediaOp::Start",
+      "base": "0x1000000",
+      "CPUID": true,
+      "maximum_leaf": 0,
+      "MMX": false,
+      "flags": "0x247",
+      "route": "unsupported"
+    },
+    {
+      "function": "WinSAT::MediaOp::Start",
+      "base": "0x1000000",
+      "CPUID": true,
+      "maximum_leaf": 0,
+      "MMX": true,
+      "flags": "0x202",
+      "route": "unsupported"
+    },
+    {
+      "function": "WinSAT::MediaOp::Start",
+      "base": "0x1000000",
+      "CPUID": true,
+      "maximum_leaf": 0,
+      "MMX": true,
+      "flags": "0x247",
+      "route": "unsupported"
+    },
+    {
+      "function": "WinSAT::MediaOp::Start",
+      "base": "0x1000000",
+      "CPUID": true,
+      "maximum_leaf": 1,
+      "MMX": false,
+      "flags": "0x202",
+      "route": "unsupported"
+    },
+    {
+      "function": "WinSAT::MediaOp::Start",
+      "base": "0x1000000",
+      "CPUID": true,
+      "maximum_leaf": 1,
+      "MMX": false,
+      "flags": "0x247",
+      "route": "unsupported"
+    },
+    {
+      "function": "WinSAT::MediaOp::Start",
+      "base": "0x1000000",
+      "CPUID": true,
+      "maximum_leaf": 1,
+      "MMX": true,
+      "flags": "0x202",
+      "route": "original_prologue"
+    },
+    {
+      "function": "WinSAT::MediaOp::Start",
+      "base": "0x1000000",
+      "CPUID": true,
+      "maximum_leaf": 1,
+      "MMX": true,
+      "flags": "0x247",
+      "route": "original_prologue"
+    },
+    {
+      "function": "WinSAT::MediaOp::Start",
+      "base": "0x14000000",
+      "CPUID": false,
+      "maximum_leaf": 0,
+      "MMX": false,
+      "flags": "0x202",
+      "route": "unsupported"
+    },
+    {
+      "function": "WinSAT::MediaOp::Start",
+      "base": "0x14000000",
+      "CPUID": false,
+      "maximum_leaf": 0,
+      "MMX": false,
+      "flags": "0x247",
+      "route": "unsupported"
+    },
+    {
+      "function": "WinSAT::MediaOp::Start",
+      "base": "0x14000000",
+      "CPUID": false,
+      "maximum_leaf": 0,
+      "MMX": true,
+      "flags": "0x202",
+      "route": "unsupported"
+    },
+    {
+      "function": "WinSAT::MediaOp::Start",
+      "base": "0x14000000",
+      "CPUID": false,
+      "maximum_leaf": 0,
+      "MMX": true,
+      "flags": "0x247",
+      "route": "unsupported"
+    },
+    {
+      "function": "WinSAT::MediaOp::Start",
+      "base": "0x14000000",
+      "CPUID": true,
+      "maximum_leaf": 0,
+      "MMX": false,
+      "flags": "0x202",
+      "route": "unsupported"
+    },
+    {
+      "function": "WinSAT::MediaOp::Start",
+      "base": "0x14000000",
+      "CPUID": true,
+      "maximum_leaf": 0,
+      "MMX": false,
+      "flags": "0x247",
+      "route": "unsupported"
+    },
+    {
+      "function": "WinSAT::MediaOp::Start",
+      "base": "0x14000000",
+      "CPUID": true,
+      "maximum_leaf": 0,
+      "MMX": true,
+      "flags": "0x202",
+      "route": "unsupported"
+    },
+    {
+      "function": "WinSAT::MediaOp::Start",
+      "base": "0x14000000",
+      "CPUID": true,
+      "maximum_leaf": 0,
+      "MMX": true,
+      "flags": "0x247",
+      "route": "unsupported"
+    },
+    {
+      "function": "WinSAT::MediaOp::Start",
+      "base": "0x14000000",
+      "CPUID": true,
+      "maximum_leaf": 1,
+      "MMX": false,
+      "flags": "0x202",
+      "route": "unsupported"
+    },
+    {
+      "function": "WinSAT::MediaOp::Start",
+      "base": "0x14000000",
+      "CPUID": true,
+      "maximum_leaf": 1,
+      "MMX": false,
+      "flags": "0x247",
+      "route": "unsupported"
+    },
+    {
+      "function": "WinSAT::MediaOp::Start",
+      "base": "0x14000000",
+      "CPUID": true,
+      "maximum_leaf": 1,
+      "MMX": true,
+      "flags": "0x202",
+      "route": "original_prologue"
+    },
+    {
+      "function": "WinSAT::MediaOp::Start",
+      "base": "0x14000000",
+      "CPUID": true,
+      "maximum_leaf": 1,
+      "MMX": true,
+      "flags": "0x247",
+      "route": "original_prologue"
+    },
+    {
+      "function": "WinSAT::MFMediaOp::Start",
+      "base": "0x1000000",
+      "CPUID": false,
+      "maximum_leaf": 0,
+      "MMX": false,
+      "flags": "0x202",
+      "route": "unsupported"
+    },
+    {
+      "function": "WinSAT::MFMediaOp::Start",
+      "base": "0x1000000",
+      "CPUID": false,
+      "maximum_leaf": 0,
+      "MMX": false,
+      "flags": "0x247",
+      "route": "unsupported"
+    },
+    {
+      "function": "WinSAT::MFMediaOp::Start",
+      "base": "0x1000000",
+      "CPUID": false,
+      "maximum_leaf": 0,
+      "MMX": true,
+      "flags": "0x202",
+      "route": "unsupported"
+    },
+    {
+      "function": "WinSAT::MFMediaOp::Start",
+      "base": "0x1000000",
+      "CPUID": false,
+      "maximum_leaf": 0,
+      "MMX": true,
+      "flags": "0x247",
+      "route": "unsupported"
+    },
+    {
+      "function": "WinSAT::MFMediaOp::Start",
+      "base": "0x1000000",
+      "CPUID": true,
+      "maximum_leaf": 0,
+      "MMX": false,
+      "flags": "0x202",
+      "route": "unsupported"
+    },
+    {
+      "function": "WinSAT::MFMediaOp::Start",
+      "base": "0x1000000",
+      "CPUID": true,
+      "maximum_leaf": 0,
+      "MMX": false,
+      "flags": "0x247",
+      "route": "unsupported"
+    },
+    {
+      "function": "WinSAT::MFMediaOp::Start",
+      "base": "0x1000000",
+      "CPUID": true,
+      "maximum_leaf": 0,
+      "MMX": true,
+      "flags": "0x202",
+      "route": "unsupported"
+    },
+    {
+      "function": "WinSAT::MFMediaOp::Start",
+      "base": "0x1000000",
+      "CPUID": true,
+      "maximum_leaf": 0,
+      "MMX": true,
+      "flags": "0x247",
+      "route": "unsupported"
+    },
+    {
+      "function": "WinSAT::MFMediaOp::Start",
+      "base": "0x1000000",
+      "CPUID": true,
+      "maximum_leaf": 1,
+      "MMX": false,
+      "flags": "0x202",
+      "route": "unsupported"
+    },
+    {
+      "function": "WinSAT::MFMediaOp::Start",
+      "base": "0x1000000",
+      "CPUID": true,
+      "maximum_leaf": 1,
+      "MMX": false,
+      "flags": "0x247",
+      "route": "unsupported"
+    },
+    {
+      "function": "WinSAT::MFMediaOp::Start",
+      "base": "0x1000000",
+      "CPUID": true,
+      "maximum_leaf": 1,
+      "MMX": true,
+      "flags": "0x202",
+      "route": "original_prologue"
+    },
+    {
+      "function": "WinSAT::MFMediaOp::Start",
+      "base": "0x1000000",
+      "CPUID": true,
+      "maximum_leaf": 1,
+      "MMX": true,
+      "flags": "0x247",
+      "route": "original_prologue"
+    },
+    {
+      "function": "WinSAT::MFMediaOp::Start",
+      "base": "0x14000000",
+      "CPUID": false,
+      "maximum_leaf": 0,
+      "MMX": false,
+      "flags": "0x202",
+      "route": "unsupported"
+    },
+    {
+      "function": "WinSAT::MFMediaOp::Start",
+      "base": "0x14000000",
+      "CPUID": false,
+      "maximum_leaf": 0,
+      "MMX": false,
+      "flags": "0x247",
+      "route": "unsupported"
+    },
+    {
+      "function": "WinSAT::MFMediaOp::Start",
+      "base": "0x14000000",
+      "CPUID": false,
+      "maximum_leaf": 0,
+      "MMX": true,
+      "flags": "0x202",
+      "route": "unsupported"
+    },
+    {
+      "function": "WinSAT::MFMediaOp::Start",
+      "base": "0x14000000",
+      "CPUID": false,
+      "maximum_leaf": 0,
+      "MMX": true,
+      "flags": "0x247",
+      "route": "unsupported"
+    },
+    {
+      "function": "WinSAT::MFMediaOp::Start",
+      "base": "0x14000000",
+      "CPUID": true,
+      "maximum_leaf": 0,
+      "MMX": false,
+      "flags": "0x202",
+      "route": "unsupported"
+    },
+    {
+      "function": "WinSAT::MFMediaOp::Start",
+      "base": "0x14000000",
+      "CPUID": true,
+      "maximum_leaf": 0,
+      "MMX": false,
+      "flags": "0x247",
+      "route": "unsupported"
+    },
+    {
+      "function": "WinSAT::MFMediaOp::Start",
+      "base": "0x14000000",
+      "CPUID": true,
+      "maximum_leaf": 0,
+      "MMX": true,
+      "flags": "0x202",
+      "route": "unsupported"
+    },
+    {
+      "function": "WinSAT::MFMediaOp::Start",
+      "base": "0x14000000",
+      "CPUID": true,
+      "maximum_leaf": 0,
+      "MMX": true,
+      "flags": "0x247",
+      "route": "unsupported"
+    },
+    {
+      "function": "WinSAT::MFMediaOp::Start",
+      "base": "0x14000000",
+      "CPUID": true,
+      "maximum_leaf": 1,
+      "MMX": false,
+      "flags": "0x202",
+      "route": "unsupported"
+    },
+    {
+      "function": "WinSAT::MFMediaOp::Start",
+      "base": "0x14000000",
+      "CPUID": true,
+      "maximum_leaf": 1,
+      "MMX": false,
+      "flags": "0x247",
+      "route": "unsupported"
+    },
+    {
+      "function": "WinSAT::MFMediaOp::Start",
+      "base": "0x14000000",
+      "CPUID": true,
+      "maximum_leaf": 1,
+      "MMX": true,
+      "flags": "0x202",
+      "route": "original_prologue"
+    },
+    {
+      "function": "WinSAT::MFMediaOp::Start",
+      "base": "0x14000000",
+      "CPUID": true,
+      "maximum_leaf": 1,
+      "MMX": true,
+      "flags": "0x247",
+      "route": "original_prologue"
+    }
+  ],
+  "scope": "Actual guard machine code; modeled EFLAGS.ID availability and CPUID results. Registers, flags, stack, object state, original import table, relocation, and original prologue verified. No guest OOBE integration test yet."
+}

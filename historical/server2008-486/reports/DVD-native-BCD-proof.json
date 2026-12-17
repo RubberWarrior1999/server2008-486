@@ -1,0 +1,12 @@
+{
+  "status": "pass",
+  "source_sha256": "b3357aa4b3fb0f1dc2a9acd5787d3be7a36d8494ac52b8d385699c376a76af90",
+  "path": "C:\\Users\\user\\Downloads\\server2008-486\\hives\\DVD-native",
+  "sha256": "d1fd7e4a88d9a5e0ec7587da858ce7d99765178fcd72c3b2a53b87e90b35bc45",
+  "only_expected_values_changed": true,
+  "devices_paths_defaults_and_inheritance_preserved": true,
+  "only_native_DVD_boot_wim_path_relocated": true,
+  "loaders": 3,
+  "profile": "native",
+  "host_BCD_or_registry_modified": false
+}

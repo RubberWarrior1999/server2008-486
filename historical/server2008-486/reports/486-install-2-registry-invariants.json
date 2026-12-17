@@ -1,0 +1,53 @@
+{
+  "status": "pass",
+  "native_account_defaults": {
+    "Administrator": 500,
+    "Guest": 501
+  },
+  "user_accounts_added": false,
+  "Npfs_defaults": [
+    {
+      "controlset": "ControlSet001",
+      "Npfs_aliases": {
+        "lsass": {
+          "type": 7,
+          "strings": [
+            "protected_storage",
+            "netlogon",
+            "lsarpc",
+            "samr"
+          ]
+        },
+        "ntsvcs": {
+          "type": 7,
+          "strings": [
+            "svcctl"
+          ]
+        }
+      }
+    },
+    {
+      "controlset": "ControlSet003",
+      "Npfs_aliases": {
+        "lsass": {
+          "type": 7,
+          "strings": [
+            "protected_storage",
+            "netlogon",
+            "lsarpc",
+            "samr"
+          ]
+        },
+        "ntsvcs": {
+          "type": 7,
+          "strings": [
+            "svcctl"
+          ]
+        }
+      }
+    }
+  ],
+  "hives_not_copied_from_other_OS": true,
+  "SOFTWARE_SAM_SECURITY_unchanged": true,
+  "only_SYSTEM_value_changed": "ControlSet*/Control/CrashControl/AutoReboot=0"
+}

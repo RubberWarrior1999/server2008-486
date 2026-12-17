@@ -1,0 +1,16 @@
+{
+  "dx2": "User resumed; Next accepted; source media found; PIDGENX validation under inspection",
+  "p24t_dynarec": "Two uninstrumented failures saved and closed; minimal diagnostic running",
+  "p24t_source_fix": "Separate interpreter control with empty sparse target; source path D:\\Sources recognized; Next pending verification",
+  "definitive_disks_untouched": true,
+  "utc": "2026-12-01T17:27:47.1756753Z",
+  "p24t_interpreter": "Closed by user after source-media/driver-selection warning",
+  "current_followup": {
+    "updated_utc": "2026-12-01T23:59:38.320625+00:00",
+    "interpreter": "First stage completed; second-stage boot observed in direct screenshot",
+    "legacy_dynarec": "Key validated, EULA and disk selection passed; user started installation; original Normal priority restored",
+    "new_dynarec_UMC_fixed": "Key validated, EULA and disk selection passed; user started installation",
+    "atomic_probe_cases": 11,
+    "full_installation_validated": false
+  }
+}

@@ -1,0 +1,321 @@
+{
+  "486": {
+    "ntdll.dll": {
+      "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\486-ntdll.dll",
+      "bytes": 1188352,
+      "sha256": "cf7345884443eb6e43c42b97c049c9f1b2900af535a576321e342e3e90c4ba03",
+      "source_sha256": "e461850e92402912f022817ad66d715ed37b1ac6badf915316a761f0bcb2c7d8",
+      "source_sha1": "8618f3b335cc467574cc13cab11a798f0b46eb23",
+      "component": "ntdll"
+    },
+    "ci.dll": {
+      "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\486-ci.dll",
+      "bytes": 610304,
+      "sha256": "19b1d516f206c2322bd4dea41c28cae6f73960efd295ec2f14d4a076e789600d",
+      "source_sha256": "0f6c82603b20fd118dc70040809294e6695df9a16bfe5016de2cff9f07d7c215",
+      "source_sha1": "610d6367d044e3cda1230a4778e332a450a051de",
+      "component": "ci"
+    },
+    "winload.exe": {
+      "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\486-winload.exe",
+      "bytes": 1044480,
+      "sha256": "6389221ab9640f4891e9289d29cdd6aff9f0920af536b7dcda4c2e7917ed1248",
+      "source_sha256": "4ac91d4633328da0da24c5c944f74132a9d882e013917c49e197b64a3a4bdee3",
+      "source_sha1": "da4b68d8fad5171af10f2166b5063ac0a475da06",
+      "component": "winload"
+    },
+    "mcupdate_GenuineIntel.dll": {
+      "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\486-mcupdate_GenuineIntel.dll",
+      "bytes": 438744,
+      "sha256": "99b79e47da70549696606247d6fd6b03e00ab550d36b6b48947c99eca75205cd",
+      "source_sha256": "582c8264dba6a2324b2d47bbf726adae52a3a45ae0bb2371b72209bb52331f23",
+      "source_sha1": "f259d71e1b7603214b0dfea62d0e27fc01c0b533",
+      "component": "mcupdate"
+    },
+    "bootmgr": {
+      "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\486-bootmgr",
+      "bytes": 328075,
+      "sha256": "807a90a8a7550bec842b0a696ada4cefaca244335f412603d2fd38d6b1494065",
+      "source_sha256": "2ade4419f61ebcfe6e5ebc74516fab76ffdeed1419d36f9c0744414aa32bf412",
+      "source_sha1": "bd45c3ed80cd3b3bdd0e57e83b1fa1a29340cfaf",
+      "component": "packed_bootmgr"
+    },
+    "nt486krn.exe": {
+      "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\nt486krn.exe",
+      "bytes": 3649024,
+      "sha256": "40293e8a65f414a42ae3c38d72ceac1e02aea7c8db28fe2eddb7b29fe8458f45",
+      "original_identity": "kernel",
+      "source_sha256": "45c9cb0604b9da7ba15e8824ff4b446064ab40ffa8412679a49ec16eaf36f7fc",
+      "private_alias": true
+    },
+    "hal486.dll": {
+      "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\hal486.dll",
+      "bytes": 211456,
+      "sha256": "5256b3e5452da0b1919009f1c749d38215a9d35f64e0cfb7d1525a1623f8ef19",
+      "original_identity": "hal",
+      "source_sha256": "84ea2181d16c1d971d7c719603bab2f003ad611305ba9029eddd6bbd1aea275d",
+      "private_alias": true
+    }
+  },
+  "native": {
+    "winload.exe": {
+      "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\native-winload.exe",
+      "bytes": 977920,
+      "sha256": "31d569084d6f56d4fb66d7f44381f861577024846f28c1829a9f73cbf70fb95b",
+      "source_sha256": "4ac91d4633328da0da24c5c944f74132a9d882e013917c49e197b64a3a4bdee3",
+      "source_sha1": "da4b68d8fad5171af10f2166b5063ac0a475da06",
+      "component": "winload"
+    },
+    "mcupdate_GenuineIntel.dll": {
+      "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\native-mcupdate_GenuineIntel.dll",
+      "bytes": 430592,
+      "sha256": "3582d41cbf971bdca70deed4ee00d8cfbcc56fa034bf6013560869d8cdfb62ee",
+      "source_sha256": "582c8264dba6a2324b2d47bbf726adae52a3a45ae0bb2371b72209bb52331f23",
+      "source_sha1": "f259d71e1b7603214b0dfea62d0e27fc01c0b533",
+      "component": "mcupdate"
+    },
+    "halnat.dll": {
+      "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\halnat.dll",
+      "bytes": 132608,
+      "sha256": "936aecd6a79621a65f59d520d0be4b3326e9f111e86de9f51956963adf3b8f37",
+      "source_sha256": "84ea2181d16c1d971d7c719603bab2f003ad611305ba9029eddd6bbd1aea275d",
+      "private_alias": true
+    },
+    "bootmgr": {
+      "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\native-bootmgr",
+      "bytes": 325921,
+      "sha256": "ac191622a5e07a1b740ed7b7ec45d721af0d5c1384d0014e320b71c31dd4333a",
+      "source_sha256": "2ade4419f61ebcfe6e5ebc74516fab76ffdeed1419d36f9c0744414aa32bf412",
+      "source_sha1": "bd45c3ed80cd3b3bdd0e57e83b1fa1a29340cfaf",
+      "component": "packed_bootmgr"
+    },
+    "BOOTNAT": {
+      "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\BOOTNAT",
+      "bytes": 325927,
+      "sha256": "563cfca7e57f58b1390546f5858972a695fa3f2e7202519eb456427d3035cbad"
+    }
+  },
+  "originals": {
+    "ci": {
+      "path": "$WORKSPACE/vista-486-plan-20261026\\fuentes-medios-etapa7\\0f6c82603b20fd11-ci.dll",
+      "sha256": "0f6c82603b20fd118dc70040809294e6695df9a16bfe5016de2cff9f07d7c215",
+      "bytes": 614376
+    },
+    "hal": {
+      "path": "$WORKSPACE/vista-486-plan-20261026\\fuentes-medios-etapa7\\84ea2181d16c1d97-halacpi.dll",
+      "sha256": "84ea2181d16c1d971d7c719603bab2f003ad611305ba9029eddd6bbd1aea275d",
+      "bytes": 140776
+    },
+    "mcupdate": {
+      "path": "$WORKSPACE/vista-486-plan-20261026\\fuentes-medios-etapa7\\582c8264dba6a232-mcupdate_GenuineIntel.dll",
+      "sha256": "582c8264dba6a2324b2d47bbf726adae52a3a45ae0bb2371b72209bb52331f23",
+      "bytes": 438744
+    },
+    "ntdll": {
+      "path": "$WORKSPACE/vista-486-plan-20261026\\fuentes-medios-etapa7\\e461850e92402912-ntdll.dll",
+      "sha256": "e461850e92402912f022817ad66d715ed37b1ac6badf915316a761f0bcb2c7d8",
+      "bytes": 1202168
+    },
+    "kernel": {
+      "path": "$WORKSPACE/vista-486-plan-20261026\\fuentes-medios-etapa7\\45c9cb0604b9da7b-ntoskrnl.exe",
+      "sha256": "45c9cb0604b9da7ba15e8824ff4b446064ab40ffa8412679a49ec16eaf36f7fc",
+      "bytes": 3549672
+    },
+    "winload": {
+      "path": "$WORKSPACE/vista-486-plan-20261026\\fuentes-medios-etapa7\\4ac91d4633328da0-winload.exe",
+      "sha256": "4ac91d4633328da0da24c5c944f74132a9d882e013917c49e197b64a3a4bdee3",
+      "bytes": 986600
+    },
+    "acpi": {
+      "path": "$WORKSPACE/vista-486-plan-20261026\\fuentes-medios-etapa7\\54b22ba63e1da616-acpi.sys",
+      "sha256": "54b22ba63e1da616b546992141b0c3117ba057283b8f60cb9bece203661febf3",
+      "bytes": 265688
+    },
+    "bcd": {
+      "path": "$WORKSPACE/vista-486-plan-20261026\\fuentes-medios-etapa7\\b3357aa4b3fb0f1d-BCD",
+      "sha256": "b3357aa4b3fb0f1dc2a9acd5787d3be7a36d8494ac52b8d385699c376a76af90",
+      "bytes": 262144
+    },
+    "packed_bootmgr": {
+      "path": "$WORKSPACE/vista-486-plan-20261026\\fuentes-medios-etapa7\\2ade4419f61ebcfe-bootmgr",
+      "sha256": "2ade4419f61ebcfe6e5ebc74516fab76ffdeed1419d36f9c0744414aa32bf412",
+      "bytes": 333257
+    }
+  },
+  "drivers": [
+    {
+      "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\dfsc.sys",
+      "bytes": 76800,
+      "sha256": "afcf117cf6d341243a01bbc24cb41d801253dde23bf0010e36a5e928e7c5e20b",
+      "name": "dfsc.sys",
+      "source_sha256": "d404ee45efc2557182ddd9c1b7244c10fc5ad3080a57cdfbf2c9d3b890f78852",
+      "source_sha1": "df43aa2803d9578fd14ace65cb701fd74078c1a3",
+      "direct_sites": 3,
+      "virtual_section_extent_corrected": true,
+      "site_manifest": "C:\\Users\\user\\Downloads\\vista-486-r13\\direct-driver-components.json"
+    },
+    {
+      "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\fltMgr.sys",
+      "bytes": 183296,
+      "sha256": "627053c1782845a8793df1a31033d81390b6e325d93c978909a5a7e7fdaeaa14",
+      "name": "fltMgr.sys",
+      "source_sha256": "82f8aa6ad2b5077898773d4a5814819eaf0e872ffd95894e06fedab6ee92cf99",
+      "source_sha1": "800de3b62a371105969369113b3e6e141801b0f5",
+      "direct_sites": 1,
+      "virtual_section_extent_corrected": true,
+      "site_manifest": "C:\\Users\\user\\Downloads\\vista-486-r13\\direct-driver-components.json"
+    },
+    {
+      "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\ksecdd.sys",
+      "bytes": 433152,
+      "sha256": "042c3b065d61a71a7bac0d04372f5d0192624d9bc7dd1d441841b445fe4f8374",
+      "name": "ksecdd.sys",
+      "source_sha256": "bf5db329ce017ea867c6e6ed00ecd5b7c75e185fc5bf82f15cdd5356487e7c81",
+      "source_sha1": "cb580ea3e16828c75b36f32058a984490bb23774",
+      "direct_sites": 2,
+      "virtual_section_extent_corrected": true,
+      "site_manifest": "C:\\Users\\user\\Downloads\\vista-486-r13\\direct-driver-components.json"
+    },
+    {
+      "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\mrxsmb20.sys",
+      "bytes": 80896,
+      "sha256": "ba8a4b884902c273c290e9118696228aa605263126bc64e19e7241b0f54afbce",
+      "name": "mrxsmb20.sys",
+      "source_sha256": "d0efcb665532fed28a4560aeb2d598ded3574c9822a79e4ad71d35525a00cc0d",
+      "source_sha1": "512d7281e370073e6f17566a45e335baeeeb57de",
+      "direct_sites": 11,
+      "virtual_section_extent_corrected": true,
+      "site_manifest": "C:\\Users\\user\\Downloads\\vista-486-r13\\direct-driver-components.json"
+    },
+    {
+      "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\netio.sys",
+      "bytes": 216064,
+      "sha256": "9dc470388115bb8af7fd4bfed0f3d347a82b7f55f5a8fbcbb9dd9cc4b710c2ad",
+      "name": "netio.sys",
+      "source_sha256": "4349cf595116cf9ab6a0f9d9b45f31d398d0eb3c1590111078af3d68b57ccd97",
+      "source_sha1": "d86b56289dadda2604ae884faf2d38feb7402af8",
+      "direct_sites": 1,
+      "virtual_section_extent_corrected": true,
+      "site_manifest": "C:\\Users\\user\\Downloads\\vista-486-r13\\direct-driver-components.json"
+    },
+    {
+      "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\ntfs.sys",
+      "bytes": 1077248,
+      "sha256": "d8babf037ef1e7dc5adaed9d4dba3b811d88569fd03adc6a59f5d113a089ed17",
+      "name": "ntfs.sys",
+      "source_sha256": "18c3d8c0f12761d3b7fc43d9413cf4c4cebf8ca9bec521381f40d241b35ea779",
+      "source_sha1": "beef20a9a8bd248b979f166aba3156ac323a6287",
+      "direct_sites": 39,
+      "virtual_section_extent_corrected": true,
+      "site_manifest": "C:\\Users\\user\\Downloads\\vista-486-r13\\direct-driver-components.json"
+    },
+    {
+      "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\tcpip.sys",
+      "bytes": 890368,
+      "sha256": "dee05718f57ba7fc0f098b94df117dd87cd6ce6aebaf9b84f8189ca87d44cda5",
+      "name": "tcpip.sys",
+      "source_sha256": "cdca7dce68943c09b147b63243ed5c499bb27b5d6e46b3ddabec857272bc1306",
+      "source_sha1": "3d6e57fd02dac53b895e08ae8fafed9ef3443991",
+      "direct_sites": 30,
+      "virtual_section_extent_corrected": true,
+      "site_manifest": "C:\\Users\\user\\Downloads\\vista-486-r13\\direct-driver-components.json"
+    },
+    {
+      "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\wanarp.sys",
+      "bytes": 64000,
+      "sha256": "e1d52c8ef63a0219934174fc56ce836405816143fa5b33de1ef42dfbfc471e84",
+      "name": "wanarp.sys",
+      "source_sha256": "350addcefaa33e301027cfea8dde703f6fbd6e53624598cb2e7b671b9e48f7cc",
+      "source_sha1": "7e68d1f036daedd43e990939b869f98c93150736",
+      "direct_sites": 8,
+      "virtual_section_extent_corrected": true,
+      "site_manifest": "C:\\Users\\user\\Downloads\\vista-486-r13\\direct-driver-components.json"
+    },
+    {
+      "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\Netft.sys",
+      "bytes": 64512,
+      "sha256": "5040671c117e11e60fd6b0fe2ac44fdeecaf08a1a74be02283464377a97ad44d",
+      "name": "Netft.sys",
+      "source_sha256": "511e00a3de01ed7ca7da2df94b22ab5e67722828c065e1f0ceaad277f1384052",
+      "source_sha1": "6d304bb04fca129066618b7158efad9a6b8d8c8c",
+      "direct_sites": 13,
+      "virtual_section_extent_corrected": true,
+      "site_manifest": "C:\\Users\\user\\Downloads\\vista-486-r13\\direct-driver-components.json"
+    },
+    {
+      "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\srvnet.sys",
+      "bytes": 100352,
+      "sha256": "80b5758e24ff5e697c32a32779ac69d3433a80c56a638b88b7ffcb943cd4e7d6",
+      "name": "srvnet.sys",
+      "source_sha256": "c5eeb8dbb7969766002fa7230be3fd5d6364cd64269b21507f0b74eb263c0a98",
+      "source_sha1": "daf184435675a80af30be1b5dbdee96e42aa555d",
+      "direct_sites": 2,
+      "virtual_section_extent_corrected": true,
+      "site_manifest": "C:\\Users\\user\\Downloads\\vista-486-r13\\direct-driver-components.json"
+    },
+    {
+      "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\pacer.sys",
+      "bytes": 76288,
+      "sha256": "7cf4a3db4b862626b79f9b9ec8a75dba42513b1996cd6906da3cda5cb2446f25",
+      "name": "pacer.sys",
+      "source_sha256": "4dde5ec0c721b22e1d7d55ed3514b60ea07435c232a3a931bb49c7f486b52c18",
+      "source_sha1": "3d78798ae34a866ce20bf679d27e5b46d71bb29e",
+      "direct_sites": 3,
+      "virtual_section_extent_corrected": true,
+      "site_manifest": "C:\\Users\\user\\Downloads\\vista-486-r13\\direct-driver-components.json"
+    },
+    {
+      "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\dxgkrnl.sys",
+      "bytes": 648704,
+      "sha256": "9d6b84a5dc235082e02d915c2528647067102ce0b133144af98f2c9140ed2b39",
+      "name": "dxgkrnl.sys",
+      "source_sha256": "fbe0426e51b83dd973ec08aba4e69e99f54b1c44995e0fd42b68a07549d52d7f",
+      "source_sha1": "fc7df29a49909c6347cecbd34b38854e29d268b3",
+      "direct_sites": 21,
+      "virtual_section_extent_corrected": true,
+      "site_manifest": "C:\\Users\\user\\Downloads\\vista-486-r13\\direct-driver-components.json"
+    },
+    {
+      "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\ipnat.sys",
+      "bytes": 102400,
+      "sha256": "64b5923e08f101d396dfccc76d85c712778dba5383b7f8fde314a99ca86cb2a6",
+      "name": "ipnat.sys",
+      "source_sha256": "8b1ed1314e4c6623824dd6b9c15a0f7f996f4d243bf0b305421251be40850907",
+      "source_sha1": "3c5f17b4e503820e4c7c843cd43fdc53525aa64e",
+      "direct_sites": 1,
+      "virtual_section_extent_corrected": true,
+      "site_manifest": "C:\\Users\\user\\Downloads\\vista-486-r13\\direct-driver-components.json"
+    },
+    {
+      "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\http.sys",
+      "bytes": 402944,
+      "sha256": "df01db6f2e960c866e5d744582e961fc9829147b4ad8f0d22234f9ed766582d9",
+      "name": "http.sys",
+      "source_sha256": "14943818c4426d5708fae85181db4b4d4c8cb235e52f9bef9ab5e7d38aadb944",
+      "source_sha1": "c58aa72795232fae5d970d8df7def20daff16561",
+      "direct_sites": 15,
+      "virtual_section_extent_corrected": true,
+      "site_manifest": "C:\\Users\\user\\Downloads\\vista-486-r13\\direct-driver-components.json"
+    },
+    {
+      "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\drivers\\ecache.sys",
+      "bytes": 134656,
+      "sha256": "31d750fd18ef4fe56a617f944dd723faa87e5f0f2e2bff819985806c3af8f5a7",
+      "name": "ecache.sys",
+      "source_sha256": "f3e9cf5d8e9124cb06f08454c5f0e510de19a92780151fb2f8a58a0905d59b8f",
+      "source_sha1": "154cbfc07bcb327e1504137cffdfd090a339aff1",
+      "direct_sites": 30,
+      "virtual_section_extent_corrected": true,
+      "site_manifest": "C:\\Users\\user\\Downloads\\vista-486-r13\\direct-driver-components.json"
+    }
+  ],
+  "bootstrap": {
+    "source": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\bin\\ACPIBOOT.IMG",
+    "bytes": 33562624,
+    "sha256": "4093a825fdb1ea3712a4cda620783ed9c124df7f263e747c8e1066fbf788c702",
+    "menu": "timeout 5\ndefault 0\ntitle Automatic start or install - Server 2008 CPU profile\nerrorcheck off\nfind --ignore-floppies --ignore-cd --set-root /BOOTMGR && chainloader /BOOTMGR && boot\nerrorcheck on\ncdrom --init\nmap --hook\nroot (cd0)\ncheckrange 2:6 checktype && chainloader /BOOTNAT && boot\ncheckrange 1 checktype && chainloader /BOOTMGR && boot\n\ntitle Install Windows Server 2008 Enterprise - automatic CPU profile\ncdrom --init\nmap --hook\nroot (cd0)\ncheckrange 2:6 checktype && chainloader /BOOTNAT && boot\ncheckrange 1 checktype && chainloader /BOOTMGR && boot\n\ntitle Start an installed Windows only\nfind --ignore-floppies --ignore-cd --set-root /BOOTMGR\nchainloader /BOOTMGR\nboot\n",
+    "source_sha256": "9c1076a6ce7579b1d339a31b6ac81bd31454a0e929856eec3bf9631321c685d7",
+    "CPU_selector_and_no_CR4_core_preserved": true,
+    "HOT433A_ACPI_tables_unchanged": true
+  }
+}

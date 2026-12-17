@@ -1,0 +1,26 @@
+{
+  "source_sha256": "582c8264dba6a2324b2d47bbf726adae52a3a45ae0bb2371b72209bb52331f23",
+  "sha256": "3582d41cbf971bdca70deed4ee00d8cfbcc56fa034bf6013560869d8cdfb62ee",
+  "bytes": 430592,
+  "hook_rva": "0x4066",
+  "original_bytes": "9d5b5e5fc3",
+  "guard_rva": "0x70000",
+  "detector_entry_rva": "0x4008",
+  "native_caller_rva": "0x434c",
+  "native_unsupported_branch_rva": "0x447c",
+  "fault_WRMSR_rva": "0x4084",
+  "fault_MSR": "0x8b",
+  "rule": "base family <6: existing unsupported CPU path; base family >=6: original signature",
+  "native_CPUID_preserved": true,
+  "MSR_instructions_unmodified": true,
+  "stale_certificate_gaps_removed": [
+    {
+      "offset": 430080,
+      "bytes": 8704,
+      "sha256": "627c3c715db70a3995a44ed5d3cb8be590f29dd545002b4324e6bae08cf442ee"
+    }
+  ],
+  "source": "reports/native-p24t-0x78-analysis.json",
+  "runtime_validated": false,
+  "path": "$WORKSPACE/vista-486-r13\\native\\mcupdate_GenuineIntel.dll"
+}

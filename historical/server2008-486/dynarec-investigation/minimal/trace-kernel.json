@@ -1,0 +1,28 @@
+{
+  "status": "built",
+  "path": "C:\\Users\\user\\Downloads\\server2008-486\\dynarec-investigation\\minimal\\ntoskrnl-lsass-trace.exe",
+  "sha256": "10a29b1b2fbee58e685d994a18fe242c6e521c7e42262b38f1ed78f366a513d4",
+  "source_sha256": "45c9cb0604b9da7ba15e8824ff4b446064ab40ffa8412679a49ec16eaf36f7fc",
+  "hooks": [
+    {
+      "name": "KiDispatchException",
+      "event": 1,
+      "rva": 204237,
+      "trampoline": 929104,
+      "length": 5
+    }
+  ],
+  "hold_rva": 929162,
+  "labels": {
+    "hold": 929162,
+    "done": 929164
+  },
+  "cave_rva": 929104,
+  "cave_bytes": 72,
+  "original_file_size": 3549672,
+  "image_size": 3846144,
+  "image_size_unchanged": true,
+  "diagnostic_only": true,
+  "section_layout_unchanged": true,
+  "cave_admission": "Nonpageable .text INT3 padding after transfer; no known direct/export/entry target or relocation; indirect reachability not proved"
+}

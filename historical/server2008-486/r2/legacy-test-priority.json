@@ -1,0 +1,11 @@
+{
+  "created_filetime": 134406261997165857,
+  "utc": "2026-12-01T21:20:26.0728982Z",
+  "current_priority": "BelowNormal",
+  "executable_sha256": "0d2b78eca5bde637655d8b326f1a176d3d8590023c68f08dc30c7f9b2bcd68df",
+  "pid": 19240,
+  "previous_priority": "Normal",
+  "reason": "Reduce contention from the prolonged legacy validation trial; preserve guest state",
+  "restored_priority": "Normal",
+  "restored_utc": "2026-12-01T23:52:25.8991366Z"
+}

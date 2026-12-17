@@ -1,0 +1,13 @@
+{
+  "source": "$WORKSPACE/vista-overdrive-acpi\\tools\\root\\usr\\lib\\grub\\i386-pc\\relocator.mod",
+  "source_sha256": "39ab54821ee97b2ec233958d118cd6c0a8c83c85bddca5cdbc860ceea41b177d",
+  "file_offset": 1030,
+  "text_section_offset": 978,
+  "before": "0f20e083e0df0f22e0",
+  "after": "909090909090909090",
+  "patched_sha256": "54ed278ba81dcbdb0c35537299e4cdccc0c56eff0b9961999288577d1765cc75",
+  "runtime_fault_address": "0x8092",
+  "profile": "i386 BIOS, RAM below4GiB, PAE never enabled; no x86_64/PAE boot",
+  "native_PAE_handoff_supported": false,
+  "boot_validated": false
+}

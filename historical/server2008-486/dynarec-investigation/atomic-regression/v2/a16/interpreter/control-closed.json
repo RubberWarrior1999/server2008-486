@@ -1,0 +1,6 @@
+{
+  "pid": 27024,
+  "utc": "2026-12-01T18:40:32.4965029Z",
+  "other_VMs_not_stopped": true,
+  "reason": "Closed completed diskless regression; result preserved"
+}

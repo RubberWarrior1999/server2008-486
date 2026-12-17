@@ -1,0 +1,2493 @@
+{
+  "status": "pass",
+  "candidate_sha256": "4b017967acb9050079a14a250497d968329b2f75ebfa0947103e0ee7a87ebfdc",
+  "wrapper_cases": [
+    {
+      "base": "0x400000",
+      "options": 0,
+      "already_ready": false,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "phase2",
+        "mark-untrusted"
+      ],
+      "native_failure_not_forged_as_success": true,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x400000",
+      "options": 0,
+      "already_ready": false,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "phase2",
+        "mark-untrusted"
+      ],
+      "native_failure_not_forged_as_success": true,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x400000",
+      "options": 0,
+      "already_ready": false,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "phase2",
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x400000",
+      "options": 0,
+      "already_ready": false,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "phase2",
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x400000",
+      "options": 0,
+      "already_ready": false,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "phase2",
+        "mark-untrusted"
+      ],
+      "native_failure_not_forged_as_success": true,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x400000",
+      "options": 0,
+      "already_ready": false,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "phase2",
+        "mark-untrusted"
+      ],
+      "native_failure_not_forged_as_success": true,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x400000",
+      "options": 0,
+      "already_ready": false,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "phase2",
+        "mark-untrusted"
+      ],
+      "native_failure_not_forged_as_success": true,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x400000",
+      "options": 0,
+      "already_ready": false,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "phase2",
+        "mark-untrusted"
+      ],
+      "native_failure_not_forged_as_success": true,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x400000",
+      "options": 0,
+      "already_ready": false,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "phase2",
+        "mark-untrusted"
+      ],
+      "native_failure_not_forged_as_success": true,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x400000",
+      "options": 0,
+      "already_ready": false,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "phase2",
+        "mark-untrusted"
+      ],
+      "native_failure_not_forged_as_success": true,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x400000",
+      "options": 0,
+      "already_ready": false,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "phase2",
+        "mark-untrusted"
+      ],
+      "native_failure_not_forged_as_success": true,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x400000",
+      "options": 0,
+      "already_ready": false,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "phase2",
+        "mark-untrusted"
+      ],
+      "native_failure_not_forged_as_success": true,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x400000",
+      "options": 0,
+      "already_ready": true,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x400000",
+      "options": 0,
+      "already_ready": true,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x400000",
+      "options": 0,
+      "already_ready": true,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x400000",
+      "options": 0,
+      "already_ready": true,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x400000",
+      "options": 0,
+      "already_ready": true,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x400000",
+      "options": 0,
+      "already_ready": true,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x400000",
+      "options": 0,
+      "already_ready": true,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x400000",
+      "options": 0,
+      "already_ready": true,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x400000",
+      "options": 0,
+      "already_ready": true,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x400000",
+      "options": 0,
+      "already_ready": true,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x400000",
+      "options": 0,
+      "already_ready": true,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x400000",
+      "options": 0,
+      "already_ready": true,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x400000",
+      "options": 4,
+      "already_ready": false,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x400000",
+      "options": 4,
+      "already_ready": false,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x400000",
+      "options": 4,
+      "already_ready": false,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x400000",
+      "options": 4,
+      "already_ready": false,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x400000",
+      "options": 4,
+      "already_ready": false,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x400000",
+      "options": 4,
+      "already_ready": false,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x400000",
+      "options": 4,
+      "already_ready": false,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x400000",
+      "options": 4,
+      "already_ready": false,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x400000",
+      "options": 4,
+      "already_ready": false,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x400000",
+      "options": 4,
+      "already_ready": false,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x400000",
+      "options": 4,
+      "already_ready": false,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x400000",
+      "options": 4,
+      "already_ready": false,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x400000",
+      "options": 4,
+      "already_ready": true,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x400000",
+      "options": 4,
+      "already_ready": true,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x400000",
+      "options": 4,
+      "already_ready": true,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x400000",
+      "options": 4,
+      "already_ready": true,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x400000",
+      "options": 4,
+      "already_ready": true,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x400000",
+      "options": 4,
+      "already_ready": true,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x400000",
+      "options": 4,
+      "already_ready": true,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x400000",
+      "options": 4,
+      "already_ready": true,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x400000",
+      "options": 4,
+      "already_ready": true,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x400000",
+      "options": 4,
+      "already_ready": true,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x400000",
+      "options": 4,
+      "already_ready": true,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x400000",
+      "options": 4,
+      "already_ready": true,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x400000",
+      "options": 6,
+      "already_ready": false,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x400000",
+      "options": 6,
+      "already_ready": false,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x400000",
+      "options": 6,
+      "already_ready": false,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x400000",
+      "options": 6,
+      "already_ready": false,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x400000",
+      "options": 6,
+      "already_ready": false,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x400000",
+      "options": 6,
+      "already_ready": false,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x400000",
+      "options": 6,
+      "already_ready": false,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x400000",
+      "options": 6,
+      "already_ready": false,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x400000",
+      "options": 6,
+      "already_ready": false,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x400000",
+      "options": 6,
+      "already_ready": false,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x400000",
+      "options": 6,
+      "already_ready": false,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x400000",
+      "options": 6,
+      "already_ready": false,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x400000",
+      "options": 6,
+      "already_ready": true,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x400000",
+      "options": 6,
+      "already_ready": true,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x400000",
+      "options": 6,
+      "already_ready": true,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x400000",
+      "options": 6,
+      "already_ready": true,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x400000",
+      "options": 6,
+      "already_ready": true,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x400000",
+      "options": 6,
+      "already_ready": true,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x400000",
+      "options": 6,
+      "already_ready": true,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x400000",
+      "options": 6,
+      "already_ready": true,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x400000",
+      "options": 6,
+      "already_ready": true,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x400000",
+      "options": 6,
+      "already_ready": true,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x400000",
+      "options": 6,
+      "already_ready": true,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x400000",
+      "options": 6,
+      "already_ready": true,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x400000",
+      "options": 8,
+      "already_ready": false,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "phase2",
+        "mark-untrusted"
+      ],
+      "native_failure_not_forged_as_success": true,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x400000",
+      "options": 8,
+      "already_ready": false,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "phase2",
+        "mark-untrusted"
+      ],
+      "native_failure_not_forged_as_success": true,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x400000",
+      "options": 8,
+      "already_ready": false,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "phase2",
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x400000",
+      "options": 8,
+      "already_ready": false,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "phase2",
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x400000",
+      "options": 8,
+      "already_ready": false,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "phase2",
+        "mark-untrusted"
+      ],
+      "native_failure_not_forged_as_success": true,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x400000",
+      "options": 8,
+      "already_ready": false,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "phase2",
+        "mark-untrusted"
+      ],
+      "native_failure_not_forged_as_success": true,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x400000",
+      "options": 8,
+      "already_ready": false,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "phase2",
+        "mark-untrusted"
+      ],
+      "native_failure_not_forged_as_success": true,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x400000",
+      "options": 8,
+      "already_ready": false,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "phase2",
+        "mark-untrusted"
+      ],
+      "native_failure_not_forged_as_success": true,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x400000",
+      "options": 8,
+      "already_ready": false,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "phase2",
+        "mark-untrusted"
+      ],
+      "native_failure_not_forged_as_success": true,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x400000",
+      "options": 8,
+      "already_ready": false,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "phase2",
+        "mark-untrusted"
+      ],
+      "native_failure_not_forged_as_success": true,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x400000",
+      "options": 8,
+      "already_ready": false,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "phase2",
+        "mark-untrusted"
+      ],
+      "native_failure_not_forged_as_success": true,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x400000",
+      "options": 8,
+      "already_ready": false,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "phase2",
+        "mark-untrusted"
+      ],
+      "native_failure_not_forged_as_success": true,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x400000",
+      "options": 8,
+      "already_ready": true,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x400000",
+      "options": 8,
+      "already_ready": true,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x400000",
+      "options": 8,
+      "already_ready": true,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x400000",
+      "options": 8,
+      "already_ready": true,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x400000",
+      "options": 8,
+      "already_ready": true,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x400000",
+      "options": 8,
+      "already_ready": true,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x400000",
+      "options": 8,
+      "already_ready": true,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x400000",
+      "options": 8,
+      "already_ready": true,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x400000",
+      "options": 8,
+      "already_ready": true,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x400000",
+      "options": 8,
+      "already_ready": true,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x400000",
+      "options": 8,
+      "already_ready": true,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x400000",
+      "options": 8,
+      "already_ready": true,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 0,
+      "already_ready": false,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "phase2",
+        "mark-untrusted"
+      ],
+      "native_failure_not_forged_as_success": true,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 0,
+      "already_ready": false,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "phase2",
+        "mark-untrusted"
+      ],
+      "native_failure_not_forged_as_success": true,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 0,
+      "already_ready": false,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "phase2",
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 0,
+      "already_ready": false,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "phase2",
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 0,
+      "already_ready": false,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "phase2",
+        "mark-untrusted"
+      ],
+      "native_failure_not_forged_as_success": true,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 0,
+      "already_ready": false,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "phase2",
+        "mark-untrusted"
+      ],
+      "native_failure_not_forged_as_success": true,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 0,
+      "already_ready": false,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "phase2",
+        "mark-untrusted"
+      ],
+      "native_failure_not_forged_as_success": true,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 0,
+      "already_ready": false,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "phase2",
+        "mark-untrusted"
+      ],
+      "native_failure_not_forged_as_success": true,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 0,
+      "already_ready": false,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "phase2",
+        "mark-untrusted"
+      ],
+      "native_failure_not_forged_as_success": true,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 0,
+      "already_ready": false,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "phase2",
+        "mark-untrusted"
+      ],
+      "native_failure_not_forged_as_success": true,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 0,
+      "already_ready": false,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "phase2",
+        "mark-untrusted"
+      ],
+      "native_failure_not_forged_as_success": true,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 0,
+      "already_ready": false,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "phase2",
+        "mark-untrusted"
+      ],
+      "native_failure_not_forged_as_success": true,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 0,
+      "already_ready": true,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 0,
+      "already_ready": true,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 0,
+      "already_ready": true,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 0,
+      "already_ready": true,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 0,
+      "already_ready": true,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 0,
+      "already_ready": true,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 0,
+      "already_ready": true,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 0,
+      "already_ready": true,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 0,
+      "already_ready": true,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 0,
+      "already_ready": true,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 0,
+      "already_ready": true,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 0,
+      "already_ready": true,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 4,
+      "already_ready": false,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 4,
+      "already_ready": false,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 4,
+      "already_ready": false,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 4,
+      "already_ready": false,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 4,
+      "already_ready": false,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 4,
+      "already_ready": false,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 4,
+      "already_ready": false,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 4,
+      "already_ready": false,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 4,
+      "already_ready": false,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 4,
+      "already_ready": false,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 4,
+      "already_ready": false,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 4,
+      "already_ready": false,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 4,
+      "already_ready": true,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 4,
+      "already_ready": true,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 4,
+      "already_ready": true,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 4,
+      "already_ready": true,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 4,
+      "already_ready": true,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 4,
+      "already_ready": true,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 4,
+      "already_ready": true,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 4,
+      "already_ready": true,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 4,
+      "already_ready": true,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 4,
+      "already_ready": true,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 4,
+      "already_ready": true,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 4,
+      "already_ready": true,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 6,
+      "already_ready": false,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 6,
+      "already_ready": false,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 6,
+      "already_ready": false,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 6,
+      "already_ready": false,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 6,
+      "already_ready": false,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 6,
+      "already_ready": false,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 6,
+      "already_ready": false,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 6,
+      "already_ready": false,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 6,
+      "already_ready": false,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 6,
+      "already_ready": false,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 6,
+      "already_ready": false,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 6,
+      "already_ready": false,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 6,
+      "already_ready": true,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 6,
+      "already_ready": true,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 6,
+      "already_ready": true,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 6,
+      "already_ready": true,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 6,
+      "already_ready": true,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 6,
+      "already_ready": true,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 6,
+      "already_ready": true,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 6,
+      "already_ready": true,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 6,
+      "already_ready": true,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 6,
+      "already_ready": true,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 6,
+      "already_ready": true,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 6,
+      "already_ready": true,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 8,
+      "already_ready": false,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "phase2",
+        "mark-untrusted"
+      ],
+      "native_failure_not_forged_as_success": true,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 8,
+      "already_ready": false,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "phase2",
+        "mark-untrusted"
+      ],
+      "native_failure_not_forged_as_success": true,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 8,
+      "already_ready": false,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "phase2",
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 8,
+      "already_ready": false,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "phase2",
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 8,
+      "already_ready": false,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "phase2",
+        "mark-untrusted"
+      ],
+      "native_failure_not_forged_as_success": true,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 8,
+      "already_ready": false,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "phase2",
+        "mark-untrusted"
+      ],
+      "native_failure_not_forged_as_success": true,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 8,
+      "already_ready": false,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "phase2",
+        "mark-untrusted"
+      ],
+      "native_failure_not_forged_as_success": true,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 8,
+      "already_ready": false,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "phase2",
+        "mark-untrusted"
+      ],
+      "native_failure_not_forged_as_success": true,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 8,
+      "already_ready": false,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "phase2",
+        "mark-untrusted"
+      ],
+      "native_failure_not_forged_as_success": true,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 8,
+      "already_ready": false,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "phase2",
+        "mark-untrusted"
+      ],
+      "native_failure_not_forged_as_success": true,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 8,
+      "already_ready": false,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "phase2",
+        "mark-untrusted"
+      ],
+      "native_failure_not_forged_as_success": true,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 8,
+      "already_ready": false,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "phase2",
+        "mark-untrusted"
+      ],
+      "native_failure_not_forged_as_success": true,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 8,
+      "already_ready": true,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 8,
+      "already_ready": true,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 8,
+      "already_ready": true,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 8,
+      "already_ready": true,
+      "initializer_status": "0x0",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 8,
+      "already_ready": true,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 8,
+      "already_ready": true,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 8,
+      "already_ready": true,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 8,
+      "already_ready": true,
+      "initializer_status": "0xc0000017",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 8,
+      "already_ready": true,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 8,
+      "already_ready": true,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": false,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 8,
+      "already_ready": true,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x202"
+    },
+    {
+      "base": "0x81c68000",
+      "options": 8,
+      "already_ready": true,
+      "initializer_status": "0xc000000d",
+      "initializer_sets_callbacks": true,
+      "calls": [
+        "load-GRL"
+      ],
+      "native_failure_not_forged_as_success": false,
+      "flags": "0x246"
+    }
+  ],
+  "original_regressions": [
+    {
+      "base": "0x400000",
+      "original_catalog_null_read_reproduced": true,
+      "phase2_not_called_before_GRL": true
+    },
+    {
+      "base": "0x81c68000",
+      "original_catalog_null_read_reproduced": true,
+      "phase2_not_called_before_GRL": true
+    }
+  ],
+  "native_phase2_cases": [
+    {
+      "base": "0x400000",
+      "config_status": "0x0",
+      "revocation_status": "0x0",
+      "actual_native_phase2_executed": true,
+      "actual_native_MinCrypK_initializer_executed": true,
+      "returned_status": "0x0",
+      "callbacks_ready": true,
+      "modeled_OS_boundaries": [
+        "config",
+        "EtwRegister",
+        "resource",
+        "revocation-I/O",
+        "PE-state"
+      ]
+    },
+    {
+      "base": "0x400000",
+      "config_status": "0x0",
+      "revocation_status": "0xc0000017",
+      "actual_native_phase2_executed": true,
+      "actual_native_MinCrypK_initializer_executed": true,
+      "returned_status": "0xc0000017",
+      "callbacks_ready": false,
+      "modeled_OS_boundaries": [
+        "config",
+        "EtwRegister",
+        "resource",
+        "revocation-I/O",
+        "cleanup",
+        "EtwUnregister"
+      ]
+    },
+    {
+      "base": "0x400000",
+      "config_status": "0xc0000034",
+      "revocation_status": "0x0",
+      "actual_native_phase2_executed": true,
+      "actual_native_MinCrypK_initializer_executed": false,
+      "returned_status": "0xc0000034",
+      "callbacks_ready": false,
+      "modeled_OS_boundaries": [
+        "config",
+        "cleanup"
+      ]
+    },
+    {
+      "base": "0x400000",
+      "config_status": "0xc0000034",
+      "revocation_status": "0xc0000017",
+      "actual_native_phase2_executed": true,
+      "actual_native_MinCrypK_initializer_executed": false,
+      "returned_status": "0xc0000034",
+      "callbacks_ready": false,
+      "modeled_OS_boundaries": [
+        "config",
+        "cleanup"
+      ]
+    },
+    {
+      "base": "0x81c68000",
+      "config_status": "0x0",
+      "revocation_status": "0x0",
+      "actual_native_phase2_executed": true,
+      "actual_native_MinCrypK_initializer_executed": true,
+      "returned_status": "0x0",
+      "callbacks_ready": true,
+      "modeled_OS_boundaries": [
+        "config",
+        "EtwRegister",
+        "resource",
+        "revocation-I/O",
+        "PE-state"
+      ]
+    },
+    {
+      "base": "0x81c68000",
+      "config_status": "0x0",
+      "revocation_status": "0xc0000017",
+      "actual_native_phase2_executed": true,
+      "actual_native_MinCrypK_initializer_executed": true,
+      "returned_status": "0xc0000017",
+      "callbacks_ready": false,
+      "modeled_OS_boundaries": [
+        "config",
+        "EtwRegister",
+        "resource",
+        "revocation-I/O",
+        "cleanup",
+        "EtwUnregister"
+      ]
+    },
+    {
+      "base": "0x81c68000",
+      "config_status": "0xc0000034",
+      "revocation_status": "0x0",
+      "actual_native_phase2_executed": true,
+      "actual_native_MinCrypK_initializer_executed": false,
+      "returned_status": "0xc0000034",
+      "callbacks_ready": false,
+      "modeled_OS_boundaries": [
+        "config",
+        "cleanup"
+      ]
+    },
+    {
+      "base": "0x81c68000",
+      "config_status": "0xc0000034",
+      "revocation_status": "0xc0000017",
+      "actual_native_phase2_executed": true,
+      "actual_native_MinCrypK_initializer_executed": false,
+      "returned_status": "0xc0000034",
+      "callbacks_ready": false,
+      "modeled_OS_boundaries": [
+        "config",
+        "cleanup"
+      ]
+    }
+  ],
+  "CPU_model": "486",
+  "OS_dependencies_modeled_not_full_Windows": true,
+  "runtime_installation_validated": false
+}

@@ -1,0 +1,21 @@
+{
+  "utc": "2026-12-01T20:59:55.373989+00:00",
+  "pid": 7336,
+  "engine": "new-fixed-umc",
+  "read_only": true,
+  "status": "pass",
+  "observations": [
+    {
+      "RAM_base": "0x1f5130f0000",
+      "status_code": 1,
+      "page_faults": 1,
+      "EAX_at_fault": "0x11223344",
+      "EDX_at_fault": "0x55667788",
+      "fault_EIP": "0x7d46",
+      "page_fault_error": "0x0",
+      "CR2": "0x201000",
+      "expected_EIP": "0x7d46"
+    }
+  ],
+  "suite": "atomic"
+}

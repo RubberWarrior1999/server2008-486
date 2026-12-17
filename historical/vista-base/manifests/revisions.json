@@ -1,0 +1,51 @@
+[
+  {
+    "revision": "r14-cpu-auto",
+    "filename": "Windows-Vista-SP2-x86-486-Pentium-ACPI-r14-cpu-auto.iso",
+    "bytes": 5424031744,
+    "sha256": "17da02ec04dcd3e0afdbe0cb22e46341a16693b02c06a06afc76cab524878701",
+    "payload_files": 739
+  },
+  {
+    "revision": "r14-rc2-cpu-auto",
+    "filename": "Windows-Vista-SP2-x86-486-Pentium-ACPI-r14-rc2-cpu-auto.iso",
+    "bytes": 5424322560,
+    "sha256": "381fdcbe044170523b3fa0eb3fa1612f32e775703f7c97df6244c24f8fa44721",
+    "payload_files": 739
+  },
+  {
+    "revision": "rc2",
+    "filename": "Windows-Vista-SP2-x86-486-ACPI-r13-rc2.iso",
+    "bytes": 2833250304,
+    "sha256": "c9ac95faa595b61aac0f62a32e8d508b817e4b599b660d9e73ae8150ab28caf8",
+    "payload_files": 730
+  },
+  {
+    "revision": "rc3",
+    "filename": "Windows-Vista-SP2-x86-486-ACPI-r13-rc3.iso",
+    "bytes": 2833250304,
+    "sha256": "9b8b5c4f9c8fbec50838f20b6aaf24ec47e00c324d57d98ab269d4f0abf9ed72",
+    "payload_files": 731
+  },
+  {
+    "revision": "rc4",
+    "filename": "Windows-Vista-SP2-x86-486-ACPI-r13-rc4.iso",
+    "bytes": 2833242112,
+    "sha256": "9762fbdd77af18c54ad68ebd8ad647b33ae04987fcf283d457a25fcdc61c9335",
+    "payload_files": 732
+  },
+  {
+    "revision": "rc5",
+    "filename": "Windows-Vista-SP2-x86-486-ACPI-r13-rc5.iso",
+    "bytes": 2833244160,
+    "sha256": "3466bbd6d543c3e2a0578c56f263d06105ff8ef48dba358fd5eada9ae5a30821",
+    "payload_files": 733
+  },
+  {
+    "revision": "iso",
+    "filename": "Windows-Vista-SP2-x86-486-ACPI-r13.iso",
+    "bytes": 2833250304,
+    "sha256": "d3275b5158611039f1306395df482cd144a46d2a249088fd1009445b62732da0",
+    "payload_files": 730
+  }
+]

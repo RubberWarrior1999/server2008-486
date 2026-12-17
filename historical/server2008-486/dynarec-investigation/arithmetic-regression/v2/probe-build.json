@@ -1,0 +1,13 @@
+{
+  "image": "C:\\Users\\user\\Downloads\\server2008-486\\dynarec-investigation\\arithmetic-regression\\v2\\mul-adc-bigint.img",
+  "sha256": "eabc5aad3991528df2d523c06407ee3f133ac3c54456e89d1b56765678106828",
+  "record_magic": "S08MUL64",
+  "suite": "arithmetic",
+  "cases": 64,
+  "repetitions": 256,
+  "products": 16384,
+  "oracle": "Python exact integer multiplication",
+  "source_sha256": "6383d846815a3a47003de34e8d8163f1de03a3b7fc642da0969f537a44547565",
+  "hard_disks_required": false,
+  "timing": true
+}

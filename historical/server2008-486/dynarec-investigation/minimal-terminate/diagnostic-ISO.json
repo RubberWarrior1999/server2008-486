@@ -1,0 +1,9 @@
+{
+  "status": "pass",
+  "ISO": "C:\\Users\\user\\Downloads\\server2008-486\\dynarec-investigation\\minimal-terminate\\Server2008-native-LSASS-diagnostic.iso",
+  "sha256": "77c6a6629536c7e5b5d5b155ad1438240cba6e4ef283c3f8a185e8a40b347f65",
+  "bytes": 3475216384,
+  "diagnostic_only": true,
+  "only_ISO_payload_changed": "/NATIVEX/boot.wim",
+  "verified_files": 795
+}

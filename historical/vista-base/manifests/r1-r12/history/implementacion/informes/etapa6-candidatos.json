@@ -1,0 +1,1332 @@
+{
+  "generated_utc": "2026-10-27T22:05:37.025488+00:00",
+  "status": "experimental_candidates",
+  "components": {
+    "kernel": {
+      "source_sha256": "1f0c8fd95ff6d853c9fa0de8383a7c895e96e815e295d0a32700f0deba0cf7bd",
+      "header_expansion_intermediate_sha256": "1f0c8fd95ff6d853c9fa0de8383a7c895e96e815e295d0a32700f0deba0cf7bd",
+      "candidate_sha256": "846b428f66386a8dd391142f6c60610377fa9f6312ff43fa8c94d6ce476a924d",
+      "bytes": 3651072,
+      "rewritten_cycle_sites": [
+        "0x1ea3",
+        "0x2057",
+        "0xbbaa",
+        "0x194e8",
+        "0x1c83c",
+        "0x27dcb",
+        "0x2e2dc",
+        "0x2e571",
+        "0x32d0c",
+        "0x32de4",
+        "0x35917",
+        "0x3ac06",
+        "0x3ad5e",
+        "0x3b45d",
+        "0x41847",
+        "0x43044",
+        "0x48319",
+        "0x484ce",
+        "0x485e2",
+        "0x48625",
+        "0x48757",
+        "0x5826a",
+        "0x582f9",
+        "0x58338",
+        "0x68dd0",
+        "0x69052",
+        "0x69101",
+        "0x692ef",
+        "0x695e8",
+        "0x69702",
+        "0x69760",
+        "0x6a9c6",
+        "0x6ac49",
+        "0x6b56f",
+        "0x6b94c",
+        "0x6d070",
+        "0x6d167",
+        "0x6d245",
+        "0x6d2b3",
+        "0x6e72d",
+        "0x6f4cb",
+        "0x8f806",
+        "0x8fee1",
+        "0xa0da5",
+        "0xa0f5a",
+        "0xbacf4",
+        "0xbb108",
+        "0xbcf93",
+        "0xbe68d",
+        "0xbe7b8",
+        "0xcfa86",
+        "0xcfb15",
+        "0xcfb89",
+        "0xcfbce",
+        "0xda647",
+        "0xda83e",
+        "0x13a0b7",
+        "0x1447ce",
+        "0x16068f",
+        "0x17dda0",
+        "0x1ebd9b",
+        "0x1f259f",
+        "0x215e57",
+        "0x216b4e",
+        "0x217996",
+        "0x217b0f",
+        "0x2ca6a3",
+        "0x2ca6db",
+        "0x2cb04c",
+        "0x2cb05d",
+        "0x2cb1ec",
+        "0x2cb661",
+        "0x2cb9c3",
+        "0x2cb9df",
+        "0x2cba52",
+        "0x2cba6e",
+        "0x2cbb23",
+        "0x2cbb3e",
+        "0x2cbbbf",
+        "0x2cbbd4",
+        "0x2cbee9",
+        "0x2cbefc",
+        "0x2ceabc",
+        "0x2d1123",
+        "0x2d119a",
+        "0x2dabef",
+        "0x3362b0",
+        "0x337d3c",
+        "0x6f253"
+      ],
+      "labels": {
+        "virtual_cycles": "0x3c6000",
+        "scale_cycles": "0x3c601b",
+        "counter_existing_qpc": "0x3c606f"
+      },
+      "state_rva": null,
+      "code_rva": "0x3c6000",
+      "cycle_hz": 100000000,
+      "qpc_hz": 1193182,
+      "edits": [
+        {
+          "rva": 3854336,
+          "original": "9c51e80000000058052141c5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805f98f01006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3854364,
+          "original": "9c51e80000000058050541c5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805dd8f01006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3854414,
+          "original": "9c51e8000000005805d340c5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805ab8f01006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3854438,
+          "original": "9c51e8000000005805bb40c5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805938f01006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3854465,
+          "original": "9c51e8000000005805a040c5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805788f01006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3854492,
+          "original": "9c51e80000000058058540c5ff6a00ff10599d",
+          "replacement": "9c51e80000000058055d8f01006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3854519,
+          "original": "9c51e80000000058056a40c5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805428f01006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3854547,
+          "original": "9c51e80000000058054e40c5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805268f01006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3854579,
+          "original": "9c51e80000000058052e40c5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805068f01006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3854606,
+          "original": "9c51e80000000058051340c5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805eb8e01006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3854638,
+          "original": "9c51e8000000005805f33fc5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805cb8e01006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3854665,
+          "original": "9c51e8000000005805d83fc5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805b08e01006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3854692,
+          "original": "9c51e8000000005805bd3fc5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805958e01006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3854719,
+          "original": "9c51e8000000005805a23fc5ff6a00ff10599d",
+          "replacement": "9c51e80000000058057a8e01006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3854746,
+          "original": "9c51e8000000005805873fc5ff6a00ff10599d",
+          "replacement": "9c51e80000000058055f8e01006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3854774,
+          "original": "9c51e80000000058056b3fc5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805438e01006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3854804,
+          "original": "9c51e80000000058054d3fc5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805258e01006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3854834,
+          "original": "9c51e80000000058052f3fc5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805078e01006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3854864,
+          "original": "9c51e8000000005805113fc5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805e98d01006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3854894,
+          "original": "9c51e8000000005805f33ec5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805cb8d01006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3854924,
+          "original": "9c51e8000000005805d53ec5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805ad8d01006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3854954,
+          "original": "9c51e8000000005805b73ec5ff6a00ff10599d",
+          "replacement": "9c51e80000000058058f8d01006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3854984,
+          "original": "9c51e8000000005805993ec5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805718d01006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3855014,
+          "original": "9c51e80000000058057b3ec5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805538d01006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3855044,
+          "original": "9c51e80000000058055d3ec5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805358d01006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3855072,
+          "original": "9c51e8000000005805413ec5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805198d01006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3855102,
+          "original": "9c51e8000000005805233ec5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805fb8c01006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3855132,
+          "original": "9c51e8000000005805053ec5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805dd8c01006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3855203,
+          "original": "9c51e8000000005805be3dc5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805968c01006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3855233,
+          "original": "9c51e8000000005805a03dc5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805788c01006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3855271,
+          "original": "9c51e80000000058057a3dc5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805528c01006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3855295,
+          "original": "9c51e8000000005805623dc5ff6a00ff10599d",
+          "replacement": "9c51e80000000058053a8c01006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3855323,
+          "original": "9c51e8000000005805463dc5ff6a00ff10599d",
+          "replacement": "9c51e80000000058051e8c01006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3855353,
+          "original": "9c51e8000000005805283dc5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805008c01006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3855381,
+          "original": "9c51e80000000058050c3dc5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805e48b01006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3855413,
+          "original": "9c51e8000000005805ec3cc5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805c48b01006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3855440,
+          "original": "9c51e8000000005805d13cc5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805a98b01006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3855467,
+          "original": "9c51e8000000005805b63cc5ff6a00ff10599d",
+          "replacement": "9c51e80000000058058e8b01006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3855496,
+          "original": "9c51e8000000005805993cc5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805718b01006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3855525,
+          "original": "9c51e80000000058057c3cc5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805548b01006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3855555,
+          "original": "9c51e80000000058055e3cc5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805368b01006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3855596,
+          "original": "9c51e8000000005805353cc5ff6a00ff10599d",
+          "replacement": "9c51e80000000058050d8b01006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3855623,
+          "original": "9c51e80000000058051a3cc5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805f28a01006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3855653,
+          "original": "9c51e8000000005805fc3bc5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805d48a01006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3855681,
+          "original": "9c51e8000000005805e03bc5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805b88a01006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3855709,
+          "original": "9c51e8000000005805c43bc5ff6a00ff10599d",
+          "replacement": "9c51e80000000058059c8a01006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3855736,
+          "original": "9c51e8000000005805a93bc5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805818a01006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3855764,
+          "original": "9c51e80000000058058d3bc5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805658a01006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3855791,
+          "original": "9c51e8000000005805723bc5ff6a00ff10599d",
+          "replacement": "9c51e80000000058054a8a01006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3855819,
+          "original": "9c51e8000000005805563bc5ff6a00ff10599d",
+          "replacement": "9c51e80000000058052e8a01006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3855849,
+          "original": "9c51e8000000005805383bc5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805108a01006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3855878,
+          "original": "9c51e80000000058051b3bc5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805f38901006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3855908,
+          "original": "9c51e8000000005805fd3ac5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805d58901006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3855935,
+          "original": "9c51e8000000005805e23ac5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805ba8901006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3855962,
+          "original": "9c51e8000000005805c73ac5ff6a00ff10599d",
+          "replacement": "9c51e80000000058059f8901006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3855986,
+          "original": "9c51e8000000005805af3ac5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805878901006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3856694,
+          "original": "9c51e8000000005805eb37c5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805c38601006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3856721,
+          "original": "9c51e8000000005805d037c5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805a88601006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3856748,
+          "original": "9c51e8000000005805b537c5ff6a00ff10599d",
+          "replacement": "9c51e80000000058058d8601006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3856775,
+          "original": "9c51e80000000058059a37c5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805728601006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3856802,
+          "original": "9c51e80000000058057f37c5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805578601006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3856832,
+          "original": "9c51e80000000058056137c5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805398601006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3856859,
+          "original": "9c51e80000000058054637c5ff6a00ff10599d",
+          "replacement": "9c51e80000000058051e8601006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3856889,
+          "original": "9c51e80000000058052837c5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805008601006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3856916,
+          "original": "9c51e80000000058050d37c5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805e58501006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3856945,
+          "original": "9c51e8000000005805f036c5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805c88501006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3857056,
+          "original": "9c51e80000000058058136c5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805598501006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3857083,
+          "original": "9c51e80000000058056636c5ff6a00ff10599d",
+          "replacement": "9c51e80000000058053e8501006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3857113,
+          "original": "9c51e80000000058054836c5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805208501006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3857141,
+          "original": "9c51e80000000058052c36c5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805048501006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3857169,
+          "original": "9c51e80000000058051036c5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805e88401006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3857197,
+          "original": "9c51e8000000005805f435c5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805cc8401006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3857229,
+          "original": "9c51e8000000005805d435c5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805ac8401006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3857256,
+          "original": "9c51e8000000005805b935c5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805918401006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3857283,
+          "original": "9c51e80000000058059e35c5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805768401006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3857310,
+          "original": "9c51e80000000058058335c5ff6a00ff10599d",
+          "replacement": "9c51e80000000058055b8401006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3857340,
+          "original": "9c51e80000000058056535c5ff6a00ff10599d",
+          "replacement": "9c51e80000000058053d8401006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3857367,
+          "original": "9c51e80000000058054a35c5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805228401006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3857394,
+          "original": "9c51e80000000058052f35c5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805078401006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3857422,
+          "original": "9c51e80000000058051335c5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805eb8301006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3857449,
+          "original": "9c51e8000000005805f834c5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805d08301006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3857477,
+          "original": "9c51e8000000005805dc34c5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805b48301006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3857508,
+          "original": "9c51e8000000005805bd34c5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805958301006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3857532,
+          "original": "9c51e8000000005805a534c5ff6a00ff10599d",
+          "replacement": "9c51e80000000058057d8301006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3857561,
+          "original": "9c51e80000000058058834c5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805608301006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3857590,
+          "original": "9c51e80000000058056b34c5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805438301006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3857617,
+          "original": "9c51e80000000058055034c5ff6a00ff10599d",
+          "replacement": "9c51e8000000005805288301006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 3857647,
+          "original": "9c51e80000000058053234c5ff6a00ff10599d",
+          "replacement": "9c51e80000000058050a8301006a00ffd0599d",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 455238,
+          "original": "3bc2909052",
+          "replacement": "e90c6e3500",
+          "label": "preserve_qpc_vs_virtual_cycle_units"
+        }
+      ],
+      "new_clock_sections_wx_separated": true,
+      "path": "$WORKSPACE/vista-486-plan-20261026\\candidatos-etapa5\\ntoskrnl.486-stage5.experimental.exe"
+    },
+    "hal": {
+      "source_sha256": "efb40496e54b06c839d72f0e9335e890e903dfa0f7a9f398b9f96f96e9277c70",
+      "header_expansion_intermediate_sha256": "bfe8c90231289cfc54c4a064d8cae56bda7437047e32c6de64904b2b49fbd469",
+      "candidate_sha256": "a0f5fbdc9dc4b27bb29e318d81e2fe2bc687dc21a6794962c6ad92694fc90041",
+      "bytes": 210944,
+      "rewritten_cycle_sites": [
+        "0x2b6c",
+        "0x2c40",
+        "0x2dc8",
+        "0x2e6e",
+        "0x2eb2",
+        "0x3590",
+        "0x3650",
+        "0x3696",
+        "0xbcc0",
+        "0xbcd1",
+        "0x12358",
+        "0x123e7",
+        "0x12574",
+        "0x126c4",
+        "0x22cf0",
+        "0x22d01"
+      ],
+      "labels": {
+        "clock_update": "0x38000",
+        "clock_init": "0x3804d",
+        "clock_status": "0x38064",
+        "clock_ready": "0x3807b",
+        "clock_valid": "0x38087",
+        "clock_publish": "0x380a3",
+        "clock_cached": "0x380c6",
+        "clock_done": "0x380d1",
+        "pit_read": "0x380d7",
+        "qpc": "0x380ec",
+        "qpc_done": "0x3810b",
+        "stall": "0x3810f",
+        "stall_admitted": "0x3812a",
+        "stall_chunk": "0x38135",
+        "stall_size": "0x38147",
+        "stall_poll": "0x38169",
+        "stall_chunk_done": "0x38183",
+        "stall_done": "0x3818b",
+        "virtual_cycles": "0x38190",
+        "scale_cycles": "0x381a3",
+        "synthetic_mhz": "0x381df",
+        "up_calibrate": "0x381f5",
+        "up_calibrate_ok": "0x38206",
+        "pit_only_setup": "0x3b000",
+        "pit_carry_callback": "0x3b07c"
+      },
+      "state_rva": "0x3a000",
+      "code_rva": "0x38000",
+      "cycle_hz": 100000000,
+      "qpc_hz": 1193182,
+      "edits": [
+        {
+          "rva": 45930,
+          "original": "803d143d028000",
+          "replacement": "e991fc02009090",
+          "label": "pit_only_setup"
+        },
+        {
+          "rva": 141828,
+          "original": "7418",
+          "replacement": "eb18",
+          "label": "force_rtc_profile_selection"
+        },
+        {
+          "rva": 141854,
+          "original": "6a02",
+          "replacement": "6a00",
+          "label": "detoured_counter_selector_zero"
+        },
+        {
+          "rva": 47452,
+          "original": "803d783e028000",
+          "replacement": "e91bf702009090",
+          "label": "acpi_carry_uses_pit"
+        },
+        {
+          "rva": 44428,
+          "original": "8bff558bec",
+          "replacement": "e9eb020300",
+          "label": "legacy_carry_uses_pit"
+        }
+      ],
+      "new_clock_sections_wx_separated": true,
+      "path": "$WORKSPACE/vista-486-plan-20261026\\candidatos-etapa6\\halacpi.486-stage6.experimental.dll",
+      "removed_relocations": [
+        "0xb36c",
+        "0xb95e"
+      ],
+      "counter_selector": 0,
+      "selector_zero_is_not_a_native_pit_qpc_implementation": true,
+      "system_clock_source": 2,
+      "system_clock": "native PIT0 IRQ0",
+      "profiling_source": "native RTC IRQ8",
+      "qpc_and_stall": "stage-5 PIT2 API detours retained",
+      "s3_s4_support": false,
+      "stage5_labels": {
+        "clock_update": "0x38000",
+        "clock_init": "0x3804d",
+        "clock_status": "0x38064",
+        "clock_ready": "0x3807b",
+        "clock_valid": "0x38087",
+        "clock_publish": "0x380a3",
+        "clock_cached": "0x380c6",
+        "clock_done": "0x380d1",
+        "pit_read": "0x380d7",
+        "qpc": "0x380ec",
+        "qpc_done": "0x3810b",
+        "stall": "0x3810f",
+        "stall_admitted": "0x3812a",
+        "stall_chunk": "0x38135",
+        "stall_size": "0x38147",
+        "stall_poll": "0x38169",
+        "stall_chunk_done": "0x38183",
+        "stall_done": "0x3818b",
+        "virtual_cycles": "0x38190",
+        "scale_cycles": "0x381a3",
+        "synthetic_mhz": "0x381df",
+        "up_calibrate": "0x381f5",
+        "up_calibrate_ok": "0x38206"
+      }
+    },
+    "winload": {
+      "source_sha256": "e27fba22328edb12d700f9681fbc274c3677148eaeb271ce17e90dbfd3858f06",
+      "header_expansion_intermediate_sha256": "e27fba22328edb12d700f9681fbc274c3677148eaeb271ce17e90dbfd3858f06",
+      "candidate_sha256": "3108378513fa89889ab2355836a48b0323d4b828410be31b2d645e7a7b121470",
+      "bytes": 1049600,
+      "rewritten_cycle_sites": [
+        "0x7abd",
+        "0xcc89",
+        "0xcc9c",
+        "0xe550",
+        "0xe568",
+        "0xe63e",
+        "0xe714",
+        "0xe7e9",
+        "0xe83e"
+      ],
+      "labels": {
+        "clock_update": "0x1ab000",
+        "clock_init": "0x1ab04d",
+        "clock_status": "0x1ab064",
+        "clock_ready": "0x1ab07b",
+        "clock_valid": "0x1ab087",
+        "clock_publish": "0x1ab0a3",
+        "clock_cached": "0x1ab0c6",
+        "clock_done": "0x1ab0d1",
+        "pit_read": "0x1ab0d7",
+        "qpc": "0x1ab0ec",
+        "qpc_done": "0x1ab10b",
+        "stall": "0x1ab10f",
+        "stall_admitted": "0x1ab12a",
+        "stall_chunk": "0x1ab135",
+        "stall_size": "0x1ab147",
+        "stall_poll": "0x1ab169",
+        "stall_chunk_done": "0x1ab183",
+        "stall_done": "0x1ab18b",
+        "virtual_cycles": "0x1ab190",
+        "scale_cycles": "0x1ab1a3"
+      },
+      "state_rva": "0x1ad000",
+      "code_rva": "0x1ab000",
+      "cycle_hz": 100000000,
+      "qpc_hz": 1193182,
+      "edits": [
+        {
+          "rva": 1683778,
+          "original": "e86cffffff",
+          "replacement": "e849000100",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 1683788,
+          "original": "e862ffffff",
+          "replacement": "e83f000100",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 1683811,
+          "original": "e84bffffff",
+          "replacement": "e828000100",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 1683834,
+          "original": "e834ffffff",
+          "replacement": "e811000100",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 1683854,
+          "original": "e820ffffff",
+          "replacement": "e8fdff0000",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 1683873,
+          "original": "e80dffffff",
+          "replacement": "e8eaff0000",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 1683892,
+          "original": "e8fafeffff",
+          "replacement": "e8d7ff0000",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 1683911,
+          "original": "e8e7feffff",
+          "replacement": "e8c4ff0000",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 1683930,
+          "original": "e8d4feffff",
+          "replacement": "e8b1ff0000",
+          "label": "counter_call_100mhz"
+        },
+        {
+          "rva": 1683456,
+          "original": "9cfa535156",
+          "replacement": "e9fbff0000",
+          "label": "new_clock_update"
+        },
+        {
+          "rva": 1683635,
+          "original": "51e847ffff",
+          "replacement": "e934000100",
+          "label": "new_qpc"
+        },
+        {
+          "rva": 1683670,
+          "original": "9c6089e58b",
+          "replacement": "e934000100",
+          "label": "new_stall"
+        }
+      ],
+      "new_clock_sections_wx_separated": true,
+      "path": "$WORKSPACE/vista-486-plan-20261026\\candidatos-etapa5\\winload.486-stage5.experimental.exe"
+    },
+    "mcupdate": {
+      "path": "$WORKSPACE/vista-486-plan-20261026\\candidatos-etapa5\\mcupdate_GenuineIntel.486-stage5.experimental.dll",
+      "source_sha256": "582c8264dba6a2324b2d47bbf726adae52a3a45ae0bb2371b72209bb52331f23",
+      "candidate_sha256": "99b79e47da70549696606247d6fd6b03e00ab550d36b6b48947c99eca75205cd",
+      "bytes": 438744,
+      "labels": {},
+      "code_rva": null,
+      "state_rva": null,
+      "cpu_probe_rva": "0x4008",
+      "probe_result": 0,
+      "profile_specific": "486 only; suppress microcode admission",
+      "new_clock_sections_wx_separated": true,
+      "rewritten_cycle_sites": []
+    },
+    "ntdll": {
+      "source_sha256": "e461850e92402912f022817ad66d715ed37b1ac6badf915316a761f0bcb2c7d8",
+      "candidate_sha256": "25dfa2670409ce8bcb72d3349529e606ef4658723d471c2babb0abb0b3e6461d",
+      "bytes": 1202688,
+      "code_rva": "0x127000",
+      "state_rva": null,
+      "labels": {
+        "user_cycles": "0x127000",
+        "user_counter_ok": "0x12701a",
+        "scale_cycles": "0x12702c"
+      },
+      "sites": [
+        {
+          "site": "0x35dc6",
+          "trampoline": "0x127068",
+          "length": 5,
+          "label": "user_rdtsc_syscall"
+        },
+        {
+          "site": "0x83db0",
+          "trampoline": "0x127075",
+          "length": 5,
+          "label": "user_rdtsc_syscall"
+        },
+        {
+          "site": "0xb8b0d",
+          "trampoline": "0x127082",
+          "length": 2,
+          "label": "user_rdtsc_syscall",
+          "near_cave": "0xb8b6e",
+          "cave_admission": "NOP/INT3 padding after RET/JMP, no known direct/export/entry edge; indirect reachability not proved"
+        },
+        {
+          "site": "0xb9d9e",
+          "trampoline": "0x12708c",
+          "length": 5,
+          "label": "user_rdtsc_syscall"
+        },
+        {
+          "site": "0xbb782",
+          "trampoline": "0x127099",
+          "length": 5,
+          "label": "user_rdtsc_syscall"
+        }
+      ],
+      "edits": [
+        {
+          "rva": 220614,
+          "original": "0f318d51ff",
+          "replacement": "e99d120f00",
+          "label": "user_rdtsc_syscall"
+        },
+        {
+          "rva": 540080,
+          "original": "0f31894328",
+          "replacement": "e9c0320a00",
+          "label": "user_rdtsc_syscall"
+        },
+        {
+          "rva": 756590,
+          "original": "9090909090",
+          "replacement": "e90fe50600",
+          "label": "user_rdtsc_syscall_near_cave"
+        },
+        {
+          "rva": 756493,
+          "original": "0f31",
+          "replacement": "eb5f",
+          "label": "user_rdtsc_syscall"
+        },
+        {
+          "rva": 761246,
+          "original": "0f31894338",
+          "replacement": "e9e9d20600",
+          "label": "user_rdtsc_syscall"
+        },
+        {
+          "rva": 767874,
+          "original": "0f31894358",
+          "replacement": "e912b90600",
+          "label": "user_rdtsc_syscall"
+        }
+      ],
+      "syscall_rva": "0x64f14",
+      "rewritten_cycle_sites": [
+        "0x35dc6",
+        "0x83db0",
+        "0xb8b0d",
+        "0xb9d9e",
+        "0xbb782"
+      ],
+      "lfh_admission_branch_unchanged": true,
+      "original_cx8_sites_unchanged": 42,
+      "new_clock_sections_wx_separated": true,
+      "path": "$WORKSPACE/vista-486-plan-20261026\\candidatos-etapa5\\ntdll.486-stage5.experimental.dll"
+    },
+    "bootmgr": {
+      "source_sha256": "b9bc1cf550aaa2b120be678837e47f06876bb3e922c894ca56d293d9e2cfe347",
+      "candidate_sha256": "477b1ec8ec0c5815c67d80a25946387f755786fe56838550ada80239c0564268",
+      "bytes": 447488,
+      "code_rva": "0x117000",
+      "state_rva": "0x127000",
+      "labels": {
+        "clock_update": "0x117000",
+        "clock_init": "0x11704d",
+        "clock_status": "0x117064",
+        "clock_ready": "0x11707b",
+        "clock_valid": "0x117087",
+        "clock_publish": "0x1170a3",
+        "clock_cached": "0x1170c6",
+        "clock_done": "0x1170d1",
+        "pit_read": "0x1170d7",
+        "qpc": "0x1170ec",
+        "qpc_done": "0x11710b",
+        "stall": "0x11710f",
+        "stall_admitted": "0x11712a",
+        "stall_chunk": "0x117135",
+        "stall_size": "0x117147",
+        "stall_poll": "0x117169",
+        "stall_chunk_done": "0x117183",
+        "stall_done": "0x11718b",
+        "virtual_cycles": "0x117190",
+        "scale_cycles": "0x1171a3",
+        "cr4_zero_640": "0x11728b",
+        "cr4_zero_664": "0x1172a3",
+        "cr4_zero_681": "0x1172b4",
+        "cpuid_leaf1_704": "0x117301",
+        "no_cpuid_704": "0x117316",
+        "cpuid_done_704": "0x11731e",
+        "cr4_zero_811": "0x117336",
+        "cr4_zero_833": "0x11734c",
+        "cpuid_leaf1_854": "0x117397",
+        "no_cpuid_854": "0x1173ac",
+        "cpuid_done_854": "0x1173b4",
+        "cpuid_leaf1_965": "0x117406",
+        "no_cpuid_965": "0x11741b",
+        "cpuid_done_965": "0x117423"
+      },
+      "sites": [
+        {
+          "site": "0xa186",
+          "trampoline": "0x1171df",
+          "length": 9,
+          "label": "rdtsc"
+        },
+        {
+          "site": "0xa199",
+          "trampoline": "0x1171f6",
+          "length": 9,
+          "label": "rdtsc"
+        },
+        {
+          "site": "0xd028",
+          "trampoline": "0x11720d",
+          "length": 6,
+          "label": "rdtsc"
+        },
+        {
+          "site": "0xd040",
+          "trampoline": "0x117221",
+          "length": 5,
+          "label": "rdtsc"
+        },
+        {
+          "site": "0xd116",
+          "trampoline": "0x117234",
+          "length": 5,
+          "label": "rdtsc"
+        },
+        {
+          "site": "0xd1ec",
+          "trampoline": "0x117247",
+          "length": 5,
+          "label": "rdtsc"
+        },
+        {
+          "site": "0xd2c1",
+          "trampoline": "0x11725a",
+          "length": 5,
+          "label": "rdtsc"
+        },
+        {
+          "site": "0xd316",
+          "trampoline": "0x11726d",
+          "length": 5,
+          "label": "rdtsc"
+        },
+        {
+          "site": "0x2a331",
+          "label": "no_cr4_read_zero",
+          "length": 3
+        },
+        {
+          "site": "0x2a33d",
+          "trampoline": "0x117280",
+          "length": 7,
+          "label": "no_cr4_write_guard"
+        },
+        {
+          "site": "0x2a36f",
+          "label": "no_cr4_read_zero",
+          "length": 3
+        },
+        {
+          "site": "0x2a37b",
+          "hook_site": "0x2a378",
+          "trampoline": "0x117295",
+          "length": 6,
+          "label": "no_cr4_write_guard",
+          "backward": true
+        },
+        {
+          "site": "0x3a079",
+          "label": "no_cr4_read_zero",
+          "length": 3
+        },
+        {
+          "site": "0x3a0e6",
+          "trampoline": "0x1172a9",
+          "length": 9,
+          "label": "no_cr4_write_guard"
+        },
+        {
+          "site": "0x468a2",
+          "trampoline": "0x1172c0",
+          "length": 6,
+          "label": "cpuid"
+        },
+        {
+          "site": "0x46932",
+          "label": "no_cr4_read_zero",
+          "length": 3
+        },
+        {
+          "site": "0x46961",
+          "label": "no_cr4_read_zero",
+          "length": 3
+        },
+        {
+          "site": "0x46969",
+          "trampoline": "0x11732b",
+          "length": 8,
+          "label": "no_cr4_write_guard"
+        },
+        {
+          "site": "0x46a09",
+          "trampoline": "0x117341",
+          "length": 7,
+          "label": "no_cr4_write_guard"
+        },
+        {
+          "site": "0x48018",
+          "trampoline": "0x117356",
+          "length": 10,
+          "label": "cpuid"
+        },
+        {
+          "site": "0x48047",
+          "trampoline": "0x1173c5",
+          "length": 6,
+          "label": "cpuid"
+        }
+      ],
+      "edits": [
+        {
+          "rva": 41350,
+          "original": "0f318bf8bea1d60000",
+          "replacement": "e954d0100090909090",
+          "label": "rdtsc"
+        },
+        {
+          "rva": 41369,
+          "original": "0f312bc705506b0000",
+          "replacement": "e958d0100090909090",
+          "label": "rdtsc"
+        },
+        {
+          "rva": 53288,
+          "original": "0f3157ff75e4",
+          "replacement": "e9e0a1100090",
+          "label": "rdtsc"
+        },
+        {
+          "rva": 53312,
+          "original": "0f318945f0",
+          "replacement": "e9dca11000",
+          "label": "rdtsc"
+        },
+        {
+          "rva": 53526,
+          "original": "0f312b45f0",
+          "replacement": "e919a11000",
+          "label": "rdtsc"
+        },
+        {
+          "rva": 53740,
+          "original": "0f318945e4",
+          "replacement": "e956a01000",
+          "label": "rdtsc"
+        },
+        {
+          "rva": 53953,
+          "original": "0f318945ec",
+          "replacement": "e9949f1000",
+          "label": "rdtsc"
+        },
+        {
+          "rva": 54038,
+          "original": "0f312b45ec",
+          "replacement": "e9529f1000",
+          "label": "rdtsc"
+        },
+        {
+          "rva": 172849,
+          "original": "0f20e0",
+          "replacement": "6a0058",
+          "label": "no_cr4_read_zero"
+        },
+        {
+          "rva": 172861,
+          "original": "0f22e0fa0f20c0",
+          "replacement": "e93ecf0e009090",
+          "label": "no_cr4_write_guard"
+        },
+        {
+          "rva": 172911,
+          "original": "0f20e0",
+          "replacement": "6a0058",
+          "label": "no_cr4_read_zero"
+        },
+        {
+          "rva": 172920,
+          "original": "8b45fc0f22e0",
+          "replacement": "e918cf0e0090",
+          "label": "no_cr4_write_guard"
+        },
+        {
+          "rva": 237689,
+          "original": "0f20e0",
+          "replacement": "6a0058",
+          "label": "no_cr4_read_zero"
+        },
+        {
+          "rva": 237798,
+          "original": "0f22e08b82d4020000",
+          "replacement": "e9bed10d0090909090",
+          "label": "no_cr4_write_guard"
+        },
+        {
+          "rva": 288930,
+          "original": "0fa28b742414",
+          "replacement": "e9190a0d0090",
+          "label": "cpuid"
+        },
+        {
+          "rva": 289074,
+          "original": "0f20e0",
+          "replacement": "6a0058",
+          "label": "no_cr4_read_zero"
+        },
+        {
+          "rva": 289121,
+          "original": "0f20e0",
+          "replacement": "6a0058",
+          "label": "no_cr4_read_zero"
+        },
+        {
+          "rva": 289129,
+          "original": "0f22e0a1acce4700",
+          "replacement": "e9bd090d00909090",
+          "label": "no_cr4_write_guard"
+        },
+        {
+          "rva": 289289,
+          "original": "0f22e0580f22d8",
+          "replacement": "e933090d009090",
+          "label": "no_cr4_write_guard"
+        },
+        {
+          "rva": 294936,
+          "original": "0fa233c081f347656e75",
+          "replacement": "e939f30c009090909090",
+          "label": "cpuid"
+        },
+        {
+          "rva": 294983,
+          "original": "0fa233c933d2",
+          "replacement": "e979f30c0090",
+          "label": "cpuid"
+        }
+      ],
+      "rewritten_cycle_sites": [
+        "0xa186",
+        "0xa199",
+        "0xd028",
+        "0xd040",
+        "0xd116",
+        "0xd1ec",
+        "0xd2c1",
+        "0xd316"
+      ],
+      "required_image_base": "0x400000",
+      "original_relocation_directory_present": false,
+      "new_clock_sections_wx_separated": true,
+      "all_early_paths_validated": false,
+      "path": "$WORKSPACE/vista-486-plan-20261026\\candidatos-etapa5\\bootmgr-app.486-stage5.experimental.exe",
+      "packed_bootmgr": {
+        "path": "$WORKSPACE/vista-486-plan-20261026\\candidatos-etapa5\\BOOTMGR.486-stage5.experimental",
+        "sha256": "c591d7357ca5a0215ceaf361ea45f7c7df734a37543c03c5f34ea97c29f081a3",
+        "bytes": 334093,
+        "compression": {
+          "header": 23424,
+          "compressed_bytes": 302460,
+          "expanded_bytes": 447488,
+          "start": 31632
+        },
+        "original_16bit_prefix_preserved_except_lengths": true,
+        "native_bootstrap_decompression_validated": false
+      }
+    }
+  },
+  "new_artifact_bytes": 210944,
+  "full_boot_validated": false,
+  "source_media_complete": false,
+  "fadt_changed": false
+}

@@ -1,0 +1,35 @@
+{
+  "status": "pass",
+  "path": "C:\\Users\\user\\Downloads\\server2008-486\\dynarec-investigation\\media-fix\\winsetup-native-source.dll",
+  "sha256": "bc553a0ace2e434f312afd1813d3bf356b3ff3543c6534f0d1c904782e12c9e0",
+  "source_sha256": "36211bdb05d787231c47a9bb823055ede7fa34450389c790fdecbf89d1acaa9d",
+  "site_rva": "0xab545",
+  "file_offset": "0xaab45",
+  "before": "6890cce92e",
+  "after": "680010ff2e",
+  "string_rva": "0x171000",
+  "lookup_relative_to_Sources": "..\\NATIVEX\\boot.wim",
+  "returned_Setup_directory_unchanged": true,
+  "bound_import_table_relocated_verbatim": true,
+  "ASLR_checks": [
+    {
+      "load_address": "0x2ee80000",
+      "path_pointer": "0x2eff1000"
+    },
+    {
+      "load_address": "0x54000000",
+      "path_pointer": "0x54171000"
+    },
+    {
+      "load_address": "0x72000000",
+      "path_pointer": "0x72171000"
+    }
+  ],
+  "all_other_original_section_bytes_identical": true,
+  "operations": [
+    {
+      "index": 2,
+      "path": "sources\\winsetup.dll"
+    }
+  ]
+}

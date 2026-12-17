@@ -1,0 +1,47 @@
+{
+  "ci": {
+    "path": "$WORKSPACE/vista-486-plan-20261026\\fuentes-medios-etapa7\\0f6c82603b20fd11-ci.dll",
+    "sha256": "0f6c82603b20fd118dc70040809294e6695df9a16bfe5016de2cff9f07d7c215",
+    "bytes": 614376
+  },
+  "hal": {
+    "path": "$WORKSPACE/vista-486-plan-20261026\\fuentes-medios-etapa7\\84ea2181d16c1d97-halacpi.dll",
+    "sha256": "84ea2181d16c1d971d7c719603bab2f003ad611305ba9029eddd6bbd1aea275d",
+    "bytes": 140776
+  },
+  "mcupdate": {
+    "path": "$WORKSPACE/vista-486-plan-20261026\\fuentes-medios-etapa7\\582c8264dba6a232-mcupdate_GenuineIntel.dll",
+    "sha256": "582c8264dba6a2324b2d47bbf726adae52a3a45ae0bb2371b72209bb52331f23",
+    "bytes": 438744
+  },
+  "ntdll": {
+    "path": "$WORKSPACE/vista-486-plan-20261026\\fuentes-medios-etapa7\\e461850e92402912-ntdll.dll",
+    "sha256": "e461850e92402912f022817ad66d715ed37b1ac6badf915316a761f0bcb2c7d8",
+    "bytes": 1202168
+  },
+  "kernel": {
+    "path": "$WORKSPACE/vista-486-plan-20261026\\fuentes-medios-etapa7\\45c9cb0604b9da7b-ntoskrnl.exe",
+    "sha256": "45c9cb0604b9da7ba15e8824ff4b446064ab40ffa8412679a49ec16eaf36f7fc",
+    "bytes": 3549672
+  },
+  "winload": {
+    "path": "$WORKSPACE/vista-486-plan-20261026\\fuentes-medios-etapa7\\4ac91d4633328da0-winload.exe",
+    "sha256": "4ac91d4633328da0da24c5c944f74132a9d882e013917c49e197b64a3a4bdee3",
+    "bytes": 986600
+  },
+  "acpi": {
+    "path": "$WORKSPACE/vista-486-plan-20261026\\fuentes-medios-etapa7\\54b22ba63e1da616-acpi.sys",
+    "sha256": "54b22ba63e1da616b546992141b0c3117ba057283b8f60cb9bece203661febf3",
+    "bytes": 265688
+  },
+  "bcd": {
+    "path": "$WORKSPACE/vista-486-plan-20261026\\fuentes-medios-etapa7\\b3357aa4b3fb0f1d-BCD",
+    "sha256": "b3357aa4b3fb0f1dc2a9acd5787d3be7a36d8494ac52b8d385699c376a76af90",
+    "bytes": 262144
+  },
+  "packed_bootmgr": {
+    "path": "$WORKSPACE/vista-486-plan-20261026\\fuentes-medios-etapa7\\2ade4419f61ebcfe-bootmgr",
+    "sha256": "2ade4419f61ebcfe6e5ebc74516fab76ffdeed1419d36f9c0744414aa32bf412",
+    "bytes": 333257
+  }
+}

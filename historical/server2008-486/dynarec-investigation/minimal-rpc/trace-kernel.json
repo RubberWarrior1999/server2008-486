@@ -1,0 +1,29 @@
+{
+  "status": "built",
+  "path": "C:\\Users\\user\\Downloads\\server2008-486\\dynarec-investigation\\minimal-rpc\\ntoskrnl-lsass-trace.exe",
+  "sha256": "4e230d2f674ad3bb82a8801d814187cfb85686a31902daa2b4ab8c5928d7febc",
+  "source_sha256": "45c9cb0604b9da7ba15e8824ff4b446064ab40ffa8412679a49ec16eaf36f7fc",
+  "hooks": [
+    {
+      "name": "KiDispatchException",
+      "event": 1,
+      "rva": 204237,
+      "trampoline": 929104,
+      "length": 5
+    }
+  ],
+  "hold_rva": 929152,
+  "labels": {
+    "hold": 929152,
+    "done": 929154
+  },
+  "cave_rva": 929104,
+  "cave_bytes": 62,
+  "original_file_size": 3549672,
+  "image_size": 3846144,
+  "image_size_unchanged": true,
+  "diagnostic_only": true,
+  "section_layout_unchanged": true,
+  "cave_admission": "Nonpageable .text INT3 padding after transfer; no known direct/export/entry target or relocation; indirect reachability not proved",
+  "rpc_instruction_filter": "Access violation at REPE CMPSB, any process or previous mode"
+}

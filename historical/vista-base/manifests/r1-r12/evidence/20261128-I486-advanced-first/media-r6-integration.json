@@ -1,0 +1,926 @@
+{
+  "generated_utc": "2026-11-28T23:27:57.850342+00:00",
+  "source_iso": "$WORKSPACE/Windows-Vista-SP2-x86-486-ACPI-r5.iso",
+  "source_iso_sha256": "44b16e350d03d47e045ff1799af987d9ad8043d8b1a60c80f98ab34cb480c5af",
+  "wims": [
+    {
+      "wim": "boot",
+      "path": "$WORKSPACE/vista-486-plan-20261026\\ejecuciones\\20261128-I486-advanced-first\\media-r6\\boot.wim",
+      "sha256": "9e9915ecc466c807d45d368265ff46e1dab18d0cbe16ab0e22e57f06e500fb30",
+      "bytes": 151448109,
+      "images": [
+        {
+          "image": "boot:1",
+          "operations_verified": 15,
+          "preserved_verified": 2,
+          "changed_paths": 1
+        },
+        {
+          "image": "boot:2",
+          "operations_verified": 16,
+          "preserved_verified": 2,
+          "changed_paths": 1
+        }
+      ],
+      "integrity_verify": "pass"
+    },
+    {
+      "wim": "install",
+      "path": "$WORKSPACE/vista-486-plan-20261026\\ejecuciones\\20261128-I486-advanced-first\\media-r6\\install.wim",
+      "sha256": "9d10319f8cc1d979b969065296f496911b45db25e18f73ab18c870b831d3c357",
+      "bytes": 2528613711,
+      "images": [
+        {
+          "image": "install:1",
+          "operations_verified": 26,
+          "preserved_verified": 240,
+          "changed_paths": 1
+        }
+      ],
+      "integrity_verify": "pass"
+    }
+  ],
+  "kernel_fix": {
+    "generated_utc": "2026-11-28T23:20:26.733035+00:00",
+    "status": "isolated_tests_pass",
+    "source": "$WORKSPACE/vista-486-plan-20261026\\ejecuciones\\20261128-I486-advanced-first\\nt486krn.kernel-alignment-r5.exe",
+    "source_sha256": "a7d4dc63eacf921ed28351fcec4725e01c66dc48b304674214116cbc55fd9119",
+    "destination": "$WORKSPACE/vista-486-plan-20261026\\ejecuciones\\20261128-I486-advanced-first\\nt486krn.direct-cx8-r6.exe",
+    "sha256": "2ba028c4d69765ef49943cf1515657365301e27c21f1e540742a4e481439bbb7",
+    "bytes": 3645952,
+    "code_rva": 3969024,
+    "labels": {
+      "dispatch": 3969024,
+      "id_readback": 3969060,
+      "use_software": 3969134,
+      "known_mode": 3969137,
+      "software": 3969287,
+      "native": 3969311,
+      "native_cx8": 3969313,
+      "atomic": 3969318,
+      "mode": 3969376
+    },
+    "atomic_labels": {
+      "store_low": 3969343,
+      "store_high": 3969345,
+      "failed": 3969358,
+      "failed_store_low": 3969358,
+      "failed_store_high": 3969360,
+      "done": 3969372
+    },
+    "changes": [
+      {
+        "site": "0x1e261",
+        "trampoline": "0x3c9161",
+        "length": 6,
+        "label": "direct_kernel_cx8",
+        "operand": "edi"
+      },
+      {
+        "site": "0x29525",
+        "trampoline": "0x3c9171",
+        "length": 8,
+        "label": "direct_kernel_cx8",
+        "operand": "edi"
+      },
+      {
+        "site": "0x2d081",
+        "trampoline": "0x3c9183",
+        "length": 6,
+        "label": "direct_kernel_cx8",
+        "operand": "edi"
+      },
+      {
+        "site": "0x39969",
+        "trampoline": "0x3c9193",
+        "length": 8,
+        "label": "direct_kernel_cx8",
+        "operand": "esi"
+      },
+      {
+        "site": "0x4916e",
+        "trampoline": "0x3c91a5",
+        "length": 5,
+        "label": "direct_kernel_cx8",
+        "operand": "ebp"
+      },
+      {
+        "site": "0x4918a",
+        "trampoline": "0x3c91b3",
+        "length": 5,
+        "label": "direct_kernel_cx8",
+        "operand": "ebp"
+      },
+      {
+        "site": "0x5b505",
+        "trampoline": "0x3c91c1",
+        "length": 5,
+        "label": "direct_kernel_cx8",
+        "operand": "ebp"
+      },
+      {
+        "site": "0x5b547",
+        "trampoline": "0x3c91cf",
+        "length": 5,
+        "label": "direct_kernel_cx8",
+        "operand": "ebp"
+      },
+      {
+        "site": "0x5b579",
+        "trampoline": "0x3c91dd",
+        "length": 5,
+        "label": "direct_kernel_cx8",
+        "operand": "ebp"
+      },
+      {
+        "site": "0x5b59d",
+        "trampoline": "0x3c91eb",
+        "length": 5,
+        "label": "direct_kernel_cx8",
+        "operand": "ebp"
+      },
+      {
+        "site": "0x5b5ca",
+        "trampoline": "0x3c91f9",
+        "length": 5,
+        "label": "direct_kernel_cx8",
+        "operand": "ebp"
+      },
+      {
+        "site": "0x5b5ea",
+        "trampoline": "0x3c9207",
+        "length": 5,
+        "label": "direct_kernel_cx8",
+        "operand": "ebp"
+      },
+      {
+        "site": "0x6f054",
+        "trampoline": "0x3c9215",
+        "length": 8,
+        "label": "direct_kernel_cx8",
+        "operand": "esi"
+      },
+      {
+        "site": "0x73f25",
+        "trampoline": "0x3c9227",
+        "length": 6,
+        "label": "direct_kernel_cx8",
+        "operand": "edi"
+      },
+      {
+        "site": "0x78873",
+        "trampoline": "0x3c9237",
+        "length": 10,
+        "label": "direct_kernel_cx8",
+        "operand": "edi"
+      },
+      {
+        "site": "0x7907e",
+        "trampoline": "0x3c924b",
+        "length": 8,
+        "label": "direct_kernel_cx8",
+        "operand": "edi"
+      },
+      {
+        "site": "0x79b07",
+        "trampoline": "0x3c925d",
+        "length": 8,
+        "label": "direct_kernel_cx8",
+        "operand": "edi"
+      },
+      {
+        "site": "0x7bb44",
+        "trampoline": "0x3c926f",
+        "length": 8,
+        "label": "direct_kernel_cx8",
+        "operand": "esi"
+      },
+      {
+        "site": "0x7bbd0",
+        "trampoline": "0x3c9281",
+        "length": 8,
+        "label": "direct_kernel_cx8",
+        "operand": "edi"
+      },
+      {
+        "site": "0x7c45e",
+        "trampoline": "0x3c9293",
+        "length": 6,
+        "label": "direct_kernel_cx8",
+        "operand": "edi"
+      },
+      {
+        "site": "0x8ccd7",
+        "trampoline": "0x3c92a3",
+        "length": 6,
+        "label": "direct_kernel_cx8",
+        "operand": "edi"
+      },
+      {
+        "site": "0x8cd03",
+        "trampoline": "0x3c92b6",
+        "length": 7,
+        "label": "direct_kernel_cx8",
+        "operand": "edi"
+      },
+      {
+        "site": "0x8f29e",
+        "trampoline": "0x3c92c7",
+        "length": 7,
+        "label": "direct_kernel_cx8",
+        "operand": "edi"
+      },
+      {
+        "site": "0x8f2c9",
+        "trampoline": "0x3c92d8",
+        "length": 6,
+        "label": "direct_kernel_cx8",
+        "operand": "esi"
+      },
+      {
+        "site": "0x8f2e9",
+        "trampoline": "0x3c92e8",
+        "length": 4,
+        "label": "direct_kernel_cx8",
+        "near_cave": "0x8f2fe",
+        "cave_admission": "NOP/INT3 padding after RET/JMP, no known direct/export/entry edge; indirect reachability not proved",
+        "operand": "edi"
+      },
+      {
+        "site": "0x8f332",
+        "trampoline": "0x3c92f6",
+        "length": 6,
+        "label": "direct_kernel_cx8",
+        "operand": "edi"
+      },
+      {
+        "site": "0xaa719",
+        "trampoline": "0x3c9306",
+        "length": 6,
+        "label": "direct_kernel_cx8",
+        "operand": "edi"
+      },
+      {
+        "site": "0xc181f",
+        "trampoline": "0x3c9316",
+        "length": 8,
+        "label": "direct_kernel_cx8",
+        "operand": "edi"
+      },
+      {
+        "site": "0xd1f81",
+        "trampoline": "0x3c9328",
+        "length": 7,
+        "label": "direct_kernel_cx8",
+        "operand": "edi"
+      },
+      {
+        "site": "0xd21e5",
+        "trampoline": "0x3c9339",
+        "length": 8,
+        "label": "direct_kernel_cx8",
+        "operand": "esi"
+      },
+      {
+        "site": "0xd25a6",
+        "trampoline": "0x3c934b",
+        "length": 8,
+        "label": "direct_kernel_cx8",
+        "operand": "edi"
+      },
+      {
+        "site": "0x18c14f",
+        "trampoline": "0x3c935d",
+        "length": 7,
+        "label": "direct_kernel_cx8",
+        "operand": "esi"
+      },
+      {
+        "site": "0x18cdcd",
+        "trampoline": "0x3c936e",
+        "length": 7,
+        "label": "direct_kernel_cx8",
+        "operand": "esi"
+      },
+      {
+        "site": "0x190326",
+        "trampoline": "0x3c937f",
+        "length": 7,
+        "label": "direct_kernel_cx8",
+        "operand": "edi"
+      },
+      {
+        "site": "0x193d2b",
+        "trampoline": "0x3c9390",
+        "length": 8,
+        "label": "direct_kernel_cx8",
+        "operand": "edi"
+      },
+      {
+        "site": "0x193e73",
+        "trampoline": "0x3c93a2",
+        "length": 8,
+        "label": "direct_kernel_cx8",
+        "operand": "edi"
+      },
+      {
+        "site": "0x193e97",
+        "trampoline": "0x3c93b4",
+        "length": 8,
+        "label": "direct_kernel_cx8",
+        "operand": "edi"
+      },
+      {
+        "site": "0x1a14b6",
+        "trampoline": "0x3c93c6",
+        "length": 7,
+        "label": "direct_kernel_cx8",
+        "operand": "edi"
+      },
+      {
+        "site": "0x1a9336",
+        "trampoline": "0x3c93d7",
+        "length": 6,
+        "label": "direct_kernel_cx8",
+        "operand": "esi"
+      },
+      {
+        "site": "0x1b0a60",
+        "trampoline": "0x3c93e7",
+        "length": 6,
+        "label": "direct_kernel_cx8",
+        "operand": "edi"
+      },
+      {
+        "site": "0x1b0aeb",
+        "trampoline": "0x3c93f7",
+        "length": 8,
+        "label": "direct_kernel_cx8",
+        "operand": "esi"
+      },
+      {
+        "site": "0x1b0b4c",
+        "trampoline": "0x3c9409",
+        "length": 8,
+        "label": "direct_kernel_cx8",
+        "operand": "edi"
+      },
+      {
+        "site": "0x1b0c10",
+        "trampoline": "0x3c941b",
+        "length": 6,
+        "label": "direct_kernel_cx8",
+        "operand": "edi"
+      },
+      {
+        "site": "0x1b0c3f",
+        "trampoline": "0x3c942b",
+        "length": 6,
+        "label": "direct_kernel_cx8",
+        "operand": "edi"
+      },
+      {
+        "site": "0x1c5c79",
+        "trampoline": "0x3c943b",
+        "length": 8,
+        "label": "direct_kernel_cx8",
+        "operand": "esi"
+      },
+      {
+        "site": "0x1c5cd8",
+        "trampoline": "0x3c944d",
+        "length": 8,
+        "label": "direct_kernel_cx8",
+        "operand": "esi"
+      },
+      {
+        "site": "0x1c5d0a",
+        "trampoline": "0x3c945f",
+        "length": 8,
+        "label": "direct_kernel_cx8",
+        "operand": "esi"
+      },
+      {
+        "site": "0x1c5dac",
+        "trampoline": "0x3c9471",
+        "length": 8,
+        "label": "direct_kernel_cx8",
+        "operand": "edi"
+      },
+      {
+        "site": "0x1c5dfb",
+        "trampoline": "0x3c9483",
+        "length": 6,
+        "label": "direct_kernel_cx8",
+        "operand": "edi"
+      },
+      {
+        "site": "0x1f68e0",
+        "trampoline": "0x3c9493",
+        "length": 7,
+        "label": "direct_kernel_cx8",
+        "operand": "esi"
+      },
+      {
+        "site": "0x20315b",
+        "trampoline": "0x3c94a4",
+        "length": 6,
+        "label": "direct_kernel_cx8",
+        "operand": "edi"
+      },
+      {
+        "site": "0x203618",
+        "trampoline": "0x3c94b4",
+        "length": 8,
+        "label": "direct_kernel_cx8",
+        "operand": "edi"
+      },
+      {
+        "site": "0x20381f",
+        "trampoline": "0x3c94c6",
+        "length": 8,
+        "label": "direct_kernel_cx8",
+        "operand": "esi"
+      },
+      {
+        "site": "0x207aee",
+        "trampoline": "0x3c94d8",
+        "length": 6,
+        "label": "direct_kernel_cx8",
+        "operand": "edi"
+      },
+      {
+        "site": "0x34f54d",
+        "trampoline": "0x3c94e8",
+        "length": 6,
+        "label": "direct_kernel_cx8",
+        "operand": "edi"
+      }
+    ],
+    "edits": [
+      {
+        "rva": 123489,
+        "original": "f00fc70f3bc6",
+        "replacement": "e9fbae3a0090",
+        "label": "direct_kernel_cx8"
+      },
+      {
+        "rva": 169253,
+        "original": "f00fc70f3b442468",
+        "replacement": "e947fc3900909090",
+        "label": "direct_kernel_cx8"
+      },
+      {
+        "rva": 184449,
+        "original": "f00fc70f3bc6",
+        "replacement": "e9fdc0390090",
+        "label": "direct_kernel_cx8"
+      },
+      {
+        "rva": 235881,
+        "original": "f00fc70e3b442418",
+        "replacement": "e925f83800909090",
+        "label": "direct_kernel_cx8"
+      },
+      {
+        "rva": 299374,
+        "original": "f00fc74d00",
+        "replacement": "e932003800",
+        "label": "direct_kernel_cx8"
+      },
+      {
+        "rva": 299402,
+        "original": "f00fc74d00",
+        "replacement": "e924003800",
+        "label": "direct_kernel_cx8"
+      },
+      {
+        "rva": 374021,
+        "original": "f00fc74d00",
+        "replacement": "e9b7dc3600",
+        "label": "direct_kernel_cx8"
+      },
+      {
+        "rva": 374087,
+        "original": "f00fc74d00",
+        "replacement": "e983dc3600",
+        "label": "direct_kernel_cx8"
+      },
+      {
+        "rva": 374137,
+        "original": "f00fc74d00",
+        "replacement": "e95fdc3600",
+        "label": "direct_kernel_cx8"
+      },
+      {
+        "rva": 374173,
+        "original": "f00fc74d00",
+        "replacement": "e949dc3600",
+        "label": "direct_kernel_cx8"
+      },
+      {
+        "rva": 374218,
+        "original": "f00fc74d00",
+        "replacement": "e92adc3600",
+        "label": "direct_kernel_cx8"
+      },
+      {
+        "rva": 374250,
+        "original": "f00fc74d00",
+        "replacement": "e918dc3600",
+        "label": "direct_kernel_cx8"
+      },
+      {
+        "rva": 454740,
+        "original": "f00fc70e8b4c2428",
+        "replacement": "e9bca13500909090",
+        "label": "direct_kernel_cx8"
+      },
+      {
+        "rva": 474917,
+        "original": "f00fc70f8bd8",
+        "replacement": "e9fd52350090",
+        "label": "direct_kernel_cx8"
+      },
+      {
+        "rva": 493683,
+        "original": "f00fc70f3b8578ffffff",
+        "replacement": "e9bf0935009090909090",
+        "label": "direct_kernel_cx8"
+      },
+      {
+        "rva": 495742,
+        "original": "f00fc70f3b442430",
+        "replacement": "e9c8013500909090",
+        "label": "direct_kernel_cx8"
+      },
+      {
+        "rva": 498439,
+        "original": "f00fc70f3b442438",
+        "replacement": "e951f73400909090",
+        "label": "direct_kernel_cx8"
+      },
+      {
+        "rva": 506692,
+        "original": "f00fc70e89442438",
+        "replacement": "e926d73400909090",
+        "label": "direct_kernel_cx8"
+      },
+      {
+        "rva": 506832,
+        "original": "f00fc70f8b4c2428",
+        "replacement": "e9acd63400909090",
+        "label": "direct_kernel_cx8"
+      },
+      {
+        "rva": 509022,
+        "original": "f00fc70f3bc6",
+        "replacement": "e930ce340090",
+        "label": "direct_kernel_cx8"
+      },
+      {
+        "rva": 576727,
+        "original": "f00fc70feb97",
+        "replacement": "e9c7c5330090",
+        "label": "direct_kernel_cx8"
+      },
+      {
+        "rva": 576771,
+        "original": "f00fc70f8b4df8",
+        "replacement": "e9aec533009090",
+        "label": "direct_kernel_cx8"
+      },
+      {
+        "rva": 586398,
+        "original": "f00fc70f8b4de8",
+        "replacement": "e924a033009090",
+        "label": "direct_kernel_cx8"
+      },
+      {
+        "rva": 586441,
+        "original": "f00fc70eb001",
+        "replacement": "e90aa0330090",
+        "label": "direct_kernel_cx8"
+      },
+      {
+        "rva": 586494,
+        "original": "9090909090",
+        "replacement": "e9e59f3300",
+        "label": "direct_kernel_cx8_near_cave"
+      },
+      {
+        "rva": 586473,
+        "original": "f00fc70f",
+        "replacement": "eb139090",
+        "label": "direct_kernel_cx8"
+      },
+      {
+        "rva": 586546,
+        "original": "f00fc70f3bc6",
+        "replacement": "e9bf9f330090",
+        "label": "direct_kernel_cx8"
+      },
+      {
+        "rva": 698137,
+        "original": "f00fc70f3bc6",
+        "replacement": "e9e8eb310090",
+        "label": "direct_kernel_cx8"
+      },
+      {
+        "rva": 792607,
+        "original": "f00fc70f3b442448",
+        "replacement": "e9f27a3000909090",
+        "label": "direct_kernel_cx8"
+      },
+      {
+        "rva": 860033,
+        "original": "f00fc70f3b4510",
+        "replacement": "e9a2732f009090",
+        "label": "direct_kernel_cx8"
+      },
+      {
+        "rva": 860645,
+        "original": "f00fc70e3b442418",
+        "replacement": "e94f712f00909090",
+        "label": "direct_kernel_cx8"
+      },
+      {
+        "rva": 861606,
+        "original": "f00fc70f3b442418",
+        "replacement": "e9a06d2f00909090",
+        "label": "direct_kernel_cx8"
+      },
+      {
+        "rva": 1622351,
+        "original": "f00fc70e3b45f8",
+        "replacement": "e909d223009090",
+        "label": "direct_kernel_cx8"
+      },
+      {
+        "rva": 1625549,
+        "original": "f00fc70e3b45e0",
+        "replacement": "e99cc523009090",
+        "label": "direct_kernel_cx8"
+      },
+      {
+        "rva": 1639206,
+        "original": "f00fc70f3b45e0",
+        "replacement": "e9549023009090",
+        "label": "direct_kernel_cx8"
+      },
+      {
+        "rva": 1654059,
+        "original": "f00fc70f3b442420",
+        "replacement": "e960562300909090",
+        "label": "direct_kernel_cx8"
+      },
+      {
+        "rva": 1654387,
+        "original": "f00fc70f3b442420",
+        "replacement": "e92a552300909090",
+        "label": "direct_kernel_cx8"
+      },
+      {
+        "rva": 1654423,
+        "original": "f00fc70f3b442420",
+        "replacement": "e918552300909090",
+        "label": "direct_kernel_cx8"
+      },
+      {
+        "rva": 1709238,
+        "original": "f00fc70f3b45bc",
+        "replacement": "e90b7f22009090",
+        "label": "direct_kernel_cx8"
+      },
+      {
+        "rva": 1741622,
+        "original": "f00fc70e8bf0",
+        "replacement": "e99c00220090",
+        "label": "direct_kernel_cx8"
+      },
+      {
+        "rva": 1772128,
+        "original": "f00fc70f3bc6",
+        "replacement": "e98289210090",
+        "label": "direct_kernel_cx8"
+      },
+      {
+        "rva": 1772267,
+        "original": "f00fc70e3b442410",
+        "replacement": "e907892100909090",
+        "label": "direct_kernel_cx8"
+      },
+      {
+        "rva": 1772364,
+        "original": "f00fc70f3b442418",
+        "replacement": "e9b8882100909090",
+        "label": "direct_kernel_cx8"
+      },
+      {
+        "rva": 1772560,
+        "original": "f00fc70f3bc6",
+        "replacement": "e90688210090",
+        "label": "direct_kernel_cx8"
+      },
+      {
+        "rva": 1772607,
+        "original": "f00fc70f3bc6",
+        "replacement": "e9e787210090",
+        "label": "direct_kernel_cx8"
+      },
+      {
+        "rva": 1858681,
+        "original": "f00fc70e3b442410",
+        "replacement": "e9bd372000909090",
+        "label": "direct_kernel_cx8"
+      },
+      {
+        "rva": 1858776,
+        "original": "f00fc70e3b442410",
+        "replacement": "e970372000909090",
+        "label": "direct_kernel_cx8"
+      },
+      {
+        "rva": 1858826,
+        "original": "f00fc70e3b442410",
+        "replacement": "e950372000909090",
+        "label": "direct_kernel_cx8"
+      },
+      {
+        "rva": 1858988,
+        "original": "f00fc70f3b442418",
+        "replacement": "e9c0362000909090",
+        "label": "direct_kernel_cx8"
+      },
+      {
+        "rva": 1859067,
+        "original": "f00fc70f3bc6",
+        "replacement": "e98336200090",
+        "label": "direct_kernel_cx8"
+      },
+      {
+        "rva": 2058464,
+        "original": "f00fc70e3b45f8",
+        "replacement": "e9ae2b1d009090",
+        "label": "direct_kernel_cx8"
+      },
+      {
+        "rva": 2109787,
+        "original": "f00fc70f3bc6",
+        "replacement": "e944631c0090",
+        "label": "direct_kernel_cx8"
+      },
+      {
+        "rva": 2111000,
+        "original": "f00fc70f3b442438",
+        "replacement": "e9975e1c00909090",
+        "label": "direct_kernel_cx8"
+      },
+      {
+        "rva": 2111519,
+        "original": "f00fc70e3b442438",
+        "replacement": "e9a25c1c00909090",
+        "label": "direct_kernel_cx8"
+      },
+      {
+        "rva": 2128622,
+        "original": "f00fc70f3bc6",
+        "replacement": "e9e5191c0090",
+        "label": "direct_kernel_cx8"
+      },
+      {
+        "rva": 3470669,
+        "original": "f00fc70f3bc6",
+        "replacement": "e9969f070090",
+        "label": "direct_kernel_cx8"
+      }
+    ],
+    "cpu_policy": "Native iff CPUID exists, family >=5, and EDX.CX8; cache once per image load",
+    "software_contract": "UP CPL0; aligned 4-byte operand wholly within a present writable cached non-PAE ordinary RAM page; IF=0 throughout admission and both stores",
+    "native_cx8_retained": true,
+    "user_mode_and_rejected_memory_use_existing_ud_backend": true,
+    "copied_interrupt_template_unchanged": true,
+    "runtime_boot_validated": false,
+    "test_report": "direct-cx8-r6-tests.json"
+  },
+  "replacements": [
+    {
+      "source": "$WORKSPACE/vista-486-plan-20261026\\candidatos-etapa7\\CI.486-stage7.experimental.dll",
+      "destination": "$WORKSPACE/vista-486-plan-20261026\\ejecuciones\\20261128-I486-advanced-first\\pe-normalized\\CI.486-stage7.experimental.dll",
+      "source_sha256": "f4df8f2d345d98a6ddd3709abe5fc8752433c0a20b562a88206b6d8c7af04d8e",
+      "sha256": "a4473ddbe7cfdb603178a25dc2eeb1f47ca16e97024911dfe63c30380d866e2c",
+      "before_bytes": 614912,
+      "after_bytes": 606208,
+      "gaps_removed": [
+        {
+          "offset": 605696,
+          "bytes": 8704,
+          "nonzero_bytes": 8458,
+          "sha256": "7e44d8341001a703b992ffbe12c938ab66301f6111ca13369465e23f556e0ff6"
+        }
+      ]
+    },
+    {
+      "source": "$WORKSPACE/vista-486-plan-20261026\\candidatos-etapa5\\ntdll.486-stage5.experimental.dll",
+      "destination": "$WORKSPACE/vista-486-plan-20261026\\ejecuciones\\20261128-I486-advanced-first\\pe-normalized\\ntdll.486-stage5.experimental.dll",
+      "source_sha256": "25dfa2670409ce8bcb72d3349529e606ef4658723d471c2babb0abb0b3e6461d",
+      "sha256": "cf7345884443eb6e43c42b97c049c9f1b2900af535a576321e342e3e90c4ba03",
+      "before_bytes": 1202688,
+      "after_bytes": 1188352,
+      "gaps_removed": [
+        {
+          "offset": 1187840,
+          "bytes": 14336,
+          "nonzero_bytes": 13483,
+          "sha256": "680b0ff5c4c65c1bc792528be16cf64da1e8077164edc89c47202dc739c2e1c6"
+        }
+      ]
+    },
+    {
+      "source": "$WORKSPACE/vista-486-plan-20261026\\candidatos-etapa7\\winload.paired-pit-stage7.experimental.exe",
+      "destination": "$WORKSPACE/vista-486-plan-20261026\\ejecuciones\\20261128-I486-advanced-first\\pe-normalized\\winload.paired-pit-stage7.experimental.exe",
+      "source_sha256": "35cebd2f62bacfa104170703487b01839d0729e1b2e561ebe263135586d71d77",
+      "sha256": "fb7dd4567bd4731da6b59c28dcb885a213dc2ffc6286ccbdc7cf5a642bf4247e",
+      "before_bytes": 1051136,
+      "after_bytes": 1042432,
+      "gaps_removed": [
+        {
+          "offset": 978432,
+          "bytes": 8704,
+          "nonzero_bytes": 8457,
+          "sha256": "ca5e9e1047dc21c5186464adc73f119c1e21f879f9a37b53ba22b02bf306dae5"
+        }
+      ],
+      "loader_checksum_before": 1093673,
+      "stored_checksum_before": 1067389,
+      "loader_checksum_after": 1050153,
+      "stored_checksum_after": 1050153,
+      "negative_corruption_test": "rejected"
+    },
+    {
+      "source": "$WORKSPACE/vista-486-plan-20261026\\candidatos-etapa8\\nt486krn.exe",
+      "destination": "$WORKSPACE/vista-486-plan-20261026\\ejecuciones\\20261128-I486-advanced-first\\nt486krn.direct-cx8-r6.exe",
+      "source_sha256": "b5255d26632443e0684c14078c7cc2c3820b9df150a2e433cd87f7f0cd8050bd",
+      "sha256": "2ba028c4d69765ef49943cf1515657365301e27c21f1e540742a4e481439bbb7",
+      "before_bytes": 3652608,
+      "after_bytes": 3643904,
+      "gaps_removed": [
+        {
+          "offset": 3540992,
+          "bytes": 8704,
+          "nonzero_bytes": 8458,
+          "sha256": "614e5070d0741118679a8710867258801ec65755f7cc62c83e2d59604c71cde0"
+        }
+      ]
+    },
+    {
+      "source": "$WORKSPACE/vista-486-plan-20261026\\candidatos-etapa8\\hal486.dll",
+      "destination": "$WORKSPACE/vista-486-plan-20261026\\ejecuciones\\20261128-I486-advanced-first\\hal486.phase-tolerant-r3.dll",
+      "source_sha256": "f55329c78872971cccc81591b28d8e93f1d2616208a45f8df9b5b216b9907a86",
+      "sha256": "f81e652624e0aaf23251ec28eab7e2d087a7e04bc42680b047e92fe4fe95e063",
+      "before_bytes": 217600,
+      "after_bytes": 208896,
+      "gaps_removed": [
+        {
+          "offset": 132608,
+          "bytes": 8704,
+          "nonzero_bytes": 8455,
+          "sha256": "a60fcc3cba0bed178742d69154a2d5fdcdddf8c51c93e85d48112a8c43db5425"
+        }
+      ]
+    },
+    {
+      "source": "$WORKSPACE/vista-486-plan-20261026\\candidatos-etapa7\\BOOTMGR.paired-pit-stage7.experimental",
+      "destination": "$WORKSPACE/vista-486-plan-20261026\\ejecuciones\\20261128-I486-advanced-first\\media-r2\\BOOTMGR.normalized",
+      "source_sha256": "fd8820fc0860b55cbd9f719b28a91a848df193f27a2aa25612a63b1392afc48f",
+      "sha256": "fd343b4ea4d002befa985f5f2d5cce8287f3b51bd6612289de3f55bd90045ad0",
+      "before_bytes": 334819,
+      "after_bytes": 327513,
+      "gaps_removed": [
+        {
+          "offset": 436736,
+          "bytes": 8704,
+          "nonzero_bytes": 8454,
+          "sha256": "88882a6d4d464725a3c962999562458648adb33253c74b8182b630f3fee36df9"
+        }
+      ],
+      "embedded_app": "$WORKSPACE/vista-486-plan-20261026\\ejecuciones\\20261128-I486-advanced-first\\media-r2\\bootmgr-normalized-app.exe",
+      "native_decompression_roundtrip": true,
+      "compression": {
+        "header": 23424,
+        "compressed_bytes": 295880,
+        "expanded_bytes": 439808,
+        "start": 31632
+      }
+    }
+  ],
+  "scope": "Direct kernel CX8 at 55 audited sites. Cached family >=5 plus CX8 uses native instructions; UP resident RAM uses the W2K-style fallback. Existing user and slow memory backend retained.",
+  "status": "candidate_r6_integrated_and_verified",
+  "output_iso": "$WORKSPACE/Windows-Vista-SP2-x86-486-ACPI-r6.iso",
+  "output_sha256": "5e49bcb244090d039ee92ed494bdfa902f8babd04521114a61994d7ab7bbb245",
+  "output_bytes": 2916315136,
+  "verified_payloads_both_namespaces": 729,
+  "boot_catalog_check": "pass",
+  "source_iso_unchanged": true,
+  "runtime_boot_validated": false
+}

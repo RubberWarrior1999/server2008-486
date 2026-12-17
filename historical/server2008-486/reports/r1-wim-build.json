@@ -1,0 +1,91 @@
+{
+  "status": "pass",
+  "wims": [
+    {
+      "profile": "486",
+      "wim": "boot",
+      "path": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\media\\486\\boot.wim",
+      "bytes": 131922102,
+      "sha256": "0ce2bcdda2869e057d4005ab0dd5b4ad919b3b06cc30f742af53a2f6ea5f9d3c",
+      "full_integrity": "pass",
+      "images": [
+        {
+          "index": 1,
+          "file_count": 3186,
+          "all_file_resource_hashes_verified": true,
+          "operations_verified": 19,
+          "original_Server_account_hives_preserved": true
+        },
+        {
+          "index": 2,
+          "file_count": 3941,
+          "all_file_resource_hashes_verified": true,
+          "operations_verified": 21,
+          "original_Server_account_hives_preserved": true
+        }
+      ]
+    },
+    {
+      "profile": "486",
+      "wim": "install",
+      "path": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\media\\486\\install.wim",
+      "bytes": 1497115703,
+      "sha256": "15ea00ecea61ff3e377876d9f56a4b499aafec52344541d0940fc22ebbbeb256",
+      "full_integrity": "pass",
+      "images": [
+        {
+          "index": 1,
+          "file_count": 41607,
+          "all_file_resource_hashes_verified": true,
+          "operations_verified": 60,
+          "original_Server_account_hives_preserved": true
+        }
+      ]
+    },
+    {
+      "profile": "native",
+      "wim": "boot",
+      "path": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\media\\native\\boot.wim",
+      "bytes": 130103427,
+      "sha256": "7e505b1d2af1f03343dd226f36e9adcb28d419b957e513589feb9171e525371a",
+      "full_integrity": "pass",
+      "images": [
+        {
+          "index": 1,
+          "file_count": 3185,
+          "all_file_resource_hashes_verified": true,
+          "operations_verified": 8,
+          "original_Server_account_hives_preserved": true
+        },
+        {
+          "index": 2,
+          "file_count": 3940,
+          "all_file_resource_hashes_verified": true,
+          "operations_verified": 10,
+          "original_Server_account_hives_preserved": true
+        }
+      ]
+    },
+    {
+      "profile": "native",
+      "wim": "install",
+      "path": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\media\\native\\install.wim",
+      "bytes": 1495284759,
+      "sha256": "483541ccaa764577a703915de1fd7f1fa05fce4e90d9b71c1cf677fd9e507b62",
+      "full_integrity": "pass",
+      "images": [
+        {
+          "index": 1,
+          "file_count": 41606,
+          "all_file_resource_hashes_verified": true,
+          "operations_verified": 17,
+          "original_Server_account_hives_preserved": true
+        }
+      ]
+    }
+  ],
+  "Enterprise_only": true,
+  "all_WIM_file_resource_hashes_verified": true,
+  "original_WIMs_modified": false,
+  "boot_or_installation_validated": false
+}

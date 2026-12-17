@@ -1,0 +1,346 @@
+{
+  "utc": "2026-12-01T17:45:01.009136+00:00",
+  "pid": 5496,
+  "read_only": true,
+  "count": 1,
+  "hold_reason": 1,
+  "records": [
+    {
+      "sequence": 1,
+      "event": 2,
+      "argument": 1,
+      "return_address": "0x8908e97a",
+      "thread": "0x809d1278",
+      "process": "0x808eb1b0",
+      "pid": 436,
+      "tid": 892,
+      "name": "lsass.exe",
+      "exception_code": "0xc0000005",
+      "exception_address": "0x8908e97a",
+      "number_parameters": 0,
+      "memory_operation": 0,
+      "fault_address": "0x0",
+      "trap": {
+        "DbgEbp": "0x13bfd00",
+        "DbgEip": "0x77de5e86",
+        "DbgArgMark": "0xbadb0d00",
+        "DbgArgPointer": "0x13bfcec",
+        "TempSegCs": "0x0",
+        "Logging": "0x0",
+        "Reserved": "0x0",
+        "TempEsp": "0x0",
+        "Dr0": "0x0",
+        "Dr1": "0x0",
+        "Dr2": "0x0",
+        "Dr3": "0x0",
+        "Dr6": "0x0",
+        "Dr7": "0x0",
+        "SegGs": "0x0",
+        "SegEs": "0x23",
+        "SegDs": "0x23",
+        "Edx": "0x0",
+        "Ecx": "0x0",
+        "Eax": "0x0",
+        "PreviousPreviousMode": "0x1",
+        "ExceptionList": "0xffffffff",
+        "SegFs": "0x3b",
+        "Edi": "0x77e44300",
+        "Esi": "0x77e44460",
+        "Ebx": "0x0",
+        "Ebp": "0x13bfd00",
+        "ErrCode": "0x0",
+        "Eip": "0x77de5e86",
+        "SegCs": "0x1b",
+        "EFlags": "0x246",
+        "HardwareEsp": "0x13bfce4",
+        "HardwareSegSs": "0x23"
+      },
+      "TEB": "0x7ffdf000",
+      "ticks": 0,
+      "CR3": "0xd4b8000"
+    }
+  ],
+  "snapshot_atomic": false,
+  "all_loaded_diagnostic_hooks_verified": true,
+  "capture_source": "Frozen NtTerminateProcess entry arguments; no guest logging buffer",
+  "original_kernel_layout_preserved": true,
+  "first_chance": null,
+  "termination_handle": "0x0",
+  "RAM_sample": {
+    "path": "C:\\Users\\user\\Downloads\\server2008-486\\dynarec-investigation\\minimal-terminate\\lsass-held.ram",
+    "bytes": 268435456,
+    "sha256": "a8ee4bdf5bc6a507c9f7b9ec204dab83477f90edb159958ff4740d3542e08902"
+  },
+  "LSASS_user_modules": [
+    {
+      "base": "0x7a0000",
+      "bytes": 24576,
+      "path": "X:\\windows\\system32\\lsass.exe"
+    },
+    {
+      "base": "0x77d80000",
+      "bytes": 1208320,
+      "path": "X:\\windows\\system32\\ntdll.dll"
+    },
+    {
+      "base": "0x76b10000",
+      "bytes": 901120,
+      "path": "X:\\windows\\system32\\kernel32.dll"
+    },
+    {
+      "base": "0x768d0000",
+      "bytes": 811008,
+      "path": "X:\\windows\\system32\\ADVAPI32.dll"
+    },
+    {
+      "base": "0x77be0000",
+      "bytes": 798720,
+      "path": "X:\\windows\\system32\\RPCRT4.dll"
+    },
+    {
+      "base": "0x778f0000",
+      "bytes": 696320,
+      "path": "X:\\windows\\system32\\msvcrt.dll"
+    },
+    {
+      "base": "0x76380000",
+      "bytes": 1269760,
+      "path": "X:\\windows\\system32\\LSASRV.dll"
+    },
+    {
+      "base": "0x765d0000",
+      "bytes": 81920,
+      "path": "X:\\windows\\system32\\Secur32.dll"
+    },
+    {
+      "base": "0x76a70000",
+      "bytes": 643072,
+      "path": "X:\\windows\\system32\\USER32.dll"
+    },
+    {
+      "base": "0x76a20000",
+      "bytes": 307200,
+      "path": "X:\\windows\\system32\\GDI32.dll"
+    },
+    {
+      "base": "0x762d0000",
+      "bytes": 503808,
+      "path": "X:\\windows\\system32\\SAMSRV.dll"
+    },
+    {
+      "base": "0x76230000",
+      "bytes": 69632,
+      "path": "X:\\windows\\system32\\cryptdll.dll"
+    },
+    {
+      "base": "0x761f0000",
+      "bytes": 180224,
+      "path": "X:\\windows\\system32\\DNSAPI.dll"
+    },
+    {
+      "base": "0x769a0000",
+      "bytes": 184320,
+      "path": "X:\\windows\\system32\\WS2_32.dll"
+    },
+    {
+      "base": "0x76720000",
+      "bytes": 24576,
+      "path": "X:\\windows\\system32\\NSI.dll"
+    },
+    {
+      "base": "0x76250000",
+      "bytes": 483328,
+      "path": "X:\\windows\\system32\\NETAPI32.dll"
+    },
+    {
+      "base": "0x76680000",
+      "bytes": 28672,
+      "path": "X:\\windows\\system32\\PSAPI.DLL"
+    },
+    {
+      "base": "0x761d0000",
+      "bytes": 69632,
+      "path": "X:\\windows\\system32\\SAMLIB.dll"
+    },
+    {
+      "base": "0x761b0000",
+      "bytes": 73728,
+      "path": "X:\\windows\\system32\\MSASN1.dll"
+    },
+    {
+      "base": "0x76190000",
+      "bytes": 98304,
+      "path": "X:\\windows\\system32\\NTDSAPI.dll"
+    },
+    {
+      "base": "0x769d0000",
+      "bytes": 299008,
+      "path": "X:\\windows\\system32\\WLDAP32.dll"
+    },
+    {
+      "base": "0x76170000",
+      "bytes": 69632,
+      "path": "X:\\windows\\system32\\FeClient.dll"
+    },
+    {
+      "base": "0x76150000",
+      "bytes": 81920,
+      "path": "X:\\windows\\system32\\MPR.dll"
+    },
+    {
+      "base": "0x765b0000",
+      "bytes": 122880,
+      "path": "X:\\windows\\system32\\USERENV.dll"
+    },
+    {
+      "base": "0x75e90000",
+      "bytes": 991232,
+      "path": "X:\\windows\\system32\\CRYPT32.dll"
+    },
+    {
+      "base": "0x76100000",
+      "bytes": 237568,
+      "path": "X:\\windows\\system32\\slc.dll"
+    },
+    {
+      "base": "0x76570000",
+      "bytes": 28672,
+      "path": "X:\\windows\\system32\\SYSNTFY.dll"
+    },
+    {
+      "base": "0x760c0000",
+      "bytes": 262144,
+      "path": "X:\\windows\\system32\\wevtapi.dll"
+    },
+    {
+      "base": "0x760a0000",
+      "bytes": 102400,
+      "path": "X:\\windows\\system32\\IPHLPAPI.DLL"
+    },
+    {
+      "base": "0x76040000",
+      "bytes": 217088,
+      "path": "X:\\windows\\system32\\dhcpcsvc.DLL"
+    },
+    {
+      "base": "0x76140000",
+      "bytes": 28672,
+      "path": "X:\\windows\\system32\\WINNSI.DLL"
+    },
+    {
+      "base": "0x76010000",
+      "bytes": 139264,
+      "path": "X:\\windows\\system32\\dhcpcsvc6.DLL"
+    },
+    {
+      "base": "0x76780000",
+      "bytes": 122880,
+      "path": "X:\\windows\\system32\\IMM32.DLL"
+    },
+    {
+      "base": "0x77cb0000",
+      "bytes": 819200,
+      "path": "X:\\windows\\system32\\MSCTF.dll"
+    },
+    {
+      "base": "0x76bf0000",
+      "bytes": 36864,
+      "path": "X:\\windows\\system32\\LPK.DLL"
+    },
+    {
+      "base": "0x77b60000",
+      "bytes": 512000,
+      "path": "X:\\windows\\system32\\USP10.dll"
+    },
+    {
+      "base": "0x76090000",
+      "bytes": 24576,
+      "path": "X:\\windows\\system32\\cngaudit.dll"
+    },
+    {
+      "base": "0x76350000",
+      "bytes": 90112,
+      "path": "X:\\windows\\system32\\AUTHZ.dll"
+    },
+    {
+      "base": "0x75f90000",
+      "bytes": 217088,
+      "path": "X:\\windows\\system32\\ncrypt.dll"
+    },
+    {
+      "base": "0x75e40000",
+      "bytes": 282624,
+      "path": "X:\\windows\\system32\\BCRYPT.dll"
+    },
+    {
+      "base": "0x76080000",
+      "bytes": 8192,
+      "path": "X:\\windows\\system32\\msprivs.dll"
+    },
+    {
+      "base": "0x75d80000",
+      "bytes": 512000,
+      "path": "X:\\windows\\system32\\kerberos.dll"
+    },
+    {
+      "base": "0x75fd0000",
+      "bytes": 225280,
+      "path": "X:\\windows\\system32\\msv1_0.dll"
+    },
+    {
+      "base": "0x75ce0000",
+      "bytes": 606208,
+      "path": "X:\\windows\\system32\\netlogon.dll"
+    },
+    {
+      "base": "0x75c00000",
+      "bytes": 880640,
+      "path": "X:\\windows\\system32\\WINBRAND.dll"
+    },
+    {
+      "base": "0x75bb0000",
+      "bytes": 278528,
+      "path": "X:\\windows\\system32\\schannel.dll"
+    },
+    {
+      "base": "0x75b80000",
+      "bytes": 180224,
+      "path": "X:\\windows\\system32\\wdigest.dll"
+    },
+    {
+      "base": "0x75b40000",
+      "bytes": 241664,
+      "path": "X:\\windows\\system32\\rsaenh.dll"
+    },
+    {
+      "base": "0x75b20000",
+      "bytes": 86016,
+      "path": "X:\\windows\\system32\\GPAPI.dll"
+    },
+    {
+      "base": "0x779a0000",
+      "bytes": 1613824,
+      "path": "X:\\windows\\system32\\setupapi.dll"
+    },
+    {
+      "base": "0x76c00000",
+      "bytes": 577536,
+      "path": "X:\\windows\\system32\\OLEAUT32.dll"
+    },
+    {
+      "base": "0x76c90000",
+      "bytes": 1331200,
+      "path": "X:\\windows\\system32\\ole32.dll"
+    },
+    {
+      "base": "0x75e10000",
+      "bytes": 188416,
+      "path": "X:\\windows\\system32\\scecli.dll"
+    },
+    {
+      "base": "0x75af0000",
+      "bytes": 135168,
+      "path": "X:\\windows\\system32\\NTMARTA.DLL"
+    }
+  ]
+}

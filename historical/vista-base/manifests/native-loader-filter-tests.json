@@ -1,0 +1,152 @@
+{
+  "status": "pass",
+  "cases": [
+    {
+      "image": "winload",
+      "patched": false,
+      "status": "0x0",
+      "result": "0x0"
+    },
+    {
+      "image": "winload",
+      "patched": false,
+      "status": "0xc0000428",
+      "result": "0xc0000428"
+    },
+    {
+      "image": "winload",
+      "patched": false,
+      "status": "0xc000007b",
+      "result": "0xc000007b"
+    },
+    {
+      "image": "winload",
+      "patched": false,
+      "status": "0xc0000001",
+      "result": "0xc0000001"
+    },
+    {
+      "image": "winload",
+      "patched": false,
+      "status": "0xc000009a",
+      "result": "0xc000009a"
+    },
+    {
+      "image": "winload",
+      "patched": false,
+      "status": "0x80000003",
+      "result": "0x80000003"
+    },
+    {
+      "image": "winload",
+      "patched": true,
+      "status": "0x0",
+      "result": "0x0"
+    },
+    {
+      "image": "winload",
+      "patched": true,
+      "status": "0xc0000428",
+      "result": "0x0"
+    },
+    {
+      "image": "winload",
+      "patched": true,
+      "status": "0xc000007b",
+      "result": "0xc000007b"
+    },
+    {
+      "image": "winload",
+      "patched": true,
+      "status": "0xc0000001",
+      "result": "0xc0000001"
+    },
+    {
+      "image": "winload",
+      "patched": true,
+      "status": "0xc000009a",
+      "result": "0xc000009a"
+    },
+    {
+      "image": "winload",
+      "patched": true,
+      "status": "0x80000003",
+      "result": "0x80000003"
+    },
+    {
+      "image": "bootmgr-app",
+      "patched": false,
+      "status": "0x0",
+      "result": "0x0"
+    },
+    {
+      "image": "bootmgr-app",
+      "patched": false,
+      "status": "0xc0000428",
+      "result": "0xc0000428"
+    },
+    {
+      "image": "bootmgr-app",
+      "patched": false,
+      "status": "0xc000007b",
+      "result": "0xc000007b"
+    },
+    {
+      "image": "bootmgr-app",
+      "patched": false,
+      "status": "0xc0000001",
+      "result": "0xc0000001"
+    },
+    {
+      "image": "bootmgr-app",
+      "patched": false,
+      "status": "0xc000009a",
+      "result": "0xc000009a"
+    },
+    {
+      "image": "bootmgr-app",
+      "patched": false,
+      "status": "0x80000003",
+      "result": "0x80000003"
+    },
+    {
+      "image": "bootmgr-app",
+      "patched": true,
+      "status": "0x0",
+      "result": "0x0"
+    },
+    {
+      "image": "bootmgr-app",
+      "patched": true,
+      "status": "0xc0000428",
+      "result": "0x0"
+    },
+    {
+      "image": "bootmgr-app",
+      "patched": true,
+      "status": "0xc000007b",
+      "result": "0xc000007b"
+    },
+    {
+      "image": "bootmgr-app",
+      "patched": true,
+      "status": "0xc0000001",
+      "result": "0xc0000001"
+    },
+    {
+      "image": "bootmgr-app",
+      "patched": true,
+      "status": "0xc000009a",
+      "result": "0xc000009a"
+    },
+    {
+      "image": "bootmgr-app",
+      "patched": true,
+      "status": "0x80000003",
+      "result": "0x80000003"
+    }
+  ],
+  "only_INVALID_IMAGE_HASH_filtered": true,
+  "all_other_executable_section_bytes_preserved": true,
+  "native_CPUID_TSC_CX8_CR4_bytes_unchanged": true
+}

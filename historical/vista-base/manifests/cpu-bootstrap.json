@@ -1,0 +1,25 @@
+{
+  "utc": "2026-12-01T13:39:47.097243+00:00",
+  "path": "$WORKSPACE/vista-486-r13\\native\\ACPIBOOT.IMG",
+  "sha256": "9c1076a6ce7579b1d339a31b6ac81bd31454a0e929856eec3bf9631321c685d7",
+  "source_sha256": "e2bfad10e72d1d2da2f01a122af04726f7eccac7f818240bb57f089536c621f4",
+  "GRUB": {
+    "source_sha256": "124988a6091248111f5d372ad210f21250a42cfd05d9d6366be28347b6368675",
+    "sha256": "30455ceac46a247d9c658dcc0451b056024ca491faf8ba5b06f3882029e9ff8d",
+    "bytes": 217769,
+    "function_file_offset": "0x11970",
+    "function_loaded_address": "0x17b70",
+    "selector_bytes": 251,
+    "original_function_upper_bound": 739,
+    "name_file_offset": "0x2daa5",
+    "command": "checktype",
+    "replaced_unused_builtin": "checktime",
+    "GRUB_version_preserved": "0.4.4 2009-03-31",
+    "checkrange_file_offset": "0x117f3",
+    "builtin_descriptor_unchanged": true
+  },
+  "menu": "timeout 5\ndefault 0\ntitle Automatic start or install - Vista CPU profile\nerrorcheck off\nfind --ignore-floppies --ignore-cd --set-root /BOOTMGR && chainloader /BOOTMGR && boot\nerrorcheck on\ncdrom --init\nmap --hook\nroot (cd0)\ncheckrange 2:6 checktype && chainloader /BOOTNAT && boot\ncheckrange 1 checktype && chainloader /BOOTMGR && boot\n\ntitle Install Windows Vista - automatic CPU profile\ncdrom --init\nmap --hook\nroot (cd0)\ncheckrange 2:6 checktype && chainloader /BOOTNAT && boot\ncheckrange 1 checktype && chainloader /BOOTMGR && boot\n\ntitle Start an installed Windows only\nfind --ignore-floppies --ignore-cd --set-root /BOOTMGR\nchainloader /BOOTMGR\nboot\n",
+  "no_CR4_boot_core_preserved": true,
+  "ACPI_tables_unchanged": true,
+  "runtime_boot_validated": false
+}

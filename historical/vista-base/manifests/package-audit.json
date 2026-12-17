@@ -1,0 +1,24 @@
+{
+  "utc": "2026-12-01T14:55:27.969840+00:00",
+  "status": "pass",
+  "local_markdown_links_verified": 12,
+  "source_python_syntax_verified": 336,
+  "CSV_counts_verified": {
+    "KERNEL-CX8-55-SITES.csv": 55,
+    "DRIVER-CX8-180-SITES.csv": 180,
+    "NATIVE-PROFILE-PATCHES.csv": 10,
+    "DRIVER-PE-EXTENTS.csv": 30
+  },
+  "private_and_Windows_binary_formats_present": false,
+  "canonical_narrative_documents": 1,
+  "portable_ISOs_verified": [
+    "rc5",
+    "r14-rc2"
+  ],
+  "cleanup_complete": true,
+  "previous_ISO_required": false,
+  "portable_directory_reproduction_verified": [
+    "rc5",
+    "r14-rc2"
+  ]
+}

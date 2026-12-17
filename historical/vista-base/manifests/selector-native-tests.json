@@ -1,0 +1,2070 @@
+{
+  "status": "pass",
+  "router_cases": [
+    {
+      "cpuid": false,
+      "max_leaf": 0,
+      "signature": "0x0",
+      "classification": {
+        "route": 1,
+        "name": "486/no CPUID",
+        "family": 0,
+        "model": 0,
+        "stepping": 0,
+        "processor_type": 0,
+        "vendor": "GenuineIntel",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": []
+    },
+    {
+      "cpuid": false,
+      "max_leaf": 0,
+      "signature": "0x0",
+      "classification": {
+        "route": 1,
+        "name": "486/no CPUID",
+        "family": 0,
+        "model": 0,
+        "stepping": 0,
+        "processor_type": 0,
+        "vendor": "GenuineIntel",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": []
+    },
+    {
+      "cpuid": false,
+      "max_leaf": 1,
+      "signature": "0x300",
+      "classification": {
+        "route": 1,
+        "name": "486/no CPUID",
+        "family": 3,
+        "model": 0,
+        "stepping": 0,
+        "processor_type": 0,
+        "vendor": "GenuineIntel",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": []
+    },
+    {
+      "cpuid": false,
+      "max_leaf": 1,
+      "signature": "0x300",
+      "classification": {
+        "route": 1,
+        "name": "486/no CPUID",
+        "family": 3,
+        "model": 0,
+        "stepping": 0,
+        "processor_type": 0,
+        "vendor": "GenuineIntel",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": []
+    },
+    {
+      "cpuid": false,
+      "max_leaf": 1,
+      "signature": "0x400",
+      "classification": {
+        "route": 1,
+        "name": "486/no CPUID",
+        "family": 4,
+        "model": 0,
+        "stepping": 0,
+        "processor_type": 0,
+        "vendor": "GenuineIntel",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": []
+    },
+    {
+      "cpuid": false,
+      "max_leaf": 1,
+      "signature": "0x400",
+      "classification": {
+        "route": 1,
+        "name": "486/no CPUID",
+        "family": 4,
+        "model": 0,
+        "stepping": 0,
+        "processor_type": 0,
+        "vendor": "GenuineIntel",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": []
+    },
+    {
+      "cpuid": false,
+      "max_leaf": 1,
+      "signature": "0x421",
+      "classification": {
+        "route": 1,
+        "name": "486/no CPUID",
+        "family": 4,
+        "model": 2,
+        "stepping": 1,
+        "processor_type": 0,
+        "vendor": "GenuineIntel",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": []
+    },
+    {
+      "cpuid": false,
+      "max_leaf": 1,
+      "signature": "0x421",
+      "classification": {
+        "route": 1,
+        "name": "486/no CPUID",
+        "family": 4,
+        "model": 2,
+        "stepping": 1,
+        "processor_type": 0,
+        "vendor": "GenuineIntel",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": []
+    },
+    {
+      "cpuid": false,
+      "max_leaf": 1,
+      "signature": "0x520",
+      "classification": {
+        "route": 1,
+        "name": "486/no CPUID",
+        "family": 5,
+        "model": 2,
+        "stepping": 0,
+        "processor_type": 0,
+        "vendor": "GenuineIntel",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": []
+    },
+    {
+      "cpuid": false,
+      "max_leaf": 1,
+      "signature": "0x520",
+      "classification": {
+        "route": 1,
+        "name": "486/no CPUID",
+        "family": 5,
+        "model": 2,
+        "stepping": 0,
+        "processor_type": 0,
+        "vendor": "GenuineIntel",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": []
+    },
+    {
+      "cpuid": false,
+      "max_leaf": 1,
+      "signature": "0x531",
+      "classification": {
+        "route": 1,
+        "name": "486/no CPUID",
+        "family": 5,
+        "model": 3,
+        "stepping": 1,
+        "processor_type": 0,
+        "vendor": "GenuineIntel",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": []
+    },
+    {
+      "cpuid": false,
+      "max_leaf": 1,
+      "signature": "0x531",
+      "classification": {
+        "route": 1,
+        "name": "486/no CPUID",
+        "family": 5,
+        "model": 3,
+        "stepping": 1,
+        "processor_type": 0,
+        "vendor": "GenuineIntel",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": []
+    },
+    {
+      "cpuid": false,
+      "max_leaf": 1,
+      "signature": "0x600",
+      "classification": {
+        "route": 1,
+        "name": "486/no CPUID",
+        "family": 6,
+        "model": 0,
+        "stepping": 0,
+        "processor_type": 0,
+        "vendor": "GenuineIntel",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": []
+    },
+    {
+      "cpuid": false,
+      "max_leaf": 1,
+      "signature": "0x600",
+      "classification": {
+        "route": 1,
+        "name": "486/no CPUID",
+        "family": 6,
+        "model": 0,
+        "stepping": 0,
+        "processor_type": 0,
+        "vendor": "GenuineIntel",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": []
+    },
+    {
+      "cpuid": false,
+      "max_leaf": 1,
+      "signature": "0xf00",
+      "classification": {
+        "route": 1,
+        "name": "486/no CPUID",
+        "family": 15,
+        "model": 0,
+        "stepping": 0,
+        "processor_type": 0,
+        "vendor": "GenuineIntel",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": []
+    },
+    {
+      "cpuid": false,
+      "max_leaf": 1,
+      "signature": "0xf00",
+      "classification": {
+        "route": 1,
+        "name": "486/no CPUID",
+        "family": 15,
+        "model": 0,
+        "stepping": 0,
+        "processor_type": 0,
+        "vendor": "GenuineIntel",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": []
+    },
+    {
+      "cpuid": false,
+      "max_leaf": 1,
+      "signature": "0x20f00",
+      "classification": {
+        "route": 1,
+        "name": "486/no CPUID",
+        "family": 15,
+        "model": 32,
+        "stepping": 0,
+        "processor_type": 0,
+        "vendor": "GenuineIntel",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": []
+    },
+    {
+      "cpuid": false,
+      "max_leaf": 1,
+      "signature": "0x20f00",
+      "classification": {
+        "route": 1,
+        "name": "486/no CPUID",
+        "family": 15,
+        "model": 32,
+        "stepping": 0,
+        "processor_type": 0,
+        "vendor": "GenuineIntel",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": []
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 0,
+      "signature": "0x0",
+      "classification": {
+        "route": 1,
+        "name": "486/no CPUID",
+        "family": 0,
+        "model": 0,
+        "stepping": 0,
+        "processor_type": 0,
+        "vendor": "GenuineIntel",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 0,
+      "signature": "0x0",
+      "classification": {
+        "route": 1,
+        "name": "486/no CPUID",
+        "family": 0,
+        "model": 0,
+        "stepping": 0,
+        "processor_type": 0,
+        "vendor": "GenuineIntel",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x300",
+      "classification": {
+        "route": 1,
+        "name": "486/no CPUID",
+        "family": 3,
+        "model": 0,
+        "stepping": 0,
+        "processor_type": 0,
+        "vendor": "GenuineIntel",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x300",
+      "classification": {
+        "route": 1,
+        "name": "486/no CPUID",
+        "family": 3,
+        "model": 0,
+        "stepping": 0,
+        "processor_type": 0,
+        "vendor": "GenuineIntel",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x400",
+      "classification": {
+        "route": 1,
+        "name": "486/no CPUID",
+        "family": 4,
+        "model": 0,
+        "stepping": 0,
+        "processor_type": 0,
+        "vendor": "GenuineIntel",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x400",
+      "classification": {
+        "route": 1,
+        "name": "486/no CPUID",
+        "family": 4,
+        "model": 0,
+        "stepping": 0,
+        "processor_type": 0,
+        "vendor": "GenuineIntel",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x421",
+      "classification": {
+        "route": 1,
+        "name": "486/no CPUID",
+        "family": 4,
+        "model": 2,
+        "stepping": 1,
+        "processor_type": 0,
+        "vendor": "GenuineIntel",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x421",
+      "classification": {
+        "route": 1,
+        "name": "486/no CPUID",
+        "family": 4,
+        "model": 2,
+        "stepping": 1,
+        "processor_type": 0,
+        "vendor": "GenuineIntel",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x520",
+      "classification": {
+        "route": 5,
+        "name": "Intel Pentium P54C family5/model2",
+        "family": 5,
+        "model": 2,
+        "stepping": 0,
+        "processor_type": 0,
+        "vendor": "GenuineIntel",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x520",
+      "classification": {
+        "route": 5,
+        "name": "Intel Pentium P54C family5/model2",
+        "family": 5,
+        "model": 2,
+        "stepping": 0,
+        "processor_type": 0,
+        "vendor": "GenuineIntel",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x531",
+      "classification": {
+        "route": 3,
+        "name": "Intel P24T OverDrive family5/model3",
+        "family": 5,
+        "model": 3,
+        "stepping": 1,
+        "processor_type": 0,
+        "vendor": "GenuineIntel",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x531",
+      "classification": {
+        "route": 3,
+        "name": "Intel P24T OverDrive family5/model3",
+        "family": 5,
+        "model": 3,
+        "stepping": 1,
+        "processor_type": 0,
+        "vendor": "GenuineIntel",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x600",
+      "classification": {
+        "route": 2,
+        "name": "other family >=5",
+        "family": 6,
+        "model": 0,
+        "stepping": 0,
+        "processor_type": 0,
+        "vendor": "GenuineIntel",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x600",
+      "classification": {
+        "route": 2,
+        "name": "other family >=5",
+        "family": 6,
+        "model": 0,
+        "stepping": 0,
+        "processor_type": 0,
+        "vendor": "GenuineIntel",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0xf00",
+      "classification": {
+        "route": 2,
+        "name": "other family >=5",
+        "family": 15,
+        "model": 0,
+        "stepping": 0,
+        "processor_type": 0,
+        "vendor": "GenuineIntel",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0xf00",
+      "classification": {
+        "route": 2,
+        "name": "other family >=5",
+        "family": 15,
+        "model": 0,
+        "stepping": 0,
+        "processor_type": 0,
+        "vendor": "GenuineIntel",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x20f00",
+      "classification": {
+        "route": 2,
+        "name": "other family >=5",
+        "family": 15,
+        "model": 32,
+        "stepping": 0,
+        "processor_type": 0,
+        "vendor": "GenuineIntel",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x20f00",
+      "classification": {
+        "route": 2,
+        "name": "other family >=5",
+        "family": 15,
+        "model": 32,
+        "stepping": 0,
+        "processor_type": 0,
+        "vendor": "GenuineIntel",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x1530",
+      "classification": {
+        "route": 3,
+        "name": "Intel P24T OverDrive family5/model3",
+        "family": 5,
+        "model": 3,
+        "stepping": 0,
+        "processor_type": 1,
+        "vendor": "GenuineIntel",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x1531",
+      "classification": {
+        "route": 3,
+        "name": "Intel P24T OverDrive family5/model3",
+        "family": 5,
+        "model": 3,
+        "stepping": 1,
+        "processor_type": 1,
+        "vendor": "GenuineIntel",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x1532",
+      "classification": {
+        "route": 3,
+        "name": "Intel P24T OverDrive family5/model3",
+        "family": 5,
+        "model": 3,
+        "stepping": 2,
+        "processor_type": 1,
+        "vendor": "GenuineIntel",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x1533",
+      "classification": {
+        "route": 3,
+        "name": "Intel P24T OverDrive family5/model3",
+        "family": 5,
+        "model": 3,
+        "stepping": 3,
+        "processor_type": 1,
+        "vendor": "GenuineIntel",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x1534",
+      "classification": {
+        "route": 3,
+        "name": "Intel P24T OverDrive family5/model3",
+        "family": 5,
+        "model": 3,
+        "stepping": 4,
+        "processor_type": 1,
+        "vendor": "GenuineIntel",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x1535",
+      "classification": {
+        "route": 3,
+        "name": "Intel P24T OverDrive family5/model3",
+        "family": 5,
+        "model": 3,
+        "stepping": 5,
+        "processor_type": 1,
+        "vendor": "GenuineIntel",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x1536",
+      "classification": {
+        "route": 3,
+        "name": "Intel P24T OverDrive family5/model3",
+        "family": 5,
+        "model": 3,
+        "stepping": 6,
+        "processor_type": 1,
+        "vendor": "GenuineIntel",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x1537",
+      "classification": {
+        "route": 3,
+        "name": "Intel P24T OverDrive family5/model3",
+        "family": 5,
+        "model": 3,
+        "stepping": 7,
+        "processor_type": 1,
+        "vendor": "GenuineIntel",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x1538",
+      "classification": {
+        "route": 3,
+        "name": "Intel P24T OverDrive family5/model3",
+        "family": 5,
+        "model": 3,
+        "stepping": 8,
+        "processor_type": 1,
+        "vendor": "GenuineIntel",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x1539",
+      "classification": {
+        "route": 3,
+        "name": "Intel P24T OverDrive family5/model3",
+        "family": 5,
+        "model": 3,
+        "stepping": 9,
+        "processor_type": 1,
+        "vendor": "GenuineIntel",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x153a",
+      "classification": {
+        "route": 3,
+        "name": "Intel P24T OverDrive family5/model3",
+        "family": 5,
+        "model": 3,
+        "stepping": 10,
+        "processor_type": 1,
+        "vendor": "GenuineIntel",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x153b",
+      "classification": {
+        "route": 3,
+        "name": "Intel P24T OverDrive family5/model3",
+        "family": 5,
+        "model": 3,
+        "stepping": 11,
+        "processor_type": 1,
+        "vendor": "GenuineIntel",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x153c",
+      "classification": {
+        "route": 3,
+        "name": "Intel P24T OverDrive family5/model3",
+        "family": 5,
+        "model": 3,
+        "stepping": 12,
+        "processor_type": 1,
+        "vendor": "GenuineIntel",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x153d",
+      "classification": {
+        "route": 3,
+        "name": "Intel P24T OverDrive family5/model3",
+        "family": 5,
+        "model": 3,
+        "stepping": 13,
+        "processor_type": 1,
+        "vendor": "GenuineIntel",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x153e",
+      "classification": {
+        "route": 3,
+        "name": "Intel P24T OverDrive family5/model3",
+        "family": 5,
+        "model": 3,
+        "stepping": 14,
+        "processor_type": 1,
+        "vendor": "GenuineIntel",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x153f",
+      "classification": {
+        "route": 3,
+        "name": "Intel P24T OverDrive family5/model3",
+        "family": 5,
+        "model": 3,
+        "stepping": 15,
+        "processor_type": 1,
+        "vendor": "GenuineIntel",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x1530",
+      "classification": {
+        "route": 2,
+        "name": "other family >=5",
+        "family": 5,
+        "model": 3,
+        "stepping": 0,
+        "processor_type": 1,
+        "vendor": "AuthenticAMD",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x1531",
+      "classification": {
+        "route": 2,
+        "name": "other family >=5",
+        "family": 5,
+        "model": 3,
+        "stepping": 1,
+        "processor_type": 1,
+        "vendor": "AuthenticAMD",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x1532",
+      "classification": {
+        "route": 2,
+        "name": "other family >=5",
+        "family": 5,
+        "model": 3,
+        "stepping": 2,
+        "processor_type": 1,
+        "vendor": "AuthenticAMD",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x1533",
+      "classification": {
+        "route": 2,
+        "name": "other family >=5",
+        "family": 5,
+        "model": 3,
+        "stepping": 3,
+        "processor_type": 1,
+        "vendor": "AuthenticAMD",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x1534",
+      "classification": {
+        "route": 2,
+        "name": "other family >=5",
+        "family": 5,
+        "model": 3,
+        "stepping": 4,
+        "processor_type": 1,
+        "vendor": "AuthenticAMD",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x1535",
+      "classification": {
+        "route": 2,
+        "name": "other family >=5",
+        "family": 5,
+        "model": 3,
+        "stepping": 5,
+        "processor_type": 1,
+        "vendor": "AuthenticAMD",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x1536",
+      "classification": {
+        "route": 2,
+        "name": "other family >=5",
+        "family": 5,
+        "model": 3,
+        "stepping": 6,
+        "processor_type": 1,
+        "vendor": "AuthenticAMD",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x1537",
+      "classification": {
+        "route": 2,
+        "name": "other family >=5",
+        "family": 5,
+        "model": 3,
+        "stepping": 7,
+        "processor_type": 1,
+        "vendor": "AuthenticAMD",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x1538",
+      "classification": {
+        "route": 2,
+        "name": "other family >=5",
+        "family": 5,
+        "model": 3,
+        "stepping": 8,
+        "processor_type": 1,
+        "vendor": "AuthenticAMD",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x1539",
+      "classification": {
+        "route": 2,
+        "name": "other family >=5",
+        "family": 5,
+        "model": 3,
+        "stepping": 9,
+        "processor_type": 1,
+        "vendor": "AuthenticAMD",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x153a",
+      "classification": {
+        "route": 2,
+        "name": "other family >=5",
+        "family": 5,
+        "model": 3,
+        "stepping": 10,
+        "processor_type": 1,
+        "vendor": "AuthenticAMD",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x153b",
+      "classification": {
+        "route": 2,
+        "name": "other family >=5",
+        "family": 5,
+        "model": 3,
+        "stepping": 11,
+        "processor_type": 1,
+        "vendor": "AuthenticAMD",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x153c",
+      "classification": {
+        "route": 2,
+        "name": "other family >=5",
+        "family": 5,
+        "model": 3,
+        "stepping": 12,
+        "processor_type": 1,
+        "vendor": "AuthenticAMD",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x153d",
+      "classification": {
+        "route": 2,
+        "name": "other family >=5",
+        "family": 5,
+        "model": 3,
+        "stepping": 13,
+        "processor_type": 1,
+        "vendor": "AuthenticAMD",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x153e",
+      "classification": {
+        "route": 2,
+        "name": "other family >=5",
+        "family": 5,
+        "model": 3,
+        "stepping": 14,
+        "processor_type": 1,
+        "vendor": "AuthenticAMD",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x153f",
+      "classification": {
+        "route": 2,
+        "name": "other family >=5",
+        "family": 5,
+        "model": 3,
+        "stepping": 15,
+        "processor_type": 1,
+        "vendor": "AuthenticAMD",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x1530",
+      "classification": {
+        "route": 2,
+        "name": "other family >=5",
+        "family": 5,
+        "model": 3,
+        "stepping": 0,
+        "processor_type": 1,
+        "vendor": "CyrixInstead",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x1531",
+      "classification": {
+        "route": 2,
+        "name": "other family >=5",
+        "family": 5,
+        "model": 3,
+        "stepping": 1,
+        "processor_type": 1,
+        "vendor": "CyrixInstead",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x1532",
+      "classification": {
+        "route": 2,
+        "name": "other family >=5",
+        "family": 5,
+        "model": 3,
+        "stepping": 2,
+        "processor_type": 1,
+        "vendor": "CyrixInstead",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x1533",
+      "classification": {
+        "route": 2,
+        "name": "other family >=5",
+        "family": 5,
+        "model": 3,
+        "stepping": 3,
+        "processor_type": 1,
+        "vendor": "CyrixInstead",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x1534",
+      "classification": {
+        "route": 2,
+        "name": "other family >=5",
+        "family": 5,
+        "model": 3,
+        "stepping": 4,
+        "processor_type": 1,
+        "vendor": "CyrixInstead",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x1535",
+      "classification": {
+        "route": 2,
+        "name": "other family >=5",
+        "family": 5,
+        "model": 3,
+        "stepping": 5,
+        "processor_type": 1,
+        "vendor": "CyrixInstead",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x1536",
+      "classification": {
+        "route": 2,
+        "name": "other family >=5",
+        "family": 5,
+        "model": 3,
+        "stepping": 6,
+        "processor_type": 1,
+        "vendor": "CyrixInstead",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x1537",
+      "classification": {
+        "route": 2,
+        "name": "other family >=5",
+        "family": 5,
+        "model": 3,
+        "stepping": 7,
+        "processor_type": 1,
+        "vendor": "CyrixInstead",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x1538",
+      "classification": {
+        "route": 2,
+        "name": "other family >=5",
+        "family": 5,
+        "model": 3,
+        "stepping": 8,
+        "processor_type": 1,
+        "vendor": "CyrixInstead",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x1539",
+      "classification": {
+        "route": 2,
+        "name": "other family >=5",
+        "family": 5,
+        "model": 3,
+        "stepping": 9,
+        "processor_type": 1,
+        "vendor": "CyrixInstead",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x153a",
+      "classification": {
+        "route": 2,
+        "name": "other family >=5",
+        "family": 5,
+        "model": 3,
+        "stepping": 10,
+        "processor_type": 1,
+        "vendor": "CyrixInstead",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x153b",
+      "classification": {
+        "route": 2,
+        "name": "other family >=5",
+        "family": 5,
+        "model": 3,
+        "stepping": 11,
+        "processor_type": 1,
+        "vendor": "CyrixInstead",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x153c",
+      "classification": {
+        "route": 2,
+        "name": "other family >=5",
+        "family": 5,
+        "model": 3,
+        "stepping": 12,
+        "processor_type": 1,
+        "vendor": "CyrixInstead",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x153d",
+      "classification": {
+        "route": 2,
+        "name": "other family >=5",
+        "family": 5,
+        "model": 3,
+        "stepping": 13,
+        "processor_type": 1,
+        "vendor": "CyrixInstead",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x153e",
+      "classification": {
+        "route": 2,
+        "name": "other family >=5",
+        "family": 5,
+        "model": 3,
+        "stepping": 14,
+        "processor_type": 1,
+        "vendor": "CyrixInstead",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x153f",
+      "classification": {
+        "route": 2,
+        "name": "other family >=5",
+        "family": 5,
+        "model": 3,
+        "stepping": 15,
+        "processor_type": 1,
+        "vendor": "CyrixInstead",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x513",
+      "classification": {
+        "route": 4,
+        "name": "Intel Pentium P5 family5/model1",
+        "family": 5,
+        "model": 1,
+        "stepping": 3,
+        "processor_type": 0,
+        "vendor": "GenuineIntel",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x517",
+      "classification": {
+        "route": 4,
+        "name": "Intel Pentium P5 family5/model1",
+        "family": 5,
+        "model": 1,
+        "stepping": 7,
+        "processor_type": 0,
+        "vendor": "GenuineIntel",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x524",
+      "classification": {
+        "route": 5,
+        "name": "Intel Pentium P54C family5/model2",
+        "family": 5,
+        "model": 2,
+        "stepping": 4,
+        "processor_type": 0,
+        "vendor": "GenuineIntel",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x526",
+      "classification": {
+        "route": 5,
+        "name": "Intel Pentium P54C family5/model2",
+        "family": 5,
+        "model": 2,
+        "stepping": 6,
+        "processor_type": 0,
+        "vendor": "GenuineIntel",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x52c",
+      "classification": {
+        "route": 5,
+        "name": "Intel Pentium P54C family5/model2",
+        "family": 5,
+        "model": 2,
+        "stepping": 12,
+        "processor_type": 0,
+        "vendor": "GenuineIntel",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    },
+    {
+      "cpuid": true,
+      "max_leaf": 1,
+      "signature": "0x543",
+      "classification": {
+        "route": 6,
+        "name": "Intel Pentium MMX family5/model4",
+        "family": 5,
+        "model": 4,
+        "stepping": 3,
+        "processor_type": 0,
+        "vendor": "GenuineIntel",
+        "frequency_inferred_from_stepping": false
+      },
+      "queries": [
+        0,
+        1
+      ]
+    }
+  ],
+  "hal_cases": [
+    {
+      "cpu_hz": 62500000,
+      "base": "0x400000",
+      "initial_ticks": 0,
+      "signature": "0x1532",
+      "vendor": "GenuineIntel",
+      "factor": 245982054,
+      "samples": [
+        98785,
+        98788,
+        295395,
+        3874905,
+        1881999,
+        1752402
+      ]
+    },
+    {
+      "cpu_hz": 62500000,
+      "base": "0x400000",
+      "initial_ticks": 4294967587,
+      "signature": "0x1532",
+      "vendor": "GenuineIntel",
+      "factor": 245982054,
+      "samples": [
+        16747280,
+        16747283,
+        166673,
+        3746183,
+        1753278,
+        1623681
+      ]
+    },
+    {
+      "cpu_hz": 62500000,
+      "base": "0x82000000",
+      "initial_ticks": 0,
+      "signature": "0x1532",
+      "vendor": "GenuineIntel",
+      "factor": 245982054,
+      "samples": [
+        98785,
+        98788,
+        295395,
+        3874905,
+        1881999,
+        1752402
+      ]
+    },
+    {
+      "cpu_hz": 62500000,
+      "base": "0x82000000",
+      "initial_ticks": 4294967587,
+      "signature": "0x1532",
+      "vendor": "GenuineIntel",
+      "factor": 245982054,
+      "samples": [
+        16747280,
+        16747283,
+        166673,
+        3746183,
+        1753278,
+        1623681
+      ]
+    },
+    {
+      "cpu_hz": 83333333,
+      "base": "0x400000",
+      "initial_ticks": 0,
+      "signature": "0x1532",
+      "vendor": "GenuineIntel",
+      "factor": 184486594,
+      "samples": [
+        98785,
+        98789,
+        295395,
+        3874906,
+        1882086,
+        1756174
+      ]
+    },
+    {
+      "cpu_hz": 83333333,
+      "base": "0x400000",
+      "initial_ticks": 4294967587,
+      "signature": "0x1532",
+      "vendor": "GenuineIntel",
+      "factor": 184486514,
+      "samples": [
+        16745378,
+        16745381,
+        164771,
+        3744280,
+        1751331,
+        1619831
+      ]
+    },
+    {
+      "cpu_hz": 83333333,
+      "base": "0x82000000",
+      "initial_ticks": 0,
+      "signature": "0x1532",
+      "vendor": "GenuineIntel",
+      "factor": 184486594,
+      "samples": [
+        98785,
+        98789,
+        295395,
+        3874906,
+        1882086,
+        1756174
+      ]
+    },
+    {
+      "cpu_hz": 83333333,
+      "base": "0x82000000",
+      "initial_ticks": 4294967587,
+      "signature": "0x1532",
+      "vendor": "GenuineIntel",
+      "factor": 184486514,
+      "samples": [
+        16745378,
+        16745381,
+        164771,
+        3744280,
+        1751331,
+        1619831
+      ]
+    },
+    {
+      "cpu_hz": 100000000,
+      "base": "0x400000",
+      "initial_ticks": 0,
+      "signature": "0x1532",
+      "vendor": "GenuineIntel",
+      "factor": 153738795,
+      "samples": [
+        98785,
+        98789,
+        295395,
+        3874905,
+        1882021,
+        1753367
+      ]
+    },
+    {
+      "cpu_hz": 100000000,
+      "base": "0x400000",
+      "initial_ticks": 4294967587,
+      "signature": "0x1532",
+      "vendor": "GenuineIntel",
+      "factor": 153738739,
+      "samples": [
+        16743530,
+        16743533,
+        162923,
+        3742432,
+        1749439,
+        1616091
+      ]
+    },
+    {
+      "cpu_hz": 100000000,
+      "base": "0x82000000",
+      "initial_ticks": 0,
+      "signature": "0x1532",
+      "vendor": "GenuineIntel",
+      "factor": 153738795,
+      "samples": [
+        98785,
+        98789,
+        295395,
+        3874905,
+        1882021,
+        1753367
+      ]
+    },
+    {
+      "cpu_hz": 100000000,
+      "base": "0x82000000",
+      "initial_ticks": 4294967587,
+      "signature": "0x1532",
+      "vendor": "GenuineIntel",
+      "factor": 153738739,
+      "samples": [
+        16743530,
+        16743533,
+        162923,
+        3742432,
+        1749439,
+        1616091
+      ]
+    },
+    {
+      "cpu_hz": 233000000,
+      "base": "0x400000",
+      "initial_ticks": 0,
+      "signature": "0x1532",
+      "vendor": "GenuineIntel",
+      "factor": 65982313,
+      "samples": [
+        98785,
+        98788,
+        295395,
+        3874905,
+        1882010,
+        1752877
+      ]
+    },
+    {
+      "cpu_hz": 233000000,
+      "base": "0x400000",
+      "initial_ticks": 4294967587,
+      "signature": "0x1532",
+      "vendor": "GenuineIntel",
+      "factor": 65982303,
+      "samples": [
+        16745792,
+        16745795,
+        165185,
+        3744694,
+        1751754,
+        1620669
+      ]
+    },
+    {
+      "cpu_hz": 233000000,
+      "base": "0x82000000",
+      "initial_ticks": 0,
+      "signature": "0x1532",
+      "vendor": "GenuineIntel",
+      "factor": 65982313,
+      "samples": [
+        98785,
+        98788,
+        295395,
+        3874905,
+        1882010,
+        1752877
+      ]
+    },
+    {
+      "cpu_hz": 233000000,
+      "base": "0x82000000",
+      "initial_ticks": 4294967587,
+      "signature": "0x1532",
+      "vendor": "GenuineIntel",
+      "factor": 65982303,
+      "samples": [
+        16745792,
+        16745795,
+        165185,
+        3744694,
+        1751754,
+        1620669
+      ]
+    },
+    {
+      "cpu_hz": 3000000000,
+      "base": "0x400000",
+      "initial_ticks": 0,
+      "signature": "0x1532",
+      "vendor": "GenuineIntel",
+      "factor": 5124625,
+      "samples": [
+        98785,
+        98788,
+        295394,
+        3874904,
+        1881932,
+        1749507
+      ]
+    },
+    {
+      "cpu_hz": 3000000000,
+      "base": "0x400000",
+      "initial_ticks": 4294967587,
+      "signature": "0x1532",
+      "vendor": "GenuineIntel",
+      "factor": 5124625,
+      "samples": [
+        16744452,
+        16744455,
+        163845,
+        3743354,
+        1750383,
+        1617957
+      ]
+    },
+    {
+      "cpu_hz": 3000000000,
+      "base": "0x82000000",
+      "initial_ticks": 0,
+      "signature": "0x1532",
+      "vendor": "GenuineIntel",
+      "factor": 5124625,
+      "samples": [
+        98785,
+        98788,
+        295394,
+        3874904,
+        1881932,
+        1749507
+      ]
+    },
+    {
+      "cpu_hz": 3000000000,
+      "base": "0x82000000",
+      "initial_ticks": 4294967587,
+      "signature": "0x1532",
+      "vendor": "GenuineIntel",
+      "factor": 5124625,
+      "samples": [
+        16744452,
+        16744455,
+        163845,
+        3743354,
+        1750383,
+        1617957
+      ]
+    },
+    {
+      "cpu_hz": 100000000,
+      "base": "0x400000",
+      "initial_ticks": 0,
+      "signature": "0x513",
+      "vendor": "GenuineIntel",
+      "factor": 0,
+      "samples": [
+        1193046,
+        1193046,
+        1193046,
+        1193046,
+        1193046,
+        1193046
+      ]
+    },
+    {
+      "cpu_hz": 100000000,
+      "base": "0x400000",
+      "initial_ticks": 0,
+      "signature": "0x526",
+      "vendor": "GenuineIntel",
+      "factor": 0,
+      "samples": [
+        1193046,
+        1193046,
+        1193046,
+        1193046,
+        1193046,
+        1193046
+      ]
+    },
+    {
+      "cpu_hz": 100000000,
+      "base": "0x400000",
+      "initial_ticks": 0,
+      "signature": "0x1531",
+      "vendor": "GenuineIntel",
+      "factor": 153738795,
+      "samples": [
+        98785,
+        98789,
+        295395,
+        3874905,
+        1882021,
+        1753367
+      ]
+    },
+    {
+      "cpu_hz": 100000000,
+      "base": "0x400000",
+      "initial_ticks": 0,
+      "signature": "0x153f",
+      "vendor": "GenuineIntel",
+      "factor": 153738795,
+      "samples": [
+        98785,
+        98789,
+        295395,
+        3874905,
+        1882021,
+        1753367
+      ]
+    },
+    {
+      "cpu_hz": 100000000,
+      "base": "0x400000",
+      "initial_ticks": 0,
+      "signature": "0x530",
+      "vendor": "AuthenticAMD",
+      "factor": 0,
+      "samples": [
+        1193046,
+        1193046,
+        1193046,
+        1193046,
+        1193046,
+        1193046
+      ]
+    },
+    {
+      "cpu_hz": 83333333,
+      "timeout_rejected": true
+    }
+  ],
+  "native_hal_sha256": "936aecd6a79621a65f59d520d0be4b3326e9f111e86de9f51956963adf3b8f37",
+  "router_sha256": "95fbbc45a00cb69e167087c6c0fbae147a2b700ee3467c23e3ad43b578129935",
+  "native_boot_validated": false,
+  "device_models_explicit": true,
+  "native_pe_control_flow_arithmetic_and_ABI_executed": true
+}

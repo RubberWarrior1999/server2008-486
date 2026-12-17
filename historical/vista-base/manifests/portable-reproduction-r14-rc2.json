@@ -1,0 +1,15 @@
+{
+  "status": "pass",
+  "profile": "r14-rc2",
+  "bytes": 5424322560,
+  "sha256": "381fdcbe044170523b3fa0eb3fa1612f32e775703f7c97df6244c24f8fa44721",
+  "files_verified_in_two_namespaces": 739,
+  "boot_catalog_verified": true,
+  "full_ISO_bytes_identical": true,
+  "verified_utc": "2026-12-01T14:50:58.645516+00:00",
+  "script_sha256": "65f3e4ad571e711ed8e83f39e1641f075fd4bee1022f46af3a13214aa45a24e6",
+  "input_WIMs_frozen": true,
+  "base_source": "frozen_files_directory",
+  "previous_ISO_required": false,
+  "stock_Microsoft_ISO_patch_pipeline_tested": false
+}

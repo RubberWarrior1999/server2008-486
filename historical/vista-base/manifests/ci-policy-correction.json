@@ -1,0 +1,23 @@
+{
+  "site_rva": 1268150,
+  "trampoline_rva": 3977216,
+  "ci_enabled_rva": 1062588,
+  "labels": {
+    "ci_policy": 3977216,
+    "marker_found": 3977296,
+    "restore_registers": 3977301,
+    "original": 3977330,
+    "marker": 3977341,
+    "marker_slash": 3977358
+  },
+  "marker": "VISTA_486_CI_OFF",
+  "native_token_parser_rva": 1268178,
+  "load_options_offset": 68,
+  "native_context_offset": 16,
+  "enforcement_mask": 6,
+  "before": "8bc883c010",
+  "after": "e945562900",
+  "scope": "Guest only. Explicit marker clears enforcement bits; g_CiEnabled cleared only if enforcement bits are zero. Native CiInitialize/context path retained.",
+  "no_forged_status_success": true,
+  "host_security_settings_modified": false
+}

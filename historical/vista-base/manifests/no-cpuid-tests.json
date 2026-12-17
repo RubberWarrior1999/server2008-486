@@ -1,0 +1,231 @@
+{
+  "status": "pass",
+  "kernel_sha256": "40293e8a65f414a42ae3c38d72ceac1e02aea7c8db28fe2eddb7b29fe8458f45",
+  "detector_cases": [
+    {
+      "base": "0x400000",
+      "AC_mutable": false,
+      "CPUID_executed": false,
+      "subtype_probe_executed": false
+    },
+    {
+      "base": "0x400000",
+      "AC_mutable": true,
+      "CPUID_executed": false,
+      "subtype_probe_executed": false
+    },
+    {
+      "base": "0x804d7000",
+      "AC_mutable": false,
+      "CPUID_executed": false,
+      "subtype_probe_executed": false
+    },
+    {
+      "base": "0x804d7000",
+      "AC_mutable": true,
+      "CPUID_executed": false,
+      "subtype_probe_executed": false
+    }
+  ],
+  "worker_cases": [
+    {
+      "base": "0x400000",
+      "kernel": false,
+      "opcode": "cpuid",
+      "leaf": "0x0"
+    },
+    {
+      "base": "0x400000",
+      "kernel": false,
+      "opcode": "cpuid",
+      "leaf": "0x1"
+    },
+    {
+      "base": "0x400000",
+      "kernel": false,
+      "opcode": "cpuid",
+      "leaf": "0x2"
+    },
+    {
+      "base": "0x400000",
+      "kernel": false,
+      "opcode": "cpuid",
+      "leaf": "0x80000000"
+    },
+    {
+      "base": "0x400000",
+      "kernel": false,
+      "opcode": "rdtsc",
+      "leaf": "0x0"
+    },
+    {
+      "base": "0x400000",
+      "kernel": false,
+      "opcode": "rdtsc",
+      "leaf": "0x1"
+    },
+    {
+      "base": "0x400000",
+      "kernel": false,
+      "opcode": "rdtsc",
+      "leaf": "0x2"
+    },
+    {
+      "base": "0x400000",
+      "kernel": false,
+      "opcode": "rdtsc",
+      "leaf": "0x80000000"
+    },
+    {
+      "base": "0x400000",
+      "kernel": true,
+      "opcode": "cpuid",
+      "leaf": "0x0"
+    },
+    {
+      "base": "0x400000",
+      "kernel": true,
+      "opcode": "cpuid",
+      "leaf": "0x1"
+    },
+    {
+      "base": "0x400000",
+      "kernel": true,
+      "opcode": "cpuid",
+      "leaf": "0x2"
+    },
+    {
+      "base": "0x400000",
+      "kernel": true,
+      "opcode": "cpuid",
+      "leaf": "0x80000000"
+    },
+    {
+      "base": "0x400000",
+      "kernel": true,
+      "opcode": "rdtsc",
+      "leaf": "0x0"
+    },
+    {
+      "base": "0x400000",
+      "kernel": true,
+      "opcode": "rdtsc",
+      "leaf": "0x1"
+    },
+    {
+      "base": "0x400000",
+      "kernel": true,
+      "opcode": "rdtsc",
+      "leaf": "0x2"
+    },
+    {
+      "base": "0x400000",
+      "kernel": true,
+      "opcode": "rdtsc",
+      "leaf": "0x80000000"
+    },
+    {
+      "base": "0x804d7000",
+      "kernel": false,
+      "opcode": "cpuid",
+      "leaf": "0x0"
+    },
+    {
+      "base": "0x804d7000",
+      "kernel": false,
+      "opcode": "cpuid",
+      "leaf": "0x1"
+    },
+    {
+      "base": "0x804d7000",
+      "kernel": false,
+      "opcode": "cpuid",
+      "leaf": "0x2"
+    },
+    {
+      "base": "0x804d7000",
+      "kernel": false,
+      "opcode": "cpuid",
+      "leaf": "0x80000000"
+    },
+    {
+      "base": "0x804d7000",
+      "kernel": false,
+      "opcode": "rdtsc",
+      "leaf": "0x0"
+    },
+    {
+      "base": "0x804d7000",
+      "kernel": false,
+      "opcode": "rdtsc",
+      "leaf": "0x1"
+    },
+    {
+      "base": "0x804d7000",
+      "kernel": false,
+      "opcode": "rdtsc",
+      "leaf": "0x2"
+    },
+    {
+      "base": "0x804d7000",
+      "kernel": false,
+      "opcode": "rdtsc",
+      "leaf": "0x80000000"
+    },
+    {
+      "base": "0x804d7000",
+      "kernel": true,
+      "opcode": "cpuid",
+      "leaf": "0x0"
+    },
+    {
+      "base": "0x804d7000",
+      "kernel": true,
+      "opcode": "cpuid",
+      "leaf": "0x1"
+    },
+    {
+      "base": "0x804d7000",
+      "kernel": true,
+      "opcode": "cpuid",
+      "leaf": "0x2"
+    },
+    {
+      "base": "0x804d7000",
+      "kernel": true,
+      "opcode": "cpuid",
+      "leaf": "0x80000000"
+    },
+    {
+      "base": "0x804d7000",
+      "kernel": true,
+      "opcode": "rdtsc",
+      "leaf": "0x0"
+    },
+    {
+      "base": "0x804d7000",
+      "kernel": true,
+      "opcode": "rdtsc",
+      "leaf": "0x1"
+    },
+    {
+      "base": "0x804d7000",
+      "kernel": true,
+      "opcode": "rdtsc",
+      "leaf": "0x2"
+    },
+    {
+      "base": "0x804d7000",
+      "kernel": true,
+      "opcode": "rdtsc",
+      "leaf": "0x80000000"
+    }
+  ],
+  "hardware_models_explicit": true,
+  "boot_validated": false,
+  "limitations": [
+    "Old CPU subtype probe stops before hardware execution.",
+    "Hardware #UD entry and complete boot require 86Box validation.",
+    "Cycle helper result modeled; actual retained PIT code tested in earlier Vista revisions."
+  ]
+}

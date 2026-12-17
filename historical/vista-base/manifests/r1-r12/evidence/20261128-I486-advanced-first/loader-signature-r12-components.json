@@ -1,0 +1,7477 @@
+{
+  "generated_utc": "2026-11-29T19:26:58.410545+00:00",
+  "status": "loader_r12_signature_filter_tested",
+  "replacements": [
+    {
+      "component": "winload",
+      "source": "$WORKSPACE/vista-486-plan-20261026\\ejecuciones\\20261128-I486-advanced-first\\winload.pit-r10.exe",
+      "source_sha256": "20a55137d10345b470c19054174414ac6a9499be719b76e487fefac17e6c77e0",
+      "destination": "$WORKSPACE/vista-486-plan-20261026\\ejecuciones\\20261128-I486-advanced-first\\winload.signature-r12.exe",
+      "sha256": "6389221ab9640f4891e9289d29cdd6aff9f0920af536b7dcda4c2e7917ed1248",
+      "bytes": 1044480,
+      "rva": "0x21d42",
+      "file_offset": "0x21342",
+      "before": "f6450c20",
+      "after": "33c9eb21",
+      "changed_file_offsets": [
+        304,
+        305,
+        136002,
+        136003,
+        136004,
+        136005
+      ],
+      "checksums": "ImageHlp, pefile and actual Vista BOOTMGR agree"
+    }
+  ],
+  "filter_cases": [
+    {
+      "base": "0x400000",
+      "input_status": "0x0",
+      "flags": "0x0",
+      "debugger": false,
+      "before_status": "0x0",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x0",
+      "flags": "0x0",
+      "debugger": true,
+      "before_status": "0x0",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x0",
+      "flags": "0x10",
+      "debugger": false,
+      "before_status": "0x0",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x0",
+      "flags": "0x10",
+      "debugger": true,
+      "before_status": "0x0",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x0",
+      "flags": "0x20",
+      "debugger": false,
+      "before_status": "0x0",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x0",
+      "flags": "0x20",
+      "debugger": true,
+      "before_status": "0x0",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x0",
+      "flags": "0x30",
+      "debugger": false,
+      "before_status": "0x0",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x0",
+      "flags": "0x30",
+      "debugger": true,
+      "before_status": "0x0",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x0",
+      "flags": "0x40",
+      "debugger": false,
+      "before_status": "0x0",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x0",
+      "flags": "0x40",
+      "debugger": true,
+      "before_status": "0x0",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x0",
+      "flags": "0x60",
+      "debugger": false,
+      "before_status": "0x0",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x0",
+      "flags": "0x60",
+      "debugger": true,
+      "before_status": "0x0",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x0",
+      "flags": "0x80",
+      "debugger": false,
+      "before_status": "0x0",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x0",
+      "flags": "0x80",
+      "debugger": true,
+      "before_status": "0x0",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x0",
+      "flags": "0x210",
+      "debugger": false,
+      "before_status": "0x0",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x0",
+      "flags": "0x210",
+      "debugger": true,
+      "before_status": "0x0",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x0",
+      "flags": "0x270",
+      "debugger": false,
+      "before_status": "0x0",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x0",
+      "flags": "0x270",
+      "debugger": true,
+      "before_status": "0x0",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x0",
+      "flags": "0xffffffff",
+      "debugger": false,
+      "before_status": "0x0",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x0",
+      "flags": "0xffffffff",
+      "debugger": true,
+      "before_status": "0x0",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x1",
+      "flags": "0x0",
+      "debugger": false,
+      "before_status": "0x1",
+      "after_status": "0x1",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x1",
+      "flags": "0x0",
+      "debugger": true,
+      "before_status": "0x1",
+      "after_status": "0x1",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x1",
+      "flags": "0x10",
+      "debugger": false,
+      "before_status": "0x1",
+      "after_status": "0x1",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x1",
+      "flags": "0x10",
+      "debugger": true,
+      "before_status": "0x1",
+      "after_status": "0x1",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x1",
+      "flags": "0x20",
+      "debugger": false,
+      "before_status": "0x1",
+      "after_status": "0x1",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x1",
+      "flags": "0x20",
+      "debugger": true,
+      "before_status": "0x1",
+      "after_status": "0x1",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x1",
+      "flags": "0x30",
+      "debugger": false,
+      "before_status": "0x1",
+      "after_status": "0x1",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x1",
+      "flags": "0x30",
+      "debugger": true,
+      "before_status": "0x1",
+      "after_status": "0x1",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x1",
+      "flags": "0x40",
+      "debugger": false,
+      "before_status": "0x1",
+      "after_status": "0x1",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x1",
+      "flags": "0x40",
+      "debugger": true,
+      "before_status": "0x1",
+      "after_status": "0x1",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x1",
+      "flags": "0x60",
+      "debugger": false,
+      "before_status": "0x1",
+      "after_status": "0x1",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x1",
+      "flags": "0x60",
+      "debugger": true,
+      "before_status": "0x1",
+      "after_status": "0x1",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x1",
+      "flags": "0x80",
+      "debugger": false,
+      "before_status": "0x1",
+      "after_status": "0x1",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x1",
+      "flags": "0x80",
+      "debugger": true,
+      "before_status": "0x1",
+      "after_status": "0x1",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x1",
+      "flags": "0x210",
+      "debugger": false,
+      "before_status": "0x1",
+      "after_status": "0x1",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x1",
+      "flags": "0x210",
+      "debugger": true,
+      "before_status": "0x1",
+      "after_status": "0x1",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x1",
+      "flags": "0x270",
+      "debugger": false,
+      "before_status": "0x1",
+      "after_status": "0x1",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x1",
+      "flags": "0x270",
+      "debugger": true,
+      "before_status": "0x1",
+      "after_status": "0x1",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x1",
+      "flags": "0xffffffff",
+      "debugger": false,
+      "before_status": "0x1",
+      "after_status": "0x1",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x1",
+      "flags": "0xffffffff",
+      "debugger": true,
+      "before_status": "0x1",
+      "after_status": "0x1",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x80000005",
+      "flags": "0x0",
+      "debugger": false,
+      "before_status": "0x80000005",
+      "after_status": "0x80000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x80000005",
+      "flags": "0x0",
+      "debugger": true,
+      "before_status": "0x80000005",
+      "after_status": "0x80000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x80000005",
+      "flags": "0x10",
+      "debugger": false,
+      "before_status": "0x80000005",
+      "after_status": "0x80000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x80000005",
+      "flags": "0x10",
+      "debugger": true,
+      "before_status": "0x80000005",
+      "after_status": "0x80000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x80000005",
+      "flags": "0x20",
+      "debugger": false,
+      "before_status": "0x80000005",
+      "after_status": "0x80000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x80000005",
+      "flags": "0x20",
+      "debugger": true,
+      "before_status": "0x80000005",
+      "after_status": "0x80000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x80000005",
+      "flags": "0x30",
+      "debugger": false,
+      "before_status": "0x80000005",
+      "after_status": "0x80000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x80000005",
+      "flags": "0x30",
+      "debugger": true,
+      "before_status": "0x80000005",
+      "after_status": "0x80000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x80000005",
+      "flags": "0x40",
+      "debugger": false,
+      "before_status": "0x80000005",
+      "after_status": "0x80000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x80000005",
+      "flags": "0x40",
+      "debugger": true,
+      "before_status": "0x80000005",
+      "after_status": "0x80000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x80000005",
+      "flags": "0x60",
+      "debugger": false,
+      "before_status": "0x80000005",
+      "after_status": "0x80000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x80000005",
+      "flags": "0x60",
+      "debugger": true,
+      "before_status": "0x80000005",
+      "after_status": "0x80000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x80000005",
+      "flags": "0x80",
+      "debugger": false,
+      "before_status": "0x80000005",
+      "after_status": "0x80000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x80000005",
+      "flags": "0x80",
+      "debugger": true,
+      "before_status": "0x80000005",
+      "after_status": "0x80000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x80000005",
+      "flags": "0x210",
+      "debugger": false,
+      "before_status": "0x80000005",
+      "after_status": "0x80000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x80000005",
+      "flags": "0x210",
+      "debugger": true,
+      "before_status": "0x80000005",
+      "after_status": "0x80000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x80000005",
+      "flags": "0x270",
+      "debugger": false,
+      "before_status": "0x80000005",
+      "after_status": "0x80000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x80000005",
+      "flags": "0x270",
+      "debugger": true,
+      "before_status": "0x80000005",
+      "after_status": "0x80000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x80000005",
+      "flags": "0xffffffff",
+      "debugger": false,
+      "before_status": "0x80000005",
+      "after_status": "0x80000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x80000005",
+      "flags": "0xffffffff",
+      "debugger": true,
+      "before_status": "0x80000005",
+      "after_status": "0x80000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000428",
+      "flags": "0x0",
+      "debugger": false,
+      "before_status": "0xc0000428",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000428",
+      "flags": "0x0",
+      "debugger": true,
+      "before_status": "0xc0000428",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000428",
+      "flags": "0x10",
+      "debugger": false,
+      "before_status": "0xc0000428",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000428",
+      "flags": "0x10",
+      "debugger": true,
+      "before_status": "0xc0000428",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000428",
+      "flags": "0x20",
+      "debugger": false,
+      "before_status": "0xc0000428",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000428",
+      "flags": "0x20",
+      "debugger": true,
+      "before_status": "0x0",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000428",
+      "flags": "0x30",
+      "debugger": false,
+      "before_status": "0xc0000428",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000428",
+      "flags": "0x30",
+      "debugger": true,
+      "before_status": "0x0",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000428",
+      "flags": "0x40",
+      "debugger": false,
+      "before_status": "0xc0000428",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000428",
+      "flags": "0x40",
+      "debugger": true,
+      "before_status": "0xc0000428",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000428",
+      "flags": "0x60",
+      "debugger": false,
+      "before_status": "0xc0000428",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000428",
+      "flags": "0x60",
+      "debugger": true,
+      "before_status": "0x0",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000428",
+      "flags": "0x80",
+      "debugger": false,
+      "before_status": "0xc0000428",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000428",
+      "flags": "0x80",
+      "debugger": true,
+      "before_status": "0xc0000428",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000428",
+      "flags": "0x210",
+      "debugger": false,
+      "before_status": "0xc0000428",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000428",
+      "flags": "0x210",
+      "debugger": true,
+      "before_status": "0xc0000428",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000428",
+      "flags": "0x270",
+      "debugger": false,
+      "before_status": "0xc0000428",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000428",
+      "flags": "0x270",
+      "debugger": true,
+      "before_status": "0x0",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000428",
+      "flags": "0xffffffff",
+      "debugger": false,
+      "before_status": "0xc0000428",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000428",
+      "flags": "0xffffffff",
+      "debugger": true,
+      "before_status": "0x0",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000221",
+      "flags": "0x0",
+      "debugger": false,
+      "before_status": "0xc0000221",
+      "after_status": "0xc0000221",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000221",
+      "flags": "0x0",
+      "debugger": true,
+      "before_status": "0xc0000221",
+      "after_status": "0xc0000221",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000221",
+      "flags": "0x10",
+      "debugger": false,
+      "before_status": "0xc0000221",
+      "after_status": "0xc0000221",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000221",
+      "flags": "0x10",
+      "debugger": true,
+      "before_status": "0xc0000221",
+      "after_status": "0xc0000221",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000221",
+      "flags": "0x20",
+      "debugger": false,
+      "before_status": "0xc0000221",
+      "after_status": "0xc0000221",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000221",
+      "flags": "0x20",
+      "debugger": true,
+      "before_status": "0xc0000221",
+      "after_status": "0xc0000221",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000221",
+      "flags": "0x30",
+      "debugger": false,
+      "before_status": "0xc0000221",
+      "after_status": "0xc0000221",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000221",
+      "flags": "0x30",
+      "debugger": true,
+      "before_status": "0xc0000221",
+      "after_status": "0xc0000221",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000221",
+      "flags": "0x40",
+      "debugger": false,
+      "before_status": "0xc0000221",
+      "after_status": "0xc0000221",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000221",
+      "flags": "0x40",
+      "debugger": true,
+      "before_status": "0xc0000221",
+      "after_status": "0xc0000221",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000221",
+      "flags": "0x60",
+      "debugger": false,
+      "before_status": "0xc0000221",
+      "after_status": "0xc0000221",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000221",
+      "flags": "0x60",
+      "debugger": true,
+      "before_status": "0xc0000221",
+      "after_status": "0xc0000221",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000221",
+      "flags": "0x80",
+      "debugger": false,
+      "before_status": "0xc0000221",
+      "after_status": "0xc0000221",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000221",
+      "flags": "0x80",
+      "debugger": true,
+      "before_status": "0xc0000221",
+      "after_status": "0xc0000221",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000221",
+      "flags": "0x210",
+      "debugger": false,
+      "before_status": "0xc0000221",
+      "after_status": "0xc0000221",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000221",
+      "flags": "0x210",
+      "debugger": true,
+      "before_status": "0xc0000221",
+      "after_status": "0xc0000221",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000221",
+      "flags": "0x270",
+      "debugger": false,
+      "before_status": "0xc0000221",
+      "after_status": "0xc0000221",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000221",
+      "flags": "0x270",
+      "debugger": true,
+      "before_status": "0xc0000221",
+      "after_status": "0xc0000221",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000221",
+      "flags": "0xffffffff",
+      "debugger": false,
+      "before_status": "0xc0000221",
+      "after_status": "0xc0000221",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000221",
+      "flags": "0xffffffff",
+      "debugger": true,
+      "before_status": "0xc0000221",
+      "after_status": "0xc0000221",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000098",
+      "flags": "0x0",
+      "debugger": false,
+      "before_status": "0xc0000098",
+      "after_status": "0xc0000098",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000098",
+      "flags": "0x0",
+      "debugger": true,
+      "before_status": "0xc0000098",
+      "after_status": "0xc0000098",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000098",
+      "flags": "0x10",
+      "debugger": false,
+      "before_status": "0xc0000098",
+      "after_status": "0xc0000098",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000098",
+      "flags": "0x10",
+      "debugger": true,
+      "before_status": "0xc0000098",
+      "after_status": "0xc0000098",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000098",
+      "flags": "0x20",
+      "debugger": false,
+      "before_status": "0xc0000098",
+      "after_status": "0xc0000098",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000098",
+      "flags": "0x20",
+      "debugger": true,
+      "before_status": "0xc0000098",
+      "after_status": "0xc0000098",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000098",
+      "flags": "0x30",
+      "debugger": false,
+      "before_status": "0xc0000098",
+      "after_status": "0xc0000098",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000098",
+      "flags": "0x30",
+      "debugger": true,
+      "before_status": "0xc0000098",
+      "after_status": "0xc0000098",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000098",
+      "flags": "0x40",
+      "debugger": false,
+      "before_status": "0xc0000098",
+      "after_status": "0xc0000098",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000098",
+      "flags": "0x40",
+      "debugger": true,
+      "before_status": "0xc0000098",
+      "after_status": "0xc0000098",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000098",
+      "flags": "0x60",
+      "debugger": false,
+      "before_status": "0xc0000098",
+      "after_status": "0xc0000098",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000098",
+      "flags": "0x60",
+      "debugger": true,
+      "before_status": "0xc0000098",
+      "after_status": "0xc0000098",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000098",
+      "flags": "0x80",
+      "debugger": false,
+      "before_status": "0xc0000098",
+      "after_status": "0xc0000098",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000098",
+      "flags": "0x80",
+      "debugger": true,
+      "before_status": "0xc0000098",
+      "after_status": "0xc0000098",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000098",
+      "flags": "0x210",
+      "debugger": false,
+      "before_status": "0xc0000098",
+      "after_status": "0xc0000098",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000098",
+      "flags": "0x210",
+      "debugger": true,
+      "before_status": "0xc0000098",
+      "after_status": "0xc0000098",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000098",
+      "flags": "0x270",
+      "debugger": false,
+      "before_status": "0xc0000098",
+      "after_status": "0xc0000098",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000098",
+      "flags": "0x270",
+      "debugger": true,
+      "before_status": "0xc0000098",
+      "after_status": "0xc0000098",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000098",
+      "flags": "0xffffffff",
+      "debugger": false,
+      "before_status": "0xc0000098",
+      "after_status": "0xc0000098",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000098",
+      "flags": "0xffffffff",
+      "debugger": true,
+      "before_status": "0xc0000098",
+      "after_status": "0xc0000098",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000000d",
+      "flags": "0x0",
+      "debugger": false,
+      "before_status": "0xc000000d",
+      "after_status": "0xc000000d",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000000d",
+      "flags": "0x0",
+      "debugger": true,
+      "before_status": "0xc000000d",
+      "after_status": "0xc000000d",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000000d",
+      "flags": "0x10",
+      "debugger": false,
+      "before_status": "0xc000000d",
+      "after_status": "0xc000000d",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000000d",
+      "flags": "0x10",
+      "debugger": true,
+      "before_status": "0xc000000d",
+      "after_status": "0xc000000d",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000000d",
+      "flags": "0x20",
+      "debugger": false,
+      "before_status": "0xc000000d",
+      "after_status": "0xc000000d",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000000d",
+      "flags": "0x20",
+      "debugger": true,
+      "before_status": "0xc000000d",
+      "after_status": "0xc000000d",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000000d",
+      "flags": "0x30",
+      "debugger": false,
+      "before_status": "0xc000000d",
+      "after_status": "0xc000000d",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000000d",
+      "flags": "0x30",
+      "debugger": true,
+      "before_status": "0xc000000d",
+      "after_status": "0xc000000d",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000000d",
+      "flags": "0x40",
+      "debugger": false,
+      "before_status": "0xc000000d",
+      "after_status": "0xc000000d",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000000d",
+      "flags": "0x40",
+      "debugger": true,
+      "before_status": "0xc000000d",
+      "after_status": "0xc000000d",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000000d",
+      "flags": "0x60",
+      "debugger": false,
+      "before_status": "0xc000000d",
+      "after_status": "0xc000000d",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000000d",
+      "flags": "0x60",
+      "debugger": true,
+      "before_status": "0xc000000d",
+      "after_status": "0xc000000d",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000000d",
+      "flags": "0x80",
+      "debugger": false,
+      "before_status": "0xc000000d",
+      "after_status": "0xc000000d",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000000d",
+      "flags": "0x80",
+      "debugger": true,
+      "before_status": "0xc000000d",
+      "after_status": "0xc000000d",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000000d",
+      "flags": "0x210",
+      "debugger": false,
+      "before_status": "0xc000000d",
+      "after_status": "0xc000000d",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000000d",
+      "flags": "0x210",
+      "debugger": true,
+      "before_status": "0xc000000d",
+      "after_status": "0xc000000d",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000000d",
+      "flags": "0x270",
+      "debugger": false,
+      "before_status": "0xc000000d",
+      "after_status": "0xc000000d",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000000d",
+      "flags": "0x270",
+      "debugger": true,
+      "before_status": "0xc000000d",
+      "after_status": "0xc000000d",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000000d",
+      "flags": "0xffffffff",
+      "debugger": false,
+      "before_status": "0xc000000d",
+      "after_status": "0xc000000d",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000000d",
+      "flags": "0xffffffff",
+      "debugger": true,
+      "before_status": "0xc000000d",
+      "after_status": "0xc000000d",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000017",
+      "flags": "0x0",
+      "debugger": false,
+      "before_status": "0xc0000017",
+      "after_status": "0xc0000017",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000017",
+      "flags": "0x0",
+      "debugger": true,
+      "before_status": "0xc0000017",
+      "after_status": "0xc0000017",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000017",
+      "flags": "0x10",
+      "debugger": false,
+      "before_status": "0xc0000017",
+      "after_status": "0xc0000017",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000017",
+      "flags": "0x10",
+      "debugger": true,
+      "before_status": "0xc0000017",
+      "after_status": "0xc0000017",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000017",
+      "flags": "0x20",
+      "debugger": false,
+      "before_status": "0xc0000017",
+      "after_status": "0xc0000017",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000017",
+      "flags": "0x20",
+      "debugger": true,
+      "before_status": "0xc0000017",
+      "after_status": "0xc0000017",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000017",
+      "flags": "0x30",
+      "debugger": false,
+      "before_status": "0xc0000017",
+      "after_status": "0xc0000017",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000017",
+      "flags": "0x30",
+      "debugger": true,
+      "before_status": "0xc0000017",
+      "after_status": "0xc0000017",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000017",
+      "flags": "0x40",
+      "debugger": false,
+      "before_status": "0xc0000017",
+      "after_status": "0xc0000017",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000017",
+      "flags": "0x40",
+      "debugger": true,
+      "before_status": "0xc0000017",
+      "after_status": "0xc0000017",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000017",
+      "flags": "0x60",
+      "debugger": false,
+      "before_status": "0xc0000017",
+      "after_status": "0xc0000017",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000017",
+      "flags": "0x60",
+      "debugger": true,
+      "before_status": "0xc0000017",
+      "after_status": "0xc0000017",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000017",
+      "flags": "0x80",
+      "debugger": false,
+      "before_status": "0xc0000017",
+      "after_status": "0xc0000017",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000017",
+      "flags": "0x80",
+      "debugger": true,
+      "before_status": "0xc0000017",
+      "after_status": "0xc0000017",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000017",
+      "flags": "0x210",
+      "debugger": false,
+      "before_status": "0xc0000017",
+      "after_status": "0xc0000017",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000017",
+      "flags": "0x210",
+      "debugger": true,
+      "before_status": "0xc0000017",
+      "after_status": "0xc0000017",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000017",
+      "flags": "0x270",
+      "debugger": false,
+      "before_status": "0xc0000017",
+      "after_status": "0xc0000017",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000017",
+      "flags": "0x270",
+      "debugger": true,
+      "before_status": "0xc0000017",
+      "after_status": "0xc0000017",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000017",
+      "flags": "0xffffffff",
+      "debugger": false,
+      "before_status": "0xc0000017",
+      "after_status": "0xc0000017",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000017",
+      "flags": "0xffffffff",
+      "debugger": true,
+      "before_status": "0xc0000017",
+      "after_status": "0xc0000017",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000000f",
+      "flags": "0x0",
+      "debugger": false,
+      "before_status": "0xc000000f",
+      "after_status": "0xc000000f",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000000f",
+      "flags": "0x0",
+      "debugger": true,
+      "before_status": "0xc000000f",
+      "after_status": "0xc000000f",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000000f",
+      "flags": "0x10",
+      "debugger": false,
+      "before_status": "0xc000000f",
+      "after_status": "0xc000000f",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000000f",
+      "flags": "0x10",
+      "debugger": true,
+      "before_status": "0xc000000f",
+      "after_status": "0xc000000f",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000000f",
+      "flags": "0x20",
+      "debugger": false,
+      "before_status": "0xc000000f",
+      "after_status": "0xc000000f",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000000f",
+      "flags": "0x20",
+      "debugger": true,
+      "before_status": "0xc000000f",
+      "after_status": "0xc000000f",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000000f",
+      "flags": "0x30",
+      "debugger": false,
+      "before_status": "0xc000000f",
+      "after_status": "0xc000000f",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000000f",
+      "flags": "0x30",
+      "debugger": true,
+      "before_status": "0xc000000f",
+      "after_status": "0xc000000f",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000000f",
+      "flags": "0x40",
+      "debugger": false,
+      "before_status": "0xc000000f",
+      "after_status": "0xc000000f",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000000f",
+      "flags": "0x40",
+      "debugger": true,
+      "before_status": "0xc000000f",
+      "after_status": "0xc000000f",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000000f",
+      "flags": "0x60",
+      "debugger": false,
+      "before_status": "0xc000000f",
+      "after_status": "0xc000000f",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000000f",
+      "flags": "0x60",
+      "debugger": true,
+      "before_status": "0xc000000f",
+      "after_status": "0xc000000f",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000000f",
+      "flags": "0x80",
+      "debugger": false,
+      "before_status": "0xc000000f",
+      "after_status": "0xc000000f",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000000f",
+      "flags": "0x80",
+      "debugger": true,
+      "before_status": "0xc000000f",
+      "after_status": "0xc000000f",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000000f",
+      "flags": "0x210",
+      "debugger": false,
+      "before_status": "0xc000000f",
+      "after_status": "0xc000000f",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000000f",
+      "flags": "0x210",
+      "debugger": true,
+      "before_status": "0xc000000f",
+      "after_status": "0xc000000f",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000000f",
+      "flags": "0x270",
+      "debugger": false,
+      "before_status": "0xc000000f",
+      "after_status": "0xc000000f",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000000f",
+      "flags": "0x270",
+      "debugger": true,
+      "before_status": "0xc000000f",
+      "after_status": "0xc000000f",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000000f",
+      "flags": "0xffffffff",
+      "debugger": false,
+      "before_status": "0xc000000f",
+      "after_status": "0xc000000f",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000000f",
+      "flags": "0xffffffff",
+      "debugger": true,
+      "before_status": "0xc000000f",
+      "after_status": "0xc000000f",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000007b",
+      "flags": "0x0",
+      "debugger": false,
+      "before_status": "0xc000007b",
+      "after_status": "0xc000007b",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000007b",
+      "flags": "0x0",
+      "debugger": true,
+      "before_status": "0xc000007b",
+      "after_status": "0xc000007b",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000007b",
+      "flags": "0x10",
+      "debugger": false,
+      "before_status": "0xc000007b",
+      "after_status": "0xc000007b",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000007b",
+      "flags": "0x10",
+      "debugger": true,
+      "before_status": "0xc000007b",
+      "after_status": "0xc000007b",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000007b",
+      "flags": "0x20",
+      "debugger": false,
+      "before_status": "0xc000007b",
+      "after_status": "0xc000007b",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000007b",
+      "flags": "0x20",
+      "debugger": true,
+      "before_status": "0xc000007b",
+      "after_status": "0xc000007b",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000007b",
+      "flags": "0x30",
+      "debugger": false,
+      "before_status": "0xc000007b",
+      "after_status": "0xc000007b",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000007b",
+      "flags": "0x30",
+      "debugger": true,
+      "before_status": "0xc000007b",
+      "after_status": "0xc000007b",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000007b",
+      "flags": "0x40",
+      "debugger": false,
+      "before_status": "0xc000007b",
+      "after_status": "0xc000007b",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000007b",
+      "flags": "0x40",
+      "debugger": true,
+      "before_status": "0xc000007b",
+      "after_status": "0xc000007b",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000007b",
+      "flags": "0x60",
+      "debugger": false,
+      "before_status": "0xc000007b",
+      "after_status": "0xc000007b",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000007b",
+      "flags": "0x60",
+      "debugger": true,
+      "before_status": "0xc000007b",
+      "after_status": "0xc000007b",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000007b",
+      "flags": "0x80",
+      "debugger": false,
+      "before_status": "0xc000007b",
+      "after_status": "0xc000007b",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000007b",
+      "flags": "0x80",
+      "debugger": true,
+      "before_status": "0xc000007b",
+      "after_status": "0xc000007b",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000007b",
+      "flags": "0x210",
+      "debugger": false,
+      "before_status": "0xc000007b",
+      "after_status": "0xc000007b",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000007b",
+      "flags": "0x210",
+      "debugger": true,
+      "before_status": "0xc000007b",
+      "after_status": "0xc000007b",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000007b",
+      "flags": "0x270",
+      "debugger": false,
+      "before_status": "0xc000007b",
+      "after_status": "0xc000007b",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000007b",
+      "flags": "0x270",
+      "debugger": true,
+      "before_status": "0xc000007b",
+      "after_status": "0xc000007b",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000007b",
+      "flags": "0xffffffff",
+      "debugger": false,
+      "before_status": "0xc000007b",
+      "after_status": "0xc000007b",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000007b",
+      "flags": "0xffffffff",
+      "debugger": true,
+      "before_status": "0xc000007b",
+      "after_status": "0xc000007b",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000005",
+      "flags": "0x0",
+      "debugger": false,
+      "before_status": "0xc0000005",
+      "after_status": "0xc0000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000005",
+      "flags": "0x0",
+      "debugger": true,
+      "before_status": "0xc0000005",
+      "after_status": "0xc0000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000005",
+      "flags": "0x10",
+      "debugger": false,
+      "before_status": "0xc0000005",
+      "after_status": "0xc0000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000005",
+      "flags": "0x10",
+      "debugger": true,
+      "before_status": "0xc0000005",
+      "after_status": "0xc0000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000005",
+      "flags": "0x20",
+      "debugger": false,
+      "before_status": "0xc0000005",
+      "after_status": "0xc0000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000005",
+      "flags": "0x20",
+      "debugger": true,
+      "before_status": "0xc0000005",
+      "after_status": "0xc0000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000005",
+      "flags": "0x30",
+      "debugger": false,
+      "before_status": "0xc0000005",
+      "after_status": "0xc0000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000005",
+      "flags": "0x30",
+      "debugger": true,
+      "before_status": "0xc0000005",
+      "after_status": "0xc0000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000005",
+      "flags": "0x40",
+      "debugger": false,
+      "before_status": "0xc0000005",
+      "after_status": "0xc0000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000005",
+      "flags": "0x40",
+      "debugger": true,
+      "before_status": "0xc0000005",
+      "after_status": "0xc0000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000005",
+      "flags": "0x60",
+      "debugger": false,
+      "before_status": "0xc0000005",
+      "after_status": "0xc0000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000005",
+      "flags": "0x60",
+      "debugger": true,
+      "before_status": "0xc0000005",
+      "after_status": "0xc0000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000005",
+      "flags": "0x80",
+      "debugger": false,
+      "before_status": "0xc0000005",
+      "after_status": "0xc0000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000005",
+      "flags": "0x80",
+      "debugger": true,
+      "before_status": "0xc0000005",
+      "after_status": "0xc0000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000005",
+      "flags": "0x210",
+      "debugger": false,
+      "before_status": "0xc0000005",
+      "after_status": "0xc0000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000005",
+      "flags": "0x210",
+      "debugger": true,
+      "before_status": "0xc0000005",
+      "after_status": "0xc0000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000005",
+      "flags": "0x270",
+      "debugger": false,
+      "before_status": "0xc0000005",
+      "after_status": "0xc0000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000005",
+      "flags": "0x270",
+      "debugger": true,
+      "before_status": "0xc0000005",
+      "after_status": "0xc0000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000005",
+      "flags": "0xffffffff",
+      "debugger": false,
+      "before_status": "0xc0000005",
+      "after_status": "0xc0000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000005",
+      "flags": "0xffffffff",
+      "debugger": true,
+      "before_status": "0xc0000005",
+      "after_status": "0xc0000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000034",
+      "flags": "0x0",
+      "debugger": false,
+      "before_status": "0xc0000034",
+      "after_status": "0xc0000034",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000034",
+      "flags": "0x0",
+      "debugger": true,
+      "before_status": "0xc0000034",
+      "after_status": "0xc0000034",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000034",
+      "flags": "0x10",
+      "debugger": false,
+      "before_status": "0xc0000034",
+      "after_status": "0xc0000034",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000034",
+      "flags": "0x10",
+      "debugger": true,
+      "before_status": "0xc0000034",
+      "after_status": "0xc0000034",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000034",
+      "flags": "0x20",
+      "debugger": false,
+      "before_status": "0xc0000034",
+      "after_status": "0xc0000034",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000034",
+      "flags": "0x20",
+      "debugger": true,
+      "before_status": "0xc0000034",
+      "after_status": "0xc0000034",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000034",
+      "flags": "0x30",
+      "debugger": false,
+      "before_status": "0xc0000034",
+      "after_status": "0xc0000034",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000034",
+      "flags": "0x30",
+      "debugger": true,
+      "before_status": "0xc0000034",
+      "after_status": "0xc0000034",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000034",
+      "flags": "0x40",
+      "debugger": false,
+      "before_status": "0xc0000034",
+      "after_status": "0xc0000034",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000034",
+      "flags": "0x40",
+      "debugger": true,
+      "before_status": "0xc0000034",
+      "after_status": "0xc0000034",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000034",
+      "flags": "0x60",
+      "debugger": false,
+      "before_status": "0xc0000034",
+      "after_status": "0xc0000034",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000034",
+      "flags": "0x60",
+      "debugger": true,
+      "before_status": "0xc0000034",
+      "after_status": "0xc0000034",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000034",
+      "flags": "0x80",
+      "debugger": false,
+      "before_status": "0xc0000034",
+      "after_status": "0xc0000034",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000034",
+      "flags": "0x80",
+      "debugger": true,
+      "before_status": "0xc0000034",
+      "after_status": "0xc0000034",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000034",
+      "flags": "0x210",
+      "debugger": false,
+      "before_status": "0xc0000034",
+      "after_status": "0xc0000034",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000034",
+      "flags": "0x210",
+      "debugger": true,
+      "before_status": "0xc0000034",
+      "after_status": "0xc0000034",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000034",
+      "flags": "0x270",
+      "debugger": false,
+      "before_status": "0xc0000034",
+      "after_status": "0xc0000034",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000034",
+      "flags": "0x270",
+      "debugger": true,
+      "before_status": "0xc0000034",
+      "after_status": "0xc0000034",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000034",
+      "flags": "0xffffffff",
+      "debugger": false,
+      "before_status": "0xc0000034",
+      "after_status": "0xc0000034",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000034",
+      "flags": "0xffffffff",
+      "debugger": true,
+      "before_status": "0xc0000034",
+      "after_status": "0xc0000034",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x0",
+      "flags": "0x0",
+      "debugger": false,
+      "before_status": "0x0",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x0",
+      "flags": "0x0",
+      "debugger": true,
+      "before_status": "0x0",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x0",
+      "flags": "0x10",
+      "debugger": false,
+      "before_status": "0x0",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x0",
+      "flags": "0x10",
+      "debugger": true,
+      "before_status": "0x0",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x0",
+      "flags": "0x20",
+      "debugger": false,
+      "before_status": "0x0",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x0",
+      "flags": "0x20",
+      "debugger": true,
+      "before_status": "0x0",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x0",
+      "flags": "0x30",
+      "debugger": false,
+      "before_status": "0x0",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x0",
+      "flags": "0x30",
+      "debugger": true,
+      "before_status": "0x0",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x0",
+      "flags": "0x40",
+      "debugger": false,
+      "before_status": "0x0",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x0",
+      "flags": "0x40",
+      "debugger": true,
+      "before_status": "0x0",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x0",
+      "flags": "0x60",
+      "debugger": false,
+      "before_status": "0x0",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x0",
+      "flags": "0x60",
+      "debugger": true,
+      "before_status": "0x0",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x0",
+      "flags": "0x80",
+      "debugger": false,
+      "before_status": "0x0",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x0",
+      "flags": "0x80",
+      "debugger": true,
+      "before_status": "0x0",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x0",
+      "flags": "0x210",
+      "debugger": false,
+      "before_status": "0x0",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x0",
+      "flags": "0x210",
+      "debugger": true,
+      "before_status": "0x0",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x0",
+      "flags": "0x270",
+      "debugger": false,
+      "before_status": "0x0",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x0",
+      "flags": "0x270",
+      "debugger": true,
+      "before_status": "0x0",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x0",
+      "flags": "0xffffffff",
+      "debugger": false,
+      "before_status": "0x0",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x0",
+      "flags": "0xffffffff",
+      "debugger": true,
+      "before_status": "0x0",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x1",
+      "flags": "0x0",
+      "debugger": false,
+      "before_status": "0x1",
+      "after_status": "0x1",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x1",
+      "flags": "0x0",
+      "debugger": true,
+      "before_status": "0x1",
+      "after_status": "0x1",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x1",
+      "flags": "0x10",
+      "debugger": false,
+      "before_status": "0x1",
+      "after_status": "0x1",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x1",
+      "flags": "0x10",
+      "debugger": true,
+      "before_status": "0x1",
+      "after_status": "0x1",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x1",
+      "flags": "0x20",
+      "debugger": false,
+      "before_status": "0x1",
+      "after_status": "0x1",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x1",
+      "flags": "0x20",
+      "debugger": true,
+      "before_status": "0x1",
+      "after_status": "0x1",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x1",
+      "flags": "0x30",
+      "debugger": false,
+      "before_status": "0x1",
+      "after_status": "0x1",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x1",
+      "flags": "0x30",
+      "debugger": true,
+      "before_status": "0x1",
+      "after_status": "0x1",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x1",
+      "flags": "0x40",
+      "debugger": false,
+      "before_status": "0x1",
+      "after_status": "0x1",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x1",
+      "flags": "0x40",
+      "debugger": true,
+      "before_status": "0x1",
+      "after_status": "0x1",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x1",
+      "flags": "0x60",
+      "debugger": false,
+      "before_status": "0x1",
+      "after_status": "0x1",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x1",
+      "flags": "0x60",
+      "debugger": true,
+      "before_status": "0x1",
+      "after_status": "0x1",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x1",
+      "flags": "0x80",
+      "debugger": false,
+      "before_status": "0x1",
+      "after_status": "0x1",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x1",
+      "flags": "0x80",
+      "debugger": true,
+      "before_status": "0x1",
+      "after_status": "0x1",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x1",
+      "flags": "0x210",
+      "debugger": false,
+      "before_status": "0x1",
+      "after_status": "0x1",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x1",
+      "flags": "0x210",
+      "debugger": true,
+      "before_status": "0x1",
+      "after_status": "0x1",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x1",
+      "flags": "0x270",
+      "debugger": false,
+      "before_status": "0x1",
+      "after_status": "0x1",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x1",
+      "flags": "0x270",
+      "debugger": true,
+      "before_status": "0x1",
+      "after_status": "0x1",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x1",
+      "flags": "0xffffffff",
+      "debugger": false,
+      "before_status": "0x1",
+      "after_status": "0x1",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x1",
+      "flags": "0xffffffff",
+      "debugger": true,
+      "before_status": "0x1",
+      "after_status": "0x1",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x80000005",
+      "flags": "0x0",
+      "debugger": false,
+      "before_status": "0x80000005",
+      "after_status": "0x80000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x80000005",
+      "flags": "0x0",
+      "debugger": true,
+      "before_status": "0x80000005",
+      "after_status": "0x80000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x80000005",
+      "flags": "0x10",
+      "debugger": false,
+      "before_status": "0x80000005",
+      "after_status": "0x80000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x80000005",
+      "flags": "0x10",
+      "debugger": true,
+      "before_status": "0x80000005",
+      "after_status": "0x80000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x80000005",
+      "flags": "0x20",
+      "debugger": false,
+      "before_status": "0x80000005",
+      "after_status": "0x80000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x80000005",
+      "flags": "0x20",
+      "debugger": true,
+      "before_status": "0x80000005",
+      "after_status": "0x80000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x80000005",
+      "flags": "0x30",
+      "debugger": false,
+      "before_status": "0x80000005",
+      "after_status": "0x80000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x80000005",
+      "flags": "0x30",
+      "debugger": true,
+      "before_status": "0x80000005",
+      "after_status": "0x80000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x80000005",
+      "flags": "0x40",
+      "debugger": false,
+      "before_status": "0x80000005",
+      "after_status": "0x80000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x80000005",
+      "flags": "0x40",
+      "debugger": true,
+      "before_status": "0x80000005",
+      "after_status": "0x80000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x80000005",
+      "flags": "0x60",
+      "debugger": false,
+      "before_status": "0x80000005",
+      "after_status": "0x80000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x80000005",
+      "flags": "0x60",
+      "debugger": true,
+      "before_status": "0x80000005",
+      "after_status": "0x80000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x80000005",
+      "flags": "0x80",
+      "debugger": false,
+      "before_status": "0x80000005",
+      "after_status": "0x80000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x80000005",
+      "flags": "0x80",
+      "debugger": true,
+      "before_status": "0x80000005",
+      "after_status": "0x80000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x80000005",
+      "flags": "0x210",
+      "debugger": false,
+      "before_status": "0x80000005",
+      "after_status": "0x80000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x80000005",
+      "flags": "0x210",
+      "debugger": true,
+      "before_status": "0x80000005",
+      "after_status": "0x80000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x80000005",
+      "flags": "0x270",
+      "debugger": false,
+      "before_status": "0x80000005",
+      "after_status": "0x80000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x80000005",
+      "flags": "0x270",
+      "debugger": true,
+      "before_status": "0x80000005",
+      "after_status": "0x80000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x80000005",
+      "flags": "0xffffffff",
+      "debugger": false,
+      "before_status": "0x80000005",
+      "after_status": "0x80000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x80000005",
+      "flags": "0xffffffff",
+      "debugger": true,
+      "before_status": "0x80000005",
+      "after_status": "0x80000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000428",
+      "flags": "0x0",
+      "debugger": false,
+      "before_status": "0xc0000428",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000428",
+      "flags": "0x0",
+      "debugger": true,
+      "before_status": "0xc0000428",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000428",
+      "flags": "0x10",
+      "debugger": false,
+      "before_status": "0xc0000428",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000428",
+      "flags": "0x10",
+      "debugger": true,
+      "before_status": "0xc0000428",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000428",
+      "flags": "0x20",
+      "debugger": false,
+      "before_status": "0xc0000428",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000428",
+      "flags": "0x20",
+      "debugger": true,
+      "before_status": "0x0",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000428",
+      "flags": "0x30",
+      "debugger": false,
+      "before_status": "0xc0000428",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000428",
+      "flags": "0x30",
+      "debugger": true,
+      "before_status": "0x0",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000428",
+      "flags": "0x40",
+      "debugger": false,
+      "before_status": "0xc0000428",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000428",
+      "flags": "0x40",
+      "debugger": true,
+      "before_status": "0xc0000428",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000428",
+      "flags": "0x60",
+      "debugger": false,
+      "before_status": "0xc0000428",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000428",
+      "flags": "0x60",
+      "debugger": true,
+      "before_status": "0x0",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000428",
+      "flags": "0x80",
+      "debugger": false,
+      "before_status": "0xc0000428",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000428",
+      "flags": "0x80",
+      "debugger": true,
+      "before_status": "0xc0000428",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000428",
+      "flags": "0x210",
+      "debugger": false,
+      "before_status": "0xc0000428",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000428",
+      "flags": "0x210",
+      "debugger": true,
+      "before_status": "0xc0000428",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000428",
+      "flags": "0x270",
+      "debugger": false,
+      "before_status": "0xc0000428",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000428",
+      "flags": "0x270",
+      "debugger": true,
+      "before_status": "0x0",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000428",
+      "flags": "0xffffffff",
+      "debugger": false,
+      "before_status": "0xc0000428",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000428",
+      "flags": "0xffffffff",
+      "debugger": true,
+      "before_status": "0x0",
+      "after_status": "0x0",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000221",
+      "flags": "0x0",
+      "debugger": false,
+      "before_status": "0xc0000221",
+      "after_status": "0xc0000221",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000221",
+      "flags": "0x0",
+      "debugger": true,
+      "before_status": "0xc0000221",
+      "after_status": "0xc0000221",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000221",
+      "flags": "0x10",
+      "debugger": false,
+      "before_status": "0xc0000221",
+      "after_status": "0xc0000221",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000221",
+      "flags": "0x10",
+      "debugger": true,
+      "before_status": "0xc0000221",
+      "after_status": "0xc0000221",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000221",
+      "flags": "0x20",
+      "debugger": false,
+      "before_status": "0xc0000221",
+      "after_status": "0xc0000221",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000221",
+      "flags": "0x20",
+      "debugger": true,
+      "before_status": "0xc0000221",
+      "after_status": "0xc0000221",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000221",
+      "flags": "0x30",
+      "debugger": false,
+      "before_status": "0xc0000221",
+      "after_status": "0xc0000221",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000221",
+      "flags": "0x30",
+      "debugger": true,
+      "before_status": "0xc0000221",
+      "after_status": "0xc0000221",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000221",
+      "flags": "0x40",
+      "debugger": false,
+      "before_status": "0xc0000221",
+      "after_status": "0xc0000221",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000221",
+      "flags": "0x40",
+      "debugger": true,
+      "before_status": "0xc0000221",
+      "after_status": "0xc0000221",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000221",
+      "flags": "0x60",
+      "debugger": false,
+      "before_status": "0xc0000221",
+      "after_status": "0xc0000221",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000221",
+      "flags": "0x60",
+      "debugger": true,
+      "before_status": "0xc0000221",
+      "after_status": "0xc0000221",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000221",
+      "flags": "0x80",
+      "debugger": false,
+      "before_status": "0xc0000221",
+      "after_status": "0xc0000221",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000221",
+      "flags": "0x80",
+      "debugger": true,
+      "before_status": "0xc0000221",
+      "after_status": "0xc0000221",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000221",
+      "flags": "0x210",
+      "debugger": false,
+      "before_status": "0xc0000221",
+      "after_status": "0xc0000221",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000221",
+      "flags": "0x210",
+      "debugger": true,
+      "before_status": "0xc0000221",
+      "after_status": "0xc0000221",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000221",
+      "flags": "0x270",
+      "debugger": false,
+      "before_status": "0xc0000221",
+      "after_status": "0xc0000221",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000221",
+      "flags": "0x270",
+      "debugger": true,
+      "before_status": "0xc0000221",
+      "after_status": "0xc0000221",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000221",
+      "flags": "0xffffffff",
+      "debugger": false,
+      "before_status": "0xc0000221",
+      "after_status": "0xc0000221",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000221",
+      "flags": "0xffffffff",
+      "debugger": true,
+      "before_status": "0xc0000221",
+      "after_status": "0xc0000221",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000098",
+      "flags": "0x0",
+      "debugger": false,
+      "before_status": "0xc0000098",
+      "after_status": "0xc0000098",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000098",
+      "flags": "0x0",
+      "debugger": true,
+      "before_status": "0xc0000098",
+      "after_status": "0xc0000098",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000098",
+      "flags": "0x10",
+      "debugger": false,
+      "before_status": "0xc0000098",
+      "after_status": "0xc0000098",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000098",
+      "flags": "0x10",
+      "debugger": true,
+      "before_status": "0xc0000098",
+      "after_status": "0xc0000098",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000098",
+      "flags": "0x20",
+      "debugger": false,
+      "before_status": "0xc0000098",
+      "after_status": "0xc0000098",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000098",
+      "flags": "0x20",
+      "debugger": true,
+      "before_status": "0xc0000098",
+      "after_status": "0xc0000098",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000098",
+      "flags": "0x30",
+      "debugger": false,
+      "before_status": "0xc0000098",
+      "after_status": "0xc0000098",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000098",
+      "flags": "0x30",
+      "debugger": true,
+      "before_status": "0xc0000098",
+      "after_status": "0xc0000098",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000098",
+      "flags": "0x40",
+      "debugger": false,
+      "before_status": "0xc0000098",
+      "after_status": "0xc0000098",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000098",
+      "flags": "0x40",
+      "debugger": true,
+      "before_status": "0xc0000098",
+      "after_status": "0xc0000098",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000098",
+      "flags": "0x60",
+      "debugger": false,
+      "before_status": "0xc0000098",
+      "after_status": "0xc0000098",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000098",
+      "flags": "0x60",
+      "debugger": true,
+      "before_status": "0xc0000098",
+      "after_status": "0xc0000098",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000098",
+      "flags": "0x80",
+      "debugger": false,
+      "before_status": "0xc0000098",
+      "after_status": "0xc0000098",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000098",
+      "flags": "0x80",
+      "debugger": true,
+      "before_status": "0xc0000098",
+      "after_status": "0xc0000098",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000098",
+      "flags": "0x210",
+      "debugger": false,
+      "before_status": "0xc0000098",
+      "after_status": "0xc0000098",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000098",
+      "flags": "0x210",
+      "debugger": true,
+      "before_status": "0xc0000098",
+      "after_status": "0xc0000098",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000098",
+      "flags": "0x270",
+      "debugger": false,
+      "before_status": "0xc0000098",
+      "after_status": "0xc0000098",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000098",
+      "flags": "0x270",
+      "debugger": true,
+      "before_status": "0xc0000098",
+      "after_status": "0xc0000098",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000098",
+      "flags": "0xffffffff",
+      "debugger": false,
+      "before_status": "0xc0000098",
+      "after_status": "0xc0000098",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000098",
+      "flags": "0xffffffff",
+      "debugger": true,
+      "before_status": "0xc0000098",
+      "after_status": "0xc0000098",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000000d",
+      "flags": "0x0",
+      "debugger": false,
+      "before_status": "0xc000000d",
+      "after_status": "0xc000000d",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000000d",
+      "flags": "0x0",
+      "debugger": true,
+      "before_status": "0xc000000d",
+      "after_status": "0xc000000d",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000000d",
+      "flags": "0x10",
+      "debugger": false,
+      "before_status": "0xc000000d",
+      "after_status": "0xc000000d",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000000d",
+      "flags": "0x10",
+      "debugger": true,
+      "before_status": "0xc000000d",
+      "after_status": "0xc000000d",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000000d",
+      "flags": "0x20",
+      "debugger": false,
+      "before_status": "0xc000000d",
+      "after_status": "0xc000000d",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000000d",
+      "flags": "0x20",
+      "debugger": true,
+      "before_status": "0xc000000d",
+      "after_status": "0xc000000d",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000000d",
+      "flags": "0x30",
+      "debugger": false,
+      "before_status": "0xc000000d",
+      "after_status": "0xc000000d",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000000d",
+      "flags": "0x30",
+      "debugger": true,
+      "before_status": "0xc000000d",
+      "after_status": "0xc000000d",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000000d",
+      "flags": "0x40",
+      "debugger": false,
+      "before_status": "0xc000000d",
+      "after_status": "0xc000000d",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000000d",
+      "flags": "0x40",
+      "debugger": true,
+      "before_status": "0xc000000d",
+      "after_status": "0xc000000d",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000000d",
+      "flags": "0x60",
+      "debugger": false,
+      "before_status": "0xc000000d",
+      "after_status": "0xc000000d",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000000d",
+      "flags": "0x60",
+      "debugger": true,
+      "before_status": "0xc000000d",
+      "after_status": "0xc000000d",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000000d",
+      "flags": "0x80",
+      "debugger": false,
+      "before_status": "0xc000000d",
+      "after_status": "0xc000000d",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000000d",
+      "flags": "0x80",
+      "debugger": true,
+      "before_status": "0xc000000d",
+      "after_status": "0xc000000d",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000000d",
+      "flags": "0x210",
+      "debugger": false,
+      "before_status": "0xc000000d",
+      "after_status": "0xc000000d",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000000d",
+      "flags": "0x210",
+      "debugger": true,
+      "before_status": "0xc000000d",
+      "after_status": "0xc000000d",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000000d",
+      "flags": "0x270",
+      "debugger": false,
+      "before_status": "0xc000000d",
+      "after_status": "0xc000000d",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000000d",
+      "flags": "0x270",
+      "debugger": true,
+      "before_status": "0xc000000d",
+      "after_status": "0xc000000d",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000000d",
+      "flags": "0xffffffff",
+      "debugger": false,
+      "before_status": "0xc000000d",
+      "after_status": "0xc000000d",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000000d",
+      "flags": "0xffffffff",
+      "debugger": true,
+      "before_status": "0xc000000d",
+      "after_status": "0xc000000d",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000017",
+      "flags": "0x0",
+      "debugger": false,
+      "before_status": "0xc0000017",
+      "after_status": "0xc0000017",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000017",
+      "flags": "0x0",
+      "debugger": true,
+      "before_status": "0xc0000017",
+      "after_status": "0xc0000017",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000017",
+      "flags": "0x10",
+      "debugger": false,
+      "before_status": "0xc0000017",
+      "after_status": "0xc0000017",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000017",
+      "flags": "0x10",
+      "debugger": true,
+      "before_status": "0xc0000017",
+      "after_status": "0xc0000017",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000017",
+      "flags": "0x20",
+      "debugger": false,
+      "before_status": "0xc0000017",
+      "after_status": "0xc0000017",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000017",
+      "flags": "0x20",
+      "debugger": true,
+      "before_status": "0xc0000017",
+      "after_status": "0xc0000017",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000017",
+      "flags": "0x30",
+      "debugger": false,
+      "before_status": "0xc0000017",
+      "after_status": "0xc0000017",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000017",
+      "flags": "0x30",
+      "debugger": true,
+      "before_status": "0xc0000017",
+      "after_status": "0xc0000017",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000017",
+      "flags": "0x40",
+      "debugger": false,
+      "before_status": "0xc0000017",
+      "after_status": "0xc0000017",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000017",
+      "flags": "0x40",
+      "debugger": true,
+      "before_status": "0xc0000017",
+      "after_status": "0xc0000017",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000017",
+      "flags": "0x60",
+      "debugger": false,
+      "before_status": "0xc0000017",
+      "after_status": "0xc0000017",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000017",
+      "flags": "0x60",
+      "debugger": true,
+      "before_status": "0xc0000017",
+      "after_status": "0xc0000017",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000017",
+      "flags": "0x80",
+      "debugger": false,
+      "before_status": "0xc0000017",
+      "after_status": "0xc0000017",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000017",
+      "flags": "0x80",
+      "debugger": true,
+      "before_status": "0xc0000017",
+      "after_status": "0xc0000017",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000017",
+      "flags": "0x210",
+      "debugger": false,
+      "before_status": "0xc0000017",
+      "after_status": "0xc0000017",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000017",
+      "flags": "0x210",
+      "debugger": true,
+      "before_status": "0xc0000017",
+      "after_status": "0xc0000017",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000017",
+      "flags": "0x270",
+      "debugger": false,
+      "before_status": "0xc0000017",
+      "after_status": "0xc0000017",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000017",
+      "flags": "0x270",
+      "debugger": true,
+      "before_status": "0xc0000017",
+      "after_status": "0xc0000017",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000017",
+      "flags": "0xffffffff",
+      "debugger": false,
+      "before_status": "0xc0000017",
+      "after_status": "0xc0000017",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000017",
+      "flags": "0xffffffff",
+      "debugger": true,
+      "before_status": "0xc0000017",
+      "after_status": "0xc0000017",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000000f",
+      "flags": "0x0",
+      "debugger": false,
+      "before_status": "0xc000000f",
+      "after_status": "0xc000000f",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000000f",
+      "flags": "0x0",
+      "debugger": true,
+      "before_status": "0xc000000f",
+      "after_status": "0xc000000f",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000000f",
+      "flags": "0x10",
+      "debugger": false,
+      "before_status": "0xc000000f",
+      "after_status": "0xc000000f",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000000f",
+      "flags": "0x10",
+      "debugger": true,
+      "before_status": "0xc000000f",
+      "after_status": "0xc000000f",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000000f",
+      "flags": "0x20",
+      "debugger": false,
+      "before_status": "0xc000000f",
+      "after_status": "0xc000000f",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000000f",
+      "flags": "0x20",
+      "debugger": true,
+      "before_status": "0xc000000f",
+      "after_status": "0xc000000f",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000000f",
+      "flags": "0x30",
+      "debugger": false,
+      "before_status": "0xc000000f",
+      "after_status": "0xc000000f",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000000f",
+      "flags": "0x30",
+      "debugger": true,
+      "before_status": "0xc000000f",
+      "after_status": "0xc000000f",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000000f",
+      "flags": "0x40",
+      "debugger": false,
+      "before_status": "0xc000000f",
+      "after_status": "0xc000000f",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000000f",
+      "flags": "0x40",
+      "debugger": true,
+      "before_status": "0xc000000f",
+      "after_status": "0xc000000f",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000000f",
+      "flags": "0x60",
+      "debugger": false,
+      "before_status": "0xc000000f",
+      "after_status": "0xc000000f",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000000f",
+      "flags": "0x60",
+      "debugger": true,
+      "before_status": "0xc000000f",
+      "after_status": "0xc000000f",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000000f",
+      "flags": "0x80",
+      "debugger": false,
+      "before_status": "0xc000000f",
+      "after_status": "0xc000000f",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000000f",
+      "flags": "0x80",
+      "debugger": true,
+      "before_status": "0xc000000f",
+      "after_status": "0xc000000f",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000000f",
+      "flags": "0x210",
+      "debugger": false,
+      "before_status": "0xc000000f",
+      "after_status": "0xc000000f",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000000f",
+      "flags": "0x210",
+      "debugger": true,
+      "before_status": "0xc000000f",
+      "after_status": "0xc000000f",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000000f",
+      "flags": "0x270",
+      "debugger": false,
+      "before_status": "0xc000000f",
+      "after_status": "0xc000000f",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000000f",
+      "flags": "0x270",
+      "debugger": true,
+      "before_status": "0xc000000f",
+      "after_status": "0xc000000f",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000000f",
+      "flags": "0xffffffff",
+      "debugger": false,
+      "before_status": "0xc000000f",
+      "after_status": "0xc000000f",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000000f",
+      "flags": "0xffffffff",
+      "debugger": true,
+      "before_status": "0xc000000f",
+      "after_status": "0xc000000f",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000007b",
+      "flags": "0x0",
+      "debugger": false,
+      "before_status": "0xc000007b",
+      "after_status": "0xc000007b",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000007b",
+      "flags": "0x0",
+      "debugger": true,
+      "before_status": "0xc000007b",
+      "after_status": "0xc000007b",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000007b",
+      "flags": "0x10",
+      "debugger": false,
+      "before_status": "0xc000007b",
+      "after_status": "0xc000007b",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000007b",
+      "flags": "0x10",
+      "debugger": true,
+      "before_status": "0xc000007b",
+      "after_status": "0xc000007b",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000007b",
+      "flags": "0x20",
+      "debugger": false,
+      "before_status": "0xc000007b",
+      "after_status": "0xc000007b",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000007b",
+      "flags": "0x20",
+      "debugger": true,
+      "before_status": "0xc000007b",
+      "after_status": "0xc000007b",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000007b",
+      "flags": "0x30",
+      "debugger": false,
+      "before_status": "0xc000007b",
+      "after_status": "0xc000007b",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000007b",
+      "flags": "0x30",
+      "debugger": true,
+      "before_status": "0xc000007b",
+      "after_status": "0xc000007b",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000007b",
+      "flags": "0x40",
+      "debugger": false,
+      "before_status": "0xc000007b",
+      "after_status": "0xc000007b",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000007b",
+      "flags": "0x40",
+      "debugger": true,
+      "before_status": "0xc000007b",
+      "after_status": "0xc000007b",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000007b",
+      "flags": "0x60",
+      "debugger": false,
+      "before_status": "0xc000007b",
+      "after_status": "0xc000007b",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000007b",
+      "flags": "0x60",
+      "debugger": true,
+      "before_status": "0xc000007b",
+      "after_status": "0xc000007b",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000007b",
+      "flags": "0x80",
+      "debugger": false,
+      "before_status": "0xc000007b",
+      "after_status": "0xc000007b",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000007b",
+      "flags": "0x80",
+      "debugger": true,
+      "before_status": "0xc000007b",
+      "after_status": "0xc000007b",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000007b",
+      "flags": "0x210",
+      "debugger": false,
+      "before_status": "0xc000007b",
+      "after_status": "0xc000007b",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000007b",
+      "flags": "0x210",
+      "debugger": true,
+      "before_status": "0xc000007b",
+      "after_status": "0xc000007b",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000007b",
+      "flags": "0x270",
+      "debugger": false,
+      "before_status": "0xc000007b",
+      "after_status": "0xc000007b",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000007b",
+      "flags": "0x270",
+      "debugger": true,
+      "before_status": "0xc000007b",
+      "after_status": "0xc000007b",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000007b",
+      "flags": "0xffffffff",
+      "debugger": false,
+      "before_status": "0xc000007b",
+      "after_status": "0xc000007b",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000007b",
+      "flags": "0xffffffff",
+      "debugger": true,
+      "before_status": "0xc000007b",
+      "after_status": "0xc000007b",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000005",
+      "flags": "0x0",
+      "debugger": false,
+      "before_status": "0xc0000005",
+      "after_status": "0xc0000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000005",
+      "flags": "0x0",
+      "debugger": true,
+      "before_status": "0xc0000005",
+      "after_status": "0xc0000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000005",
+      "flags": "0x10",
+      "debugger": false,
+      "before_status": "0xc0000005",
+      "after_status": "0xc0000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000005",
+      "flags": "0x10",
+      "debugger": true,
+      "before_status": "0xc0000005",
+      "after_status": "0xc0000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000005",
+      "flags": "0x20",
+      "debugger": false,
+      "before_status": "0xc0000005",
+      "after_status": "0xc0000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000005",
+      "flags": "0x20",
+      "debugger": true,
+      "before_status": "0xc0000005",
+      "after_status": "0xc0000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000005",
+      "flags": "0x30",
+      "debugger": false,
+      "before_status": "0xc0000005",
+      "after_status": "0xc0000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000005",
+      "flags": "0x30",
+      "debugger": true,
+      "before_status": "0xc0000005",
+      "after_status": "0xc0000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000005",
+      "flags": "0x40",
+      "debugger": false,
+      "before_status": "0xc0000005",
+      "after_status": "0xc0000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000005",
+      "flags": "0x40",
+      "debugger": true,
+      "before_status": "0xc0000005",
+      "after_status": "0xc0000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000005",
+      "flags": "0x60",
+      "debugger": false,
+      "before_status": "0xc0000005",
+      "after_status": "0xc0000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000005",
+      "flags": "0x60",
+      "debugger": true,
+      "before_status": "0xc0000005",
+      "after_status": "0xc0000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000005",
+      "flags": "0x80",
+      "debugger": false,
+      "before_status": "0xc0000005",
+      "after_status": "0xc0000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000005",
+      "flags": "0x80",
+      "debugger": true,
+      "before_status": "0xc0000005",
+      "after_status": "0xc0000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000005",
+      "flags": "0x210",
+      "debugger": false,
+      "before_status": "0xc0000005",
+      "after_status": "0xc0000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000005",
+      "flags": "0x210",
+      "debugger": true,
+      "before_status": "0xc0000005",
+      "after_status": "0xc0000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000005",
+      "flags": "0x270",
+      "debugger": false,
+      "before_status": "0xc0000005",
+      "after_status": "0xc0000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000005",
+      "flags": "0x270",
+      "debugger": true,
+      "before_status": "0xc0000005",
+      "after_status": "0xc0000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000005",
+      "flags": "0xffffffff",
+      "debugger": false,
+      "before_status": "0xc0000005",
+      "after_status": "0xc0000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000005",
+      "flags": "0xffffffff",
+      "debugger": true,
+      "before_status": "0xc0000005",
+      "after_status": "0xc0000005",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000034",
+      "flags": "0x0",
+      "debugger": false,
+      "before_status": "0xc0000034",
+      "after_status": "0xc0000034",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000034",
+      "flags": "0x0",
+      "debugger": true,
+      "before_status": "0xc0000034",
+      "after_status": "0xc0000034",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000034",
+      "flags": "0x10",
+      "debugger": false,
+      "before_status": "0xc0000034",
+      "after_status": "0xc0000034",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000034",
+      "flags": "0x10",
+      "debugger": true,
+      "before_status": "0xc0000034",
+      "after_status": "0xc0000034",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000034",
+      "flags": "0x20",
+      "debugger": false,
+      "before_status": "0xc0000034",
+      "after_status": "0xc0000034",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000034",
+      "flags": "0x20",
+      "debugger": true,
+      "before_status": "0xc0000034",
+      "after_status": "0xc0000034",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000034",
+      "flags": "0x30",
+      "debugger": false,
+      "before_status": "0xc0000034",
+      "after_status": "0xc0000034",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000034",
+      "flags": "0x30",
+      "debugger": true,
+      "before_status": "0xc0000034",
+      "after_status": "0xc0000034",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000034",
+      "flags": "0x40",
+      "debugger": false,
+      "before_status": "0xc0000034",
+      "after_status": "0xc0000034",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000034",
+      "flags": "0x40",
+      "debugger": true,
+      "before_status": "0xc0000034",
+      "after_status": "0xc0000034",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000034",
+      "flags": "0x60",
+      "debugger": false,
+      "before_status": "0xc0000034",
+      "after_status": "0xc0000034",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000034",
+      "flags": "0x60",
+      "debugger": true,
+      "before_status": "0xc0000034",
+      "after_status": "0xc0000034",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000034",
+      "flags": "0x80",
+      "debugger": false,
+      "before_status": "0xc0000034",
+      "after_status": "0xc0000034",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000034",
+      "flags": "0x80",
+      "debugger": true,
+      "before_status": "0xc0000034",
+      "after_status": "0xc0000034",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000034",
+      "flags": "0x210",
+      "debugger": false,
+      "before_status": "0xc0000034",
+      "after_status": "0xc0000034",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000034",
+      "flags": "0x210",
+      "debugger": true,
+      "before_status": "0xc0000034",
+      "after_status": "0xc0000034",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000034",
+      "flags": "0x270",
+      "debugger": false,
+      "before_status": "0xc0000034",
+      "after_status": "0xc0000034",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000034",
+      "flags": "0x270",
+      "debugger": true,
+      "before_status": "0xc0000034",
+      "after_status": "0xc0000034",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000034",
+      "flags": "0xffffffff",
+      "debugger": false,
+      "before_status": "0xc0000034",
+      "after_status": "0xc0000034",
+      "abi_preserved": true
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000034",
+      "flags": "0xffffffff",
+      "debugger": true,
+      "before_status": "0xc0000034",
+      "after_status": "0xc0000034",
+      "abi_preserved": true
+    }
+  ],
+  "native_caller_cases": [
+    {
+      "base": "0x400000",
+      "input_status": "0x0",
+      "flags": "0x0",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x0",
+      "flags": "0x10",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x0",
+      "flags": "0x20",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x0",
+      "flags": "0x30",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x0",
+      "flags": "0x40",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x0",
+      "flags": "0x60",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x0",
+      "flags": "0x80",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x0",
+      "flags": "0x210",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x0",
+      "flags": "0x270",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x0",
+      "flags": "0xffffffff",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x1",
+      "flags": "0x0",
+      "before": {
+        "continued": true,
+        "saved_status": 1
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 1
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x1",
+      "flags": "0x10",
+      "before": {
+        "continued": true,
+        "saved_status": 1
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 1
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x1",
+      "flags": "0x20",
+      "before": {
+        "continued": true,
+        "saved_status": 1
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 1
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x1",
+      "flags": "0x30",
+      "before": {
+        "continued": true,
+        "saved_status": 1
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 1
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x1",
+      "flags": "0x40",
+      "before": {
+        "continued": true,
+        "saved_status": 1
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 1
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x1",
+      "flags": "0x60",
+      "before": {
+        "continued": true,
+        "saved_status": 1
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 1
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x1",
+      "flags": "0x80",
+      "before": {
+        "continued": true,
+        "saved_status": 1
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 1
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x1",
+      "flags": "0x210",
+      "before": {
+        "continued": true,
+        "saved_status": 1
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 1
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x1",
+      "flags": "0x270",
+      "before": {
+        "continued": true,
+        "saved_status": 1
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 1
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x1",
+      "flags": "0xffffffff",
+      "before": {
+        "continued": true,
+        "saved_status": 1
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 1
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x80000005",
+      "flags": "0x0",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x80000005",
+      "flags": "0x10",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x80000005",
+      "flags": "0x20",
+      "before": {
+        "continued": false,
+        "saved_status": 2147483653
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 2147483653
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x80000005",
+      "flags": "0x30",
+      "before": {
+        "continued": false,
+        "saved_status": 2147483653
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 2147483653
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x80000005",
+      "flags": "0x40",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x80000005",
+      "flags": "0x60",
+      "before": {
+        "continued": false,
+        "saved_status": 2147483653
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 2147483653
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x80000005",
+      "flags": "0x80",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x80000005",
+      "flags": "0x210",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x80000005",
+      "flags": "0x270",
+      "before": {
+        "continued": false,
+        "saved_status": 2147483653
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 2147483653
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0x80000005",
+      "flags": "0xffffffff",
+      "before": {
+        "continued": false,
+        "saved_status": 2147483653
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 2147483653
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000428",
+      "flags": "0x0",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000428",
+      "flags": "0x10",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000428",
+      "flags": "0x20",
+      "before": {
+        "continued": false,
+        "saved_status": 3221226536
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000428",
+      "flags": "0x30",
+      "before": {
+        "continued": false,
+        "saved_status": 3221226536
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000428",
+      "flags": "0x40",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000428",
+      "flags": "0x60",
+      "before": {
+        "continued": false,
+        "saved_status": 3221226536
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000428",
+      "flags": "0x80",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000428",
+      "flags": "0x210",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000428",
+      "flags": "0x270",
+      "before": {
+        "continued": false,
+        "saved_status": 3221226536
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000428",
+      "flags": "0xffffffff",
+      "before": {
+        "continued": false,
+        "saved_status": 3221226536
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000221",
+      "flags": "0x0",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000221",
+      "flags": "0x10",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000221",
+      "flags": "0x20",
+      "before": {
+        "continued": false,
+        "saved_status": 3221226017
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221226017
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000221",
+      "flags": "0x30",
+      "before": {
+        "continued": false,
+        "saved_status": 3221226017
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221226017
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000221",
+      "flags": "0x40",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000221",
+      "flags": "0x60",
+      "before": {
+        "continued": false,
+        "saved_status": 3221226017
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221226017
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000221",
+      "flags": "0x80",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000221",
+      "flags": "0x210",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000221",
+      "flags": "0x270",
+      "before": {
+        "continued": false,
+        "saved_status": 3221226017
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221226017
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000221",
+      "flags": "0xffffffff",
+      "before": {
+        "continued": false,
+        "saved_status": 3221226017
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221226017
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000098",
+      "flags": "0x0",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000098",
+      "flags": "0x10",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000098",
+      "flags": "0x20",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225624
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225624
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000098",
+      "flags": "0x30",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225624
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225624
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000098",
+      "flags": "0x40",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000098",
+      "flags": "0x60",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225624
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225624
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000098",
+      "flags": "0x80",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000098",
+      "flags": "0x210",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000098",
+      "flags": "0x270",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225624
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225624
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000098",
+      "flags": "0xffffffff",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225624
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225624
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000000d",
+      "flags": "0x0",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000000d",
+      "flags": "0x10",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000000d",
+      "flags": "0x20",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225485
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225485
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000000d",
+      "flags": "0x30",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225485
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225485
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000000d",
+      "flags": "0x40",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000000d",
+      "flags": "0x60",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225485
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225485
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000000d",
+      "flags": "0x80",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000000d",
+      "flags": "0x210",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000000d",
+      "flags": "0x270",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225485
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225485
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000000d",
+      "flags": "0xffffffff",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225485
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225485
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000017",
+      "flags": "0x0",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000017",
+      "flags": "0x10",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000017",
+      "flags": "0x20",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225495
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225495
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000017",
+      "flags": "0x30",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225495
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225495
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000017",
+      "flags": "0x40",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000017",
+      "flags": "0x60",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225495
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225495
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000017",
+      "flags": "0x80",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000017",
+      "flags": "0x210",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000017",
+      "flags": "0x270",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225495
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225495
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000017",
+      "flags": "0xffffffff",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225495
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225495
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000000f",
+      "flags": "0x0",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000000f",
+      "flags": "0x10",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000000f",
+      "flags": "0x20",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225487
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225487
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000000f",
+      "flags": "0x30",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225487
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225487
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000000f",
+      "flags": "0x40",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000000f",
+      "flags": "0x60",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225487
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225487
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000000f",
+      "flags": "0x80",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000000f",
+      "flags": "0x210",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000000f",
+      "flags": "0x270",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225487
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225487
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000000f",
+      "flags": "0xffffffff",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225487
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225487
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000007b",
+      "flags": "0x0",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000007b",
+      "flags": "0x10",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000007b",
+      "flags": "0x20",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225595
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225595
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000007b",
+      "flags": "0x30",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225595
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225595
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000007b",
+      "flags": "0x40",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000007b",
+      "flags": "0x60",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225595
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225595
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000007b",
+      "flags": "0x80",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000007b",
+      "flags": "0x210",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000007b",
+      "flags": "0x270",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225595
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225595
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc000007b",
+      "flags": "0xffffffff",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225595
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225595
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000005",
+      "flags": "0x0",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000005",
+      "flags": "0x10",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000005",
+      "flags": "0x20",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225477
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225477
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000005",
+      "flags": "0x30",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225477
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225477
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000005",
+      "flags": "0x40",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000005",
+      "flags": "0x60",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225477
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225477
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000005",
+      "flags": "0x80",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000005",
+      "flags": "0x210",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000005",
+      "flags": "0x270",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225477
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225477
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000005",
+      "flags": "0xffffffff",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225477
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225477
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000034",
+      "flags": "0x0",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000034",
+      "flags": "0x10",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000034",
+      "flags": "0x20",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225524
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225524
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000034",
+      "flags": "0x30",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225524
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225524
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000034",
+      "flags": "0x40",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000034",
+      "flags": "0x60",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225524
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225524
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000034",
+      "flags": "0x80",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000034",
+      "flags": "0x210",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000034",
+      "flags": "0x270",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225524
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225524
+      }
+    },
+    {
+      "base": "0x400000",
+      "input_status": "0xc0000034",
+      "flags": "0xffffffff",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225524
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225524
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x0",
+      "flags": "0x0",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x0",
+      "flags": "0x10",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x0",
+      "flags": "0x20",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x0",
+      "flags": "0x30",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x0",
+      "flags": "0x40",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x0",
+      "flags": "0x60",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x0",
+      "flags": "0x80",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x0",
+      "flags": "0x210",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x0",
+      "flags": "0x270",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x0",
+      "flags": "0xffffffff",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x1",
+      "flags": "0x0",
+      "before": {
+        "continued": true,
+        "saved_status": 1
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 1
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x1",
+      "flags": "0x10",
+      "before": {
+        "continued": true,
+        "saved_status": 1
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 1
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x1",
+      "flags": "0x20",
+      "before": {
+        "continued": true,
+        "saved_status": 1
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 1
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x1",
+      "flags": "0x30",
+      "before": {
+        "continued": true,
+        "saved_status": 1
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 1
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x1",
+      "flags": "0x40",
+      "before": {
+        "continued": true,
+        "saved_status": 1
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 1
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x1",
+      "flags": "0x60",
+      "before": {
+        "continued": true,
+        "saved_status": 1
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 1
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x1",
+      "flags": "0x80",
+      "before": {
+        "continued": true,
+        "saved_status": 1
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 1
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x1",
+      "flags": "0x210",
+      "before": {
+        "continued": true,
+        "saved_status": 1
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 1
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x1",
+      "flags": "0x270",
+      "before": {
+        "continued": true,
+        "saved_status": 1
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 1
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x1",
+      "flags": "0xffffffff",
+      "before": {
+        "continued": true,
+        "saved_status": 1
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 1
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x80000005",
+      "flags": "0x0",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x80000005",
+      "flags": "0x10",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x80000005",
+      "flags": "0x20",
+      "before": {
+        "continued": false,
+        "saved_status": 2147483653
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 2147483653
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x80000005",
+      "flags": "0x30",
+      "before": {
+        "continued": false,
+        "saved_status": 2147483653
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 2147483653
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x80000005",
+      "flags": "0x40",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x80000005",
+      "flags": "0x60",
+      "before": {
+        "continued": false,
+        "saved_status": 2147483653
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 2147483653
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x80000005",
+      "flags": "0x80",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x80000005",
+      "flags": "0x210",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x80000005",
+      "flags": "0x270",
+      "before": {
+        "continued": false,
+        "saved_status": 2147483653
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 2147483653
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0x80000005",
+      "flags": "0xffffffff",
+      "before": {
+        "continued": false,
+        "saved_status": 2147483653
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 2147483653
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000428",
+      "flags": "0x0",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000428",
+      "flags": "0x10",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000428",
+      "flags": "0x20",
+      "before": {
+        "continued": false,
+        "saved_status": 3221226536
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000428",
+      "flags": "0x30",
+      "before": {
+        "continued": false,
+        "saved_status": 3221226536
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000428",
+      "flags": "0x40",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000428",
+      "flags": "0x60",
+      "before": {
+        "continued": false,
+        "saved_status": 3221226536
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000428",
+      "flags": "0x80",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000428",
+      "flags": "0x210",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000428",
+      "flags": "0x270",
+      "before": {
+        "continued": false,
+        "saved_status": 3221226536
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000428",
+      "flags": "0xffffffff",
+      "before": {
+        "continued": false,
+        "saved_status": 3221226536
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000221",
+      "flags": "0x0",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000221",
+      "flags": "0x10",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000221",
+      "flags": "0x20",
+      "before": {
+        "continued": false,
+        "saved_status": 3221226017
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221226017
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000221",
+      "flags": "0x30",
+      "before": {
+        "continued": false,
+        "saved_status": 3221226017
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221226017
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000221",
+      "flags": "0x40",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000221",
+      "flags": "0x60",
+      "before": {
+        "continued": false,
+        "saved_status": 3221226017
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221226017
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000221",
+      "flags": "0x80",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000221",
+      "flags": "0x210",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000221",
+      "flags": "0x270",
+      "before": {
+        "continued": false,
+        "saved_status": 3221226017
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221226017
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000221",
+      "flags": "0xffffffff",
+      "before": {
+        "continued": false,
+        "saved_status": 3221226017
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221226017
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000098",
+      "flags": "0x0",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000098",
+      "flags": "0x10",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000098",
+      "flags": "0x20",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225624
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225624
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000098",
+      "flags": "0x30",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225624
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225624
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000098",
+      "flags": "0x40",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000098",
+      "flags": "0x60",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225624
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225624
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000098",
+      "flags": "0x80",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000098",
+      "flags": "0x210",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000098",
+      "flags": "0x270",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225624
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225624
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000098",
+      "flags": "0xffffffff",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225624
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225624
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000000d",
+      "flags": "0x0",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000000d",
+      "flags": "0x10",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000000d",
+      "flags": "0x20",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225485
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225485
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000000d",
+      "flags": "0x30",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225485
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225485
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000000d",
+      "flags": "0x40",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000000d",
+      "flags": "0x60",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225485
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225485
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000000d",
+      "flags": "0x80",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000000d",
+      "flags": "0x210",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000000d",
+      "flags": "0x270",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225485
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225485
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000000d",
+      "flags": "0xffffffff",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225485
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225485
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000017",
+      "flags": "0x0",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000017",
+      "flags": "0x10",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000017",
+      "flags": "0x20",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225495
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225495
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000017",
+      "flags": "0x30",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225495
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225495
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000017",
+      "flags": "0x40",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000017",
+      "flags": "0x60",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225495
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225495
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000017",
+      "flags": "0x80",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000017",
+      "flags": "0x210",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000017",
+      "flags": "0x270",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225495
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225495
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000017",
+      "flags": "0xffffffff",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225495
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225495
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000000f",
+      "flags": "0x0",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000000f",
+      "flags": "0x10",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000000f",
+      "flags": "0x20",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225487
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225487
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000000f",
+      "flags": "0x30",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225487
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225487
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000000f",
+      "flags": "0x40",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000000f",
+      "flags": "0x60",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225487
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225487
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000000f",
+      "flags": "0x80",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000000f",
+      "flags": "0x210",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000000f",
+      "flags": "0x270",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225487
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225487
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000000f",
+      "flags": "0xffffffff",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225487
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225487
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000007b",
+      "flags": "0x0",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000007b",
+      "flags": "0x10",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000007b",
+      "flags": "0x20",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225595
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225595
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000007b",
+      "flags": "0x30",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225595
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225595
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000007b",
+      "flags": "0x40",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000007b",
+      "flags": "0x60",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225595
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225595
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000007b",
+      "flags": "0x80",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000007b",
+      "flags": "0x210",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000007b",
+      "flags": "0x270",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225595
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225595
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc000007b",
+      "flags": "0xffffffff",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225595
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225595
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000005",
+      "flags": "0x0",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000005",
+      "flags": "0x10",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000005",
+      "flags": "0x20",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225477
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225477
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000005",
+      "flags": "0x30",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225477
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225477
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000005",
+      "flags": "0x40",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000005",
+      "flags": "0x60",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225477
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225477
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000005",
+      "flags": "0x80",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000005",
+      "flags": "0x210",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000005",
+      "flags": "0x270",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225477
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225477
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000005",
+      "flags": "0xffffffff",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225477
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225477
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000034",
+      "flags": "0x0",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000034",
+      "flags": "0x10",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000034",
+      "flags": "0x20",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225524
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225524
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000034",
+      "flags": "0x30",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225524
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225524
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000034",
+      "flags": "0x40",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000034",
+      "flags": "0x60",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225524
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225524
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000034",
+      "flags": "0x80",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000034",
+      "flags": "0x210",
+      "before": {
+        "continued": true,
+        "saved_status": 0
+      },
+      "after": {
+        "continued": true,
+        "saved_status": 0
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000034",
+      "flags": "0x270",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225524
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225524
+      }
+    },
+    {
+      "base": "0x88000000",
+      "input_status": "0xc0000034",
+      "flags": "0xffffffff",
+      "before": {
+        "continued": false,
+        "saved_status": 3221225524
+      },
+      "after": {
+        "continued": false,
+        "saved_status": 3221225524
+      }
+    }
+  ],
+  "total_pe_executions": 1440,
+  "scope": "Experimental guest loader filters STATUS_INVALID_IMAGE_HASH (0xc0000428) for all image names; not a Microsoft signature or a per-file trust exception. All other status handling and image-format/checksum paths are unchanged. No host trust/BCD changes.",
+  "testsigning_enabled": false,
+  "host_modified": false,
+  "runtime_validated": false,
+  "clean_install_validated": false
+}

@@ -1,0 +1,36 @@
+{
+  "utc": "2026-12-01T05:55:06.563081+00:00",
+  "source_sha256": "420d76e3b0c22bfccde28c25aebcbe8d09de668d27d2d3f10cba89280d0f9b68",
+  "path": "$WORKSPACE/vista-486-r13\\bin\\WinSAT.mmx-guard-r13rc4.exe",
+  "sha256": "f0bb1dec9329c3b0ac3240e3361c9777001e991ea4a111fe2fe6188fbb93a1fe",
+  "bytes": 3217920,
+  "hooks": [
+    {
+      "function": "WinSAT::MediaOp::Start",
+      "site_rva": 1056059,
+      "entry_rva": 3289088,
+      "continuation_rva": 1056064,
+      "original": "6824040000"
+    },
+    {
+      "function": "WinSAT::MFMediaOp::Start",
+      "site_rva": 1087730,
+      "entry_rva": 3289175,
+      "continuation_rva": 1087735,
+      "original": "6824040000"
+    }
+  ],
+  "labels": {
+    "media_entry": 3289088,
+    "media_native": 3289149,
+    "media_unsupported": 3289161,
+    "mfmedia_entry": 3289175,
+    "mfmedia_native": 3289236,
+    "mfmedia_unsupported": 3289248
+  },
+  "bound_import_cache_removed": true,
+  "original_imports_preserved": true,
+  "runtime_validated": false,
+  "integrated_in_ISO": false,
+  "scope": "Only WinSAT media and MFMedia Start: real CPUID MMX feature required. No CPUID or no MMX: native failure state 5, AL=1, callee stack cleanup 12. MMX CPUs replay the original prologue. No assessment score fabricated; codec DLL itself unchanged."
+}

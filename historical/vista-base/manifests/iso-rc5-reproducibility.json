@@ -1,0 +1,8 @@
+{
+  "status": "pass",
+  "release_sha256": "3466bbd6d543c3e2a0578c56f263d06105ff8ef48dba358fd5eada9ae5a30821",
+  "rebuilt_path": "$WORKSPACE/vista-486-r13\\media\\r13-rc5-rebuild.iso",
+  "rebuilt_sha256": "3466bbd6d543c3e2a0578c56f263d06105ff8ef48dba358fd5eada9ae5a30821",
+  "bytes": 2833244160,
+  "identical_complete_ISO_bytes": true
+}

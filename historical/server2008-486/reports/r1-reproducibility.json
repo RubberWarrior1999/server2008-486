@@ -1,0 +1,10 @@
+{
+  "status": "pass",
+  "complete_ISOs_bit_identical": true,
+  "release_ISO": "C:\\Users\\user\\Downloads\\Windows-Server-2008-SP2-x86-Enterprise-486-Pentium-ACPI-r1.iso",
+  "second_ISO": "C:\\Users\\user\\Downloads\\server2008-486\\r1\\media\\r1-reproduction-check.iso",
+  "sha256": "a4b1df962ca18e11197bdfff6ff3654f3c6f405cb774255ae56f84b4d86c3ee9",
+  "bytes": 3475226624,
+  "frozen_WIMs_not_recompiled_for_second_master": true,
+  "second_ISO_removed_after_verified_comparison": true
+}

@@ -1,0 +1,20 @@
+{
+  "status": "pass",
+  "path": "C:\\Users\\user\\Downloads\\server2008-486\\dynarec-investigation\\native-trace-boot.wim",
+  "bytes": 130088887,
+  "sha256": "597055061c16d8ca95203c0de2774b0e6030c95bdf2c38851b0053687b1098db",
+  "diagnostic_only": true,
+  "original_native_boot_sha256": "7e505b1d2af1f03343dd226f36e9adcb28d419b957e513589feb9171e525371a",
+  "operations": [
+    {
+      "index": 1,
+      "path": "Windows\\System32\\ntoskrnl.exe",
+      "sha256": "d58aebf0bf4d1097e71a7fdefe8f71082b9e8efa1ba150aec50d5795fe45adae"
+    },
+    {
+      "index": 2,
+      "path": "Windows\\System32\\ntoskrnl.exe",
+      "sha256": "d58aebf0bf4d1097e71a7fdefe8f71082b9e8efa1ba150aec50d5795fe45adae"
+    }
+  ]
+}

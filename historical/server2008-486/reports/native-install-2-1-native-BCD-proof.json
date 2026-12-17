@@ -1,0 +1,12 @@
+{
+  "status": "pass",
+  "source_sha256": "6d342574d12b6ada020a2d7b4f5a4d91d711ae52538b6b9c250dbb577dae578b",
+  "path": "C:\\Users\\user\\Downloads\\server2008-486\\hives\\native-install-2-1-native",
+  "sha256": "1ef13c8f46318174d5bec6394013cbcf6620449be6b2b617ac643fc66bb6f561",
+  "only_expected_values_changed": true,
+  "devices_paths_defaults_and_inheritance_preserved": true,
+  "only_native_DVD_boot_wim_path_relocated": false,
+  "loaders": 6,
+  "profile": "native",
+  "host_BCD_or_registry_modified": false
+}

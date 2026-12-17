@@ -1,0 +1,50 @@
+[
+  {
+    "failure": "RC4 0x1 APC_INDEX_MISMATCH",
+    "guest_RAM_sha256": "08b680f5648a9a1ac9edc3673f9593fe52720bec4ac4aeafaeb7b117f520f51e",
+    "private_capture_not_included": true
+  },
+  {
+    "failure": "RC3 WinSAT MMX C000001D",
+    "guest_RAM_sha256": "8094ab4df9e63ff45a4662f935e2bad289c53e388fa07690c4cbc3628162deeb",
+    "private_capture_not_included": true
+  },
+  {
+    "failure": "r14 native P24T 0x78",
+    "guest_RAM_sha256": "01bb8b6132c9b4606e4f12da62f830b3f0d13abce206dcc642fe4d7804549e53",
+    "private_capture_not_included": true
+  },
+  {
+    "failure": "RC5 Explorer Computer 80070005",
+    "guest_RAM_sha256": "dd19acf4631c29735545c07a6fb8c398cd918bca0c16075b41b3eae24d75787e",
+    "private_capture_not_included": true
+  },
+  {
+    "failure": "RC2 CI 0x7E",
+    "recorded_state": {
+      "bugcheck": [
+        126,
+        3221225477,
+        2178111216,
+        2385414716,
+        2385413944
+      ],
+      "ram_sha256": "84f89fda64d6da13aeeb416fdcf035bc919995acc29d36d3290e65fa19686823"
+    },
+    "private_capture_not_included": true
+  },
+  {
+    "failure": "APC trace reproduction",
+    "recorded_state": {
+      "bugcheck": [
+        1,
+        2175055892,
+        0,
+        65520,
+        0
+      ],
+      "ram_sha256": "bb156db8e16d5d5fea66e9987f6b2c962fb2e287866859c940feec8ba33c3e5b"
+    },
+    "private_capture_not_included": true
+  }
+]

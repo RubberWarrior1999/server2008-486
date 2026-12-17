@@ -1,0 +1,232 @@
+{
+  "utc": "2026-12-01T12:02:39.320400+00:00",
+  "status": "pass",
+  "candidate_sha256": "523da26ae349970256b2e677987b854777486ba01af24503d26678be9e1a0359",
+  "cases": 32,
+  "rows": [
+    {
+      "function": "KeEnterCriticalRegion",
+      "base": "0x8185e000",
+      "initial_counter": 0,
+      "initial_flags": "0x202",
+      "native_behavior_identical": true
+    },
+    {
+      "function": "KeEnterCriticalRegion",
+      "base": "0x8185e000",
+      "initial_counter": 0,
+      "initial_flags": "0x247",
+      "native_behavior_identical": true
+    },
+    {
+      "function": "KeEnterCriticalRegion",
+      "base": "0x8185e000",
+      "initial_counter": -1,
+      "initial_flags": "0x202",
+      "native_behavior_identical": true
+    },
+    {
+      "function": "KeEnterCriticalRegion",
+      "base": "0x8185e000",
+      "initial_counter": -1,
+      "initial_flags": "0x247",
+      "native_behavior_identical": true
+    },
+    {
+      "function": "KeEnterCriticalRegion",
+      "base": "0x8185e000",
+      "initial_counter": -2,
+      "initial_flags": "0x202",
+      "native_behavior_identical": true
+    },
+    {
+      "function": "KeEnterCriticalRegion",
+      "base": "0x8185e000",
+      "initial_counter": -2,
+      "initial_flags": "0x247",
+      "native_behavior_identical": true
+    },
+    {
+      "function": "KeEnterCriticalRegion",
+      "base": "0x8185e000",
+      "initial_counter": -16,
+      "initial_flags": "0x202",
+      "native_behavior_identical": true
+    },
+    {
+      "function": "KeEnterCriticalRegion",
+      "base": "0x8185e000",
+      "initial_counter": -16,
+      "initial_flags": "0x247",
+      "native_behavior_identical": true
+    },
+    {
+      "function": "KeEnterCriticalRegion",
+      "base": "0x92000000",
+      "initial_counter": 0,
+      "initial_flags": "0x202",
+      "native_behavior_identical": true
+    },
+    {
+      "function": "KeEnterCriticalRegion",
+      "base": "0x92000000",
+      "initial_counter": 0,
+      "initial_flags": "0x247",
+      "native_behavior_identical": true
+    },
+    {
+      "function": "KeEnterCriticalRegion",
+      "base": "0x92000000",
+      "initial_counter": -1,
+      "initial_flags": "0x202",
+      "native_behavior_identical": true
+    },
+    {
+      "function": "KeEnterCriticalRegion",
+      "base": "0x92000000",
+      "initial_counter": -1,
+      "initial_flags": "0x247",
+      "native_behavior_identical": true
+    },
+    {
+      "function": "KeEnterCriticalRegion",
+      "base": "0x92000000",
+      "initial_counter": -2,
+      "initial_flags": "0x202",
+      "native_behavior_identical": true
+    },
+    {
+      "function": "KeEnterCriticalRegion",
+      "base": "0x92000000",
+      "initial_counter": -2,
+      "initial_flags": "0x247",
+      "native_behavior_identical": true
+    },
+    {
+      "function": "KeEnterCriticalRegion",
+      "base": "0x92000000",
+      "initial_counter": -16,
+      "initial_flags": "0x202",
+      "native_behavior_identical": true
+    },
+    {
+      "function": "KeEnterCriticalRegion",
+      "base": "0x92000000",
+      "initial_counter": -16,
+      "initial_flags": "0x247",
+      "native_behavior_identical": true
+    },
+    {
+      "function": "KeLeaveCriticalRegion",
+      "base": "0x8185e000",
+      "initial_counter": 0,
+      "initial_flags": "0x202",
+      "native_behavior_identical": true
+    },
+    {
+      "function": "KeLeaveCriticalRegion",
+      "base": "0x8185e000",
+      "initial_counter": 0,
+      "initial_flags": "0x247",
+      "native_behavior_identical": true
+    },
+    {
+      "function": "KeLeaveCriticalRegion",
+      "base": "0x8185e000",
+      "initial_counter": -1,
+      "initial_flags": "0x202",
+      "native_behavior_identical": true
+    },
+    {
+      "function": "KeLeaveCriticalRegion",
+      "base": "0x8185e000",
+      "initial_counter": -1,
+      "initial_flags": "0x247",
+      "native_behavior_identical": true
+    },
+    {
+      "function": "KeLeaveCriticalRegion",
+      "base": "0x8185e000",
+      "initial_counter": -2,
+      "initial_flags": "0x202",
+      "native_behavior_identical": true
+    },
+    {
+      "function": "KeLeaveCriticalRegion",
+      "base": "0x8185e000",
+      "initial_counter": -2,
+      "initial_flags": "0x247",
+      "native_behavior_identical": true
+    },
+    {
+      "function": "KeLeaveCriticalRegion",
+      "base": "0x8185e000",
+      "initial_counter": -16,
+      "initial_flags": "0x202",
+      "native_behavior_identical": true
+    },
+    {
+      "function": "KeLeaveCriticalRegion",
+      "base": "0x8185e000",
+      "initial_counter": -16,
+      "initial_flags": "0x247",
+      "native_behavior_identical": true
+    },
+    {
+      "function": "KeLeaveCriticalRegion",
+      "base": "0x92000000",
+      "initial_counter": 0,
+      "initial_flags": "0x202",
+      "native_behavior_identical": true
+    },
+    {
+      "function": "KeLeaveCriticalRegion",
+      "base": "0x92000000",
+      "initial_counter": 0,
+      "initial_flags": "0x247",
+      "native_behavior_identical": true
+    },
+    {
+      "function": "KeLeaveCriticalRegion",
+      "base": "0x92000000",
+      "initial_counter": -1,
+      "initial_flags": "0x202",
+      "native_behavior_identical": true
+    },
+    {
+      "function": "KeLeaveCriticalRegion",
+      "base": "0x92000000",
+      "initial_counter": -1,
+      "initial_flags": "0x247",
+      "native_behavior_identical": true
+    },
+    {
+      "function": "KeLeaveCriticalRegion",
+      "base": "0x92000000",
+      "initial_counter": -2,
+      "initial_flags": "0x202",
+      "native_behavior_identical": true
+    },
+    {
+      "function": "KeLeaveCriticalRegion",
+      "base": "0x92000000",
+      "initial_counter": -2,
+      "initial_flags": "0x247",
+      "native_behavior_identical": true
+    },
+    {
+      "function": "KeLeaveCriticalRegion",
+      "base": "0x92000000",
+      "initial_counter": -16,
+      "initial_flags": "0x202",
+      "native_behavior_identical": true
+    },
+    {
+      "function": "KeLeaveCriticalRegion",
+      "base": "0x92000000",
+      "initial_counter": -16,
+      "initial_flags": "0x247",
+      "native_behavior_identical": true
+    }
+  ]
+}

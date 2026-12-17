@@ -1,0 +1,422 @@
+{
+  "status": "inspected",
+  "capture_sha256": "a8ee4bdf5bc6a507c9f7b9ec204dab83477f90edb159958ff4740d3542e08902",
+  "process": "lsass.exe",
+  "termination_status": "0xc0000005",
+  "trap_location": {
+    "address": "0x77de5e86",
+    "module": "X:\\windows\\system32\\ntdll.dll",
+    "rva": "0x65e86",
+    "nearest_symbol": "KiIntSystemCall",
+    "displacement": "0x6"
+  },
+  "frame_pointer_walk": [
+    {
+      "frame": "0x13bfd00",
+      "return": "0x77df7fdf",
+      "location": {
+        "address": "0x77df7fdf",
+        "module": "X:\\windows\\system32\\ntdll.dll",
+        "rva": "0x77fdf",
+        "nearest_symbol": "SQM_ADD_STREAMROW",
+        "displacement": "0x2c27"
+      }
+    },
+    {
+      "frame": "0x13bfd40",
+      "return": "0x77dc198e",
+      "location": {
+        "address": "0x77dc198e",
+        "module": "X:\\windows\\system32\\ntdll.dll",
+        "rva": "0x4198e",
+        "nearest_symbol": "_RtlUserThreadStart",
+        "displacement": "0x1b"
+      }
+    },
+    {
+      "frame": "0x13bfd58",
+      "return": "0x0",
+      "location": null
+    }
+  ],
+  "plausible_exception_records_not_proven_active": [
+    {
+      "physical_offset": "0xb4e2258",
+      "code": "0xc0000005",
+      "flags": "0x0",
+      "address": {
+        "address": "0x77bf3f55",
+        "module": "X:\\windows\\system32\\RPCRT4.dll",
+        "rva": "0x13f55",
+        "nearest_symbol": "ContextCollection::Find",
+        "displacement": "0x2c"
+      },
+      "parameter_count": 2,
+      "parameters": [
+        "0x0",
+        "0xd1d1022a"
+      ],
+      "proven_active_exception": false,
+      "instruction_bytes": "f3a60f857902000085d20f857b020000837d08190f8f9f45ffff5f5e5b5dc2080090909090908bff558bec83ec188b45",
+      "instructions": [
+        {
+          "address": "0x77bf3f55",
+          "asm": "repe cmpsb byte ptr [esi], byte ptr es:[edi]"
+        },
+        {
+          "address": "0x77bf3f57",
+          "asm": "jne 0x77bf41d6"
+        },
+        {
+          "address": "0x77bf3f5d",
+          "asm": "test edx, edx"
+        },
+        {
+          "address": "0x77bf3f5f",
+          "asm": "jne 0x77bf41e0"
+        },
+        {
+          "address": "0x77bf3f65",
+          "asm": "cmp dword ptr [ebp + 8], 0x19"
+        },
+        {
+          "address": "0x77bf3f69",
+          "asm": "jg 0x77be850e"
+        },
+        {
+          "address": "0x77bf3f6f",
+          "asm": "pop edi"
+        },
+        {
+          "address": "0x77bf3f70",
+          "asm": "pop esi"
+        },
+        {
+          "address": "0x77bf3f71",
+          "asm": "pop ebx"
+        },
+        {
+          "address": "0x77bf3f72",
+          "asm": "pop ebp"
+        },
+        {
+          "address": "0x77bf3f73",
+          "asm": "ret 8"
+        },
+        {
+          "address": "0x77bf3f76",
+          "asm": "nop "
+        },
+        {
+          "address": "0x77bf3f77",
+          "asm": "nop "
+        },
+        {
+          "address": "0x77bf3f78",
+          "asm": "nop "
+        },
+        {
+          "address": "0x77bf3f79",
+          "asm": "nop "
+        },
+        {
+          "address": "0x77bf3f7a",
+          "asm": "nop "
+        },
+        {
+          "address": "0x77bf3f7b",
+          "asm": "mov edi, edi"
+        },
+        {
+          "address": "0x77bf3f7d",
+          "asm": "push ebp"
+        },
+        {
+          "address": "0x77bf3f7e",
+          "asm": "mov ebp, esp"
+        },
+        {
+          "address": "0x77bf3f80",
+          "asm": "sub esp, 0x18"
+        }
+      ]
+    }
+  ],
+  "matching_x86_context_candidates": [
+    {
+      "physical_offset": "0xb4e2274",
+      "registers": {
+        "ContextFlags": "0x1001f",
+        "SegGs": "0x0",
+        "SegFs": "0x3b",
+        "SegEs": "0x23",
+        "SegDs": "0x23",
+        "Edi": "0x390280",
+        "Esi": "0xd1d1022a",
+        "Ebx": "0x39c4e0",
+        "Edx": "0x0",
+        "Ecx": "0x14",
+        "Eax": "0xd1d10202",
+        "Ebp": "0x13bf54c",
+        "Eip": "0x77bf3f55",
+        "SegCs": "0x1b",
+        "EFlags": "0x246",
+        "Esp": "0x13bf540",
+        "SegSs": "0x23"
+      },
+      "location": {
+        "address": "0x77bf3f55",
+        "module": "X:\\windows\\system32\\RPCRT4.dll",
+        "rva": "0x13f55",
+        "nearest_symbol": "ContextCollection::Find",
+        "displacement": "0x2c"
+      },
+      "proven_active_context": false,
+      "Eax_read_error": "PDE absent",
+      "Ebx_memory_64": "e0b41c00010000001100140001000000010100000000001000100000000000006718ba10000000801100730061005300650074007500700044006f006d006100",
+      "Esi_read_error": "PDE absent",
+      "Edi_memory_64": "000000009d1ec3da3d666d4682569928750e8f730c003600007e90760000000000000000000000000090000080023900c425370048253700c825370060253700",
+      "Esp_memory_64": "e8c43900e0c439000000000068f53b01b240bf7701000000800239006529c27785023900d0e03500fcf53b01b13cbf778002390024f63b0110f63b0124f63b01",
+      "Ebp_memory_64": "68f53b01b240bf7701000000800239006529c27785023900d0e03500fcf53b01b13cbf778002390024f63b0110f63b0124f63b0100000000acf63b0170436da6",
+      "frame_pointer_walk": [
+        {
+          "frame": "0x13bf54c",
+          "return": "0x77bf40b2",
+          "location": {
+            "address": "0x77bf40b2",
+            "module": "X:\\windows\\system32\\RPCRT4.dll",
+            "rva": "0x140b2",
+            "nearest_symbol": "FindAndAddRefContextHandle",
+            "displacement": "0x20"
+          }
+        },
+        {
+          "frame": "0x13bf568",
+          "return": "0x77bf3cb1",
+          "location": {
+            "address": "0x77bf3cb1",
+            "module": "X:\\windows\\system32\\RPCRT4.dll",
+            "rva": "0x13cb1",
+            "nearest_symbol": "NDRSContextUnmarshall2",
+            "displacement": "0x75"
+          }
+        },
+        {
+          "frame": "0x13bf5fc",
+          "return": "0x77bf4078",
+          "location": {
+            "address": "0x77bf4078",
+            "module": "X:\\windows\\system32\\RPCRT4.dll",
+            "rva": "0x14078",
+            "nearest_symbol": "NdrServerContextNewUnmarshall",
+            "displacement": "0xfd"
+          }
+        },
+        {
+          "frame": "0x13bf63c",
+          "return": "0x77c229a4",
+          "location": {
+            "address": "0x77c229a4",
+            "module": "X:\\windows\\system32\\RPCRT4.dll",
+            "rva": "0x429a4",
+            "nearest_symbol": "NdrUnmarshallHandle",
+            "displacement": "0x2b"
+          }
+        },
+        {
+          "frame": "0x13bf654",
+          "return": "0x77c25b61",
+          "location": {
+            "address": "0x77c25b61",
+            "module": "X:\\windows\\system32\\RPCRT4.dll",
+            "rva": "0x45b61",
+            "nearest_symbol": "NdrpServerUnMarshal",
+            "displacement": "0xf7"
+          }
+        },
+        {
+          "frame": "0x13bf68c",
+          "return": "0x77c92146",
+          "location": {
+            "address": "0x77c92146",
+            "module": "X:\\windows\\system32\\RPCRT4.dll",
+            "rva": "0xb2146",
+            "nearest_symbol": "NdrStubCall2",
+            "displacement": "0x1ce"
+          }
+        },
+        {
+          "frame": "0x13bfaac",
+          "return": "0x77c8edab",
+          "location": {
+            "address": "0x77c8edab",
+            "module": "X:\\windows\\system32\\RPCRT4.dll",
+            "rva": "0xaedab",
+            "nearest_symbol": "NdrServerCall2",
+            "displacement": "0x1e"
+          }
+        },
+        {
+          "frame": "0x13bfac8",
+          "return": "0x77c256eb",
+          "location": {
+            "address": "0x77c256eb",
+            "module": "X:\\windows\\system32\\RPCRT4.dll",
+            "rva": "0x456eb",
+            "nearest_symbol": "DispatchToStubInCNoAvrf",
+            "displacement": "0x41"
+          }
+        },
+        {
+          "frame": "0x13bfb04",
+          "return": "0x77c25599",
+          "location": {
+            "address": "0x77c25599",
+            "module": "X:\\windows\\system32\\RPCRT4.dll",
+            "rva": "0x45599",
+            "nearest_symbol": "RPC_INTERFACE::DispatchToStubWorker",
+            "displacement": "0xcf"
+          }
+        },
+        {
+          "frame": "0x13bfb78",
+          "return": "0x77bf037d",
+          "location": {
+            "address": "0x77bf037d",
+            "module": "X:\\windows\\system32\\RPCRT4.dll",
+            "rva": "0x1037d",
+            "nearest_symbol": "OSF_SCALL::DispatchHelper",
+            "displacement": "0x103"
+          }
+        },
+        {
+          "frame": "0x13bfbb0",
+          "return": "0x77bf00ea",
+          "location": {
+            "address": "0x77bf00ea",
+            "module": "X:\\windows\\system32\\RPCRT4.dll",
+            "rva": "0x100ea",
+            "nearest_symbol": "OSF_SCALL::ProcessReceivedPDU",
+            "displacement": "0x135"
+          }
+        },
+        {
+          "frame": "0x13bfbd8",
+          "return": "0x77bf32b5",
+          "location": {
+            "address": "0x77bf32b5",
+            "module": "X:\\windows\\system32\\RPCRT4.dll",
+            "rva": "0x132b5",
+            "nearest_symbol": "OSF_SCONNECTION::ProcessReceiveComplete",
+            "displacement": "0x2fc"
+          }
+        },
+        {
+          "frame": "0x13bfc34",
+          "return": "0x77bf2fb0",
+          "location": {
+            "address": "0x77bf2fb0",
+            "module": "X:\\windows\\system32\\RPCRT4.dll",
+            "rva": "0x12fb0",
+            "nearest_symbol": "ProcessConnectionServerReceivedEvent",
+            "displacement": "0x1f"
+          }
+        },
+        {
+          "frame": "0x13bfc4c",
+          "return": "0x77c30573",
+          "location": {
+            "address": "0x77c30573",
+            "module": "X:\\windows\\system32\\RPCRT4.dll",
+            "rva": "0x50573",
+            "nearest_symbol": "LOADABLE_TRANSPORT::ProcessIOEvents",
+            "displacement": "0x145"
+          }
+        },
+        {
+          "frame": "0x13bfcbc",
+          "return": "0x77e44460",
+          "location": {
+            "address": "0x77e44460",
+            "module": "X:\\windows\\system32\\ntdll.dll",
+            "rva": "0xc4460",
+            "nearest_symbol": "FastPebLock",
+            "displacement": "0x0"
+          }
+        }
+      ]
+    }
+  ],
+  "globals": [
+    {
+      "name": "RtlpHeapFailureInfo",
+      "address": "0x77e4c040",
+      "dwords": [
+        "0x1",
+        "0xb8",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x4c8bc0aa",
+        "0x4c022957",
+        "0x2232827a",
+        "0x2f1e7626",
+        "0x7f8bdafb",
+        "0x5c37d02a",
+        "0xab48f72",
+        "0x2f0c4ffa",
+        "0x290e1954",
+        "0x6b635f23",
+        "0x5d3885c0",
+        "0x74b49ff8",
+        "0x5155fa54",
+        "0x6214ad3f",
+        "0x111e9c29",
+        "0x242a3a09",
+        "0x75932ae1",
+        "0x40ac432e"
+      ]
+    }
+  ]
+}

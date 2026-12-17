@@ -1,0 +1,57 @@
+{
+  "source_sha256": "84ea2181d16c1d971d7c719603bab2f003ad611305ba9029eddd6bbd1aea275d",
+  "sha256": "936aecd6a79621a65f59d520d0be4b3326e9f111e86de9f51956963adf3b8f37",
+  "bytes": 132608,
+  "labels": {
+    "pm_read": 163840,
+    "mark_native": 163955,
+    "native_port": 163962,
+    "overdrive": 163973,
+    "poll": 164028,
+    "elapsed": 164068,
+    "ready": 164131,
+    "invalid": 164163,
+    "factor": 164168
+  },
+  "changes": [
+    {
+      "rva": "0xabba",
+      "before": "e8ad6c0000",
+      "after": "e841d40100"
+    },
+    {
+      "rva": "0xac65",
+      "before": "e8026c0000",
+      "after": "e896d30100"
+    },
+    {
+      "rva": "0xac80",
+      "before": "e8e76b0000",
+      "after": "e87bd30100"
+    },
+    {
+      "rva": "0xaddb",
+      "before": "e88c6a0000",
+      "after": "e820d20100"
+    },
+    {
+      "rva": "0xbe24",
+      "before": "e8435a0000",
+      "after": "e8d7c10100"
+    }
+  ],
+  "native_cpu_instructions_preserved": true,
+  "stale_certificate_gaps_removed": [
+    {
+      "offset": 132096,
+      "bytes": 8704,
+      "sha256": "a60fcc3cba0bed178742d69154a2d5fdcdddf8c51c93e85d48112a8c43db5425"
+    }
+  ],
+  "fixed_83MHz_multiplier_removed": true,
+  "calibration_max_polls": 1000000,
+  "adapter_only_for": "GenuineIntel family5/model3, every stepping; other CPUs delegate to original READ_PORT_ULONG",
+  "hal_paired_pit_backend_installed": false,
+  "synthetic_100MHz_scale_installed": false,
+  "runtime_boot_validated": false
+}

@@ -1,0 +1,10 @@
+{
+  "status": "built_not_runtime_validated",
+  "image": "C:\\Users\\user\\Downloads\\server2008-486\\dynarec-investigation\\atomic-regression\\cmpxchg8b-pagefault.img",
+  "sha256": "e9db4a98b438044264660c74193573f1a512abc7978cad5219f1b6a46e4467ba",
+  "source_sha256": "a136473d3dd78d9cf01578795a62e3dddfe9df44ee29dbc8e9e163d6f626267f",
+  "boot_sector_bytes": 512,
+  "hard_disks_required": false,
+  "record_physical": "0x500",
+  "record_magic": "S08CX8PF"
+}
