@@ -3,7 +3,7 @@ Requires 64-bit Python 3.11+ on Windows; bundled pycdlib and wimlib are used.
 No mounting, administrative deployment, compiler, or old workspaces required.
 """
 from recovery_common import *
-import argparse, io, shutil, struct, subprocess, sys, time
+import argparse, io, os, shutil, struct, subprocess, sys, time
 sys.path.insert(0,str(ROOT/'vendor'))
 import pycdlib
 from pycdlib import utils
@@ -24,7 +24,7 @@ def target_path(parent, relative):
     return target
 
 def wim_command(args,work,label,commands=None):
-    exe=ROOT/'tools/wimlib/wimlib-imagex.exe'
+    exe=Path(os.environ.get('S08_WIMLIB',str(ROOT/'tools/wimlib/wimlib-imagex.exe')))
     with (work/(label+'.log')).open('w',encoding='utf-8') as log:
         completed=subprocess.run([str(exe),*map(str,args)],input=commands,
             encoding='utf-8',stdout=log,stderr=subprocess.STDOUT)
@@ -154,7 +154,7 @@ def main():
             with Wim(target) as wim:
                 for image in images:
                     h=wim.image(image['output_index'])
-                    actual={r['path'].replace('\\','/').casefold():r['sha1'] for r in wim.walk(h) if not r['attrs']&16}
+                    actual={resource_key(r['path'],manifest.get('resource_path_masks',[])):r['sha1'] for r in wim.walk(h) if not r['attrs']&16}
                     expected=expected_tree(image,args.revision)
                     if actual!=expected:
                         differences=[p for p in sorted(set(actual)|set(expected)) if actual.get(p)!=expected.get(p)]

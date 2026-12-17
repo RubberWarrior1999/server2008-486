@@ -34,7 +34,7 @@ class Wim:
             fn=getattr(self.api,name);fn.argtypes=args;fn.restype=result
         self.h=self.api.WIMCreateFile(self.path,0x80000000,3,0,0,None)
         if not self.h:raise C.WinError(C.get_last_error())
-        scratch=ROOT/'scratch';scratch.mkdir(parents=True,exist_ok=True)
+        scratch=Path(os.environ.get('S08_WIM_SCRATCH',str(ROOT/'scratch')));scratch.mkdir(parents=True,exist_ok=True)
         if not self.api.WIMSetTemporaryPath(self.h,str(scratch)):self.close();raise C.WinError(C.get_last_error())
     def image(self,index):
         h=self.api.WIMLoadImage(self.h,index)

@@ -1,0 +1,22 @@
+{
+  "files": [
+    {
+      "archive": "grub2_2.14.orig.tar.xz",
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/g/grub2/grub2_2.14.orig.tar.xz",
+      "bytes": 7725668,
+      "sha256": "bc8d3c73535b8838d8c8e2654d73edc4e6ae8c8acdb45d5df5dc9a1547446d43"
+    },
+    {
+      "archive": "grub2_2.14-2ubuntu2.debian.tar.xz",
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/g/grub2/grub2_2.14-2ubuntu2.debian.tar.xz",
+      "bytes": 1140252,
+      "sha256": "7a867919f47fdc763d07a3c32d372a081b09f5034c6264a2e8e0a6ad07574519"
+    },
+    {
+      "url": "https://downloads.sourceforge.net/project/grub4dos/GRUB4DOS/grub4dos%200.4.4/grub4dos-0.4.4-src.zip",
+      "archive": "grub4dos-0.4.4-src.zip",
+      "sha256": "b569719d69f7e66d4ddc333954b181e9c22e9433cd5b9fb6e2fb7f351c2ccd72",
+      "bytes": 1468923
+    }
+  ]
+}

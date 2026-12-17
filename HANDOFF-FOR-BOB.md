@@ -73,7 +73,7 @@ Long product-validation waits occurred with both engines. Server and Vista used 
 
 ## What would help next
 
-1. Review the public source and [reproduction limits](REPRODUCING.md). Resolve the missing clean-checkout build assets/dependencies explicitly before calling a build reproducible.
+1. Follow [REPRODUCING.md](REPRODUCING.md): the public root `build_iso.py` now includes all frozen assets and prepares pinned dependencies from an exact original ISO. No author's project folders are required. Record the mandatory build verification output; a new full Server-original build was not rerun for this packaging update because the original was unavailable.
 2. Use a **new 20 GiB target HDD**, plus the optional separate 256 MiB marked swap helper. Keep the helper out of the Windows target role. Keep optical ACPI boot across Setup restarts.
 3. Establish the P24T interpreter control first, then the corrected dynarec. Record stage-two restarts, exact failure status/parameters and relevant Setup logs. Retain failed cases, rather than changing several components at once.
 4. Complete OOBE under Server's native account/password rules, enter the desktop and reboot. Test roles separately after this baseline.

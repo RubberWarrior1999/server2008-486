@@ -27,6 +27,7 @@ def files():
     return sorted(p for p in ROOT.rglob('*') if p.is_file()
                   and '.git' not in p.relative_to(ROOT).parts
                   and '__pycache__' not in p.relative_to(ROOT).parts
+                  and '.cache' not in p.relative_to(ROOT).parts
                   and p != MANIFEST)
 
 
@@ -35,7 +36,7 @@ def main():
     if sys.argv[1:] == ['--write-manifest']:
         MANIFEST.write_text(json.dumps({
             'format': 1,
-            'scope': 'Public text snapshot; excludes this inventory and .git',
+            'scope': 'Public sources and hash-pinned recovery assets; excludes this inventory, .git and .cache',
             'files': [{'path': p.relative_to(ROOT).as_posix(),
                        'bytes': p.stat().st_size, 'sha256': digest(p)} for p in paths]
         }, indent=2) + '\n', encoding='utf-8')
@@ -47,7 +48,9 @@ def main():
     if expected != actual or len(expected) != len(rows):
         raise ValueError('Inventory membership differs')
     forbidden = {'.iso', '.wim', '.img', '.vhd', '.vhdx', '.qcow2', '.dmp',
-                 '.raw', '.rom', '.exe', '.dll', '.sys', '.zlib', '.zip', '.gz', '.png'}
+                 '.raw', '.rom', '.exe', '.dll', '.sys', '.zip', '.gz', '.png'}
+    assets = json.loads((ROOT / 'recovery/ASSETS.json').read_text(encoding='utf-8'))
+    asset_by_path = {row['file']: row for row in assets['files']}
     python_count = json_count = 0
     for row in rows:
         p = inside(row['path'])
@@ -55,6 +58,11 @@ def main():
             raise ValueError('Unexpected binary or link: ' + row['path'])
         if p.stat().st_size != row['bytes'] or digest(p) != row['sha256']:
             raise ValueError('File changed: ' + row['path'])
+        if p.suffix == '.zlib':
+            asset = asset_by_path.get(row['path'])
+            if asset is None or digest(p) != asset['compressed_sha256']:
+                raise ValueError('Unexpected/corrupt compressed recovery asset')
+            continue
         text = p.read_text(encoding='utf-8-sig')
         if '\0' in text:
             raise ValueError('Unexpected NUL in text: ' + row['path'])
@@ -66,6 +74,11 @@ def main():
     for row in provenance['entries']:
         if digest(inside(row['path'])) != row.get('published_sha256', row['sha256']):
             raise ValueError('Archived source differs: ' + row['path'])
+    sys.path.insert(0, str(ROOT / 'recovery/scripts'))
+    from recovery_common import verify_assets
+    asset_summary = verify_assets()
+    if asset_summary['assets'] != len(asset_by_path):
+        raise ValueError('Asset inventory membership differs')
     source = json.loads((ROOT / 'emulator/source-manifest.json').read_text(encoding='utf-8'))
     deltas = json.loads((ROOT / 'emulator/source-deltas.json').read_text(encoding='utf-8'))
     keyed = {r['path']: r for r in source['files']}
@@ -84,6 +97,7 @@ def main():
                       'archive_sources_exact': sum(not r.get('derivative') for r in provenance['entries']),
                       'archive_derivatives_verified': sum(bool(r.get('derivative')) for r in provenance['entries']),
                       'emulator_deltas_manifest_matched': len(deltas['files']),
+                      'recovery_assets_verified': asset_summary['assets'],
                       'guest_boot_tested_by_this_command': False}, indent=2))
 
 

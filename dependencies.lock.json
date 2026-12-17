@@ -1,0 +1,16 @@
+{
+  "wimlib": {
+    "version": "1.14.5",
+    "url": "https://wimlib.net/downloads/wimlib-1.14.5-windows-x86_64-bin.zip",
+    "sha256": "2f446d6fa3866582175f1a22a7be198eeee0aec7aba5b4e04ad25c99eae2d265",
+    "bytes": 778747,
+    "archive": "wimlib-1.14.5-windows-x86_64-bin.zip"
+  },
+  "pycdlib": {
+    "version": "1.22.0",
+    "url": "https://files.pythonhosted.org/packages/7c/64/5a5912a3f3ba47dba3eb7f707e51f91926b26be4bde25fe2da483f3c4a9b/pycdlib-1.22.0-py3-none-any.whl",
+    "sha256": "bfa0b3631345a14b2741fe088398b6b8dc2838442ea607fd07d027dcc67b9e94",
+    "bytes": 238118,
+    "archive": "pycdlib-1.22.0-py3-none-any.whl"
+  }
+}

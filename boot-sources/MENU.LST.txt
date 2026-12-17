@@ -1,0 +1,23 @@
+timeout 5
+default 0
+title Automatic start or install - Server 2008 CPU profile
+errorcheck off
+find --ignore-floppies --ignore-cd --set-root /BOOTMGR && chainloader /BOOTMGR && boot
+errorcheck on
+cdrom --init
+map --hook
+root (cd0)
+checkrange 2:6 checktype && chainloader /BOOTNAT && boot
+checkrange 1 checktype && chainloader /BOOTMGR && boot
+
+title Install Windows Server 2008 Enterprise - automatic CPU profile
+cdrom --init
+map --hook
+root (cd0)
+checkrange 2:6 checktype && chainloader /BOOTNAT && boot
+checkrange 1 checktype && chainloader /BOOTMGR && boot
+
+title Start an installed Windows only
+find --ignore-floppies --ignore-cd --set-root /BOOTMGR
+chainloader /BOOTMGR
+boot

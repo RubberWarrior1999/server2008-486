@@ -1,0 +1,469 @@
+{
+  "format": 1,
+  "files": [
+    {
+      "file": "recovery/patches/0f6c82603b20fd118dc70040809294e6695df9a16bfe5016de2cff9f07d7c215-19b1d516f206c2322bd4dea41c28cae6f73960efd295ec2f14d4a076e789600d.zlib",
+      "kind": "xor",
+      "compressed_bytes": 5634,
+      "expanded_bytes": 610304,
+      "compressed_sha256": "eaf285e8bfc4ed0144adbc179d01a9d05fded9256b6fe190c9a43ab30184f280",
+      "output_sha256": "19b1d516f206c2322bd4dea41c28cae6f73960efd295ec2f14d4a076e789600d"
+    },
+    {
+      "file": "recovery/patches/14943818c4426d5708fae85181db4b4d4c8cb235e52f9bef9ab5e7d38aadb944-df01db6f2e960c866e5d744582e961fc9829147b4ad8f0d22234f9ed766582d9.zlib",
+      "kind": "xor",
+      "compressed_bytes": 1262,
+      "expanded_bytes": 402944,
+      "compressed_sha256": "d08a3b3a801b0f8f6769bee0f961c68050ac0652f9bf64eee3d139f0ed7b4a7e",
+      "output_sha256": "df01db6f2e960c866e5d744582e961fc9829147b4ad8f0d22234f9ed766582d9"
+    },
+    {
+      "file": "recovery/patches/18c3d8c0f12761d3b7fc43d9413cf4c4cebf8ca9bec521381f40d241b35ea779-d8babf037ef1e7dc5adaed9d4dba3b811d88569fd03adc6a59f5d113a089ed17.zlib",
+      "kind": "xor",
+      "compressed_bytes": 3704,
+      "expanded_bytes": 1077248,
+      "compressed_sha256": "5d6a9677168f1e5b3b08fc67ba36ec53902a15aa76d7cb9be810b25995608835",
+      "output_sha256": "d8babf037ef1e7dc5adaed9d4dba3b811d88569fd03adc6a59f5d113a089ed17"
+    },
+    {
+      "file": "recovery/patches/2ade4419f61ebcfe6e5ebc74516fab76ffdeed1419d36f9c0744414aa32bf412-563cfca7e57f58b1390546f5858972a695fa3f2e7202519eb456427d3035cbad.zlib",
+      "kind": "xor",
+      "compressed_bytes": 264870,
+      "expanded_bytes": 325927,
+      "compressed_sha256": "f1b7a9a25d0e0a300e392f9de2f847cd706d6e20c1568dd271be712f595c4bf1",
+      "output_sha256": "563cfca7e57f58b1390546f5858972a695fa3f2e7202519eb456427d3035cbad"
+    },
+    {
+      "file": "recovery/patches/2ade4419f61ebcfe6e5ebc74516fab76ffdeed1419d36f9c0744414aa32bf412-807a90a8a7550bec842b0a696ada4cefaca244335f412603d2fd38d6b1494065.zlib",
+      "kind": "xor",
+      "compressed_bytes": 294857,
+      "expanded_bytes": 328075,
+      "compressed_sha256": "c88091a1c37b80f8a15a76f4edcd5a386a2111204e4c5fbc90c79e84e55a3d19",
+      "output_sha256": "807a90a8a7550bec842b0a696ada4cefaca244335f412603d2fd38d6b1494065"
+    },
+    {
+      "file": "recovery/patches/2ade4419f61ebcfe6e5ebc74516fab76ffdeed1419d36f9c0744414aa32bf412-ac191622a5e07a1b740ed7b7ec45d721af0d5c1384d0014e320b71c31dd4333a.zlib",
+      "kind": "xor",
+      "compressed_bytes": 290955,
+      "expanded_bytes": 325921,
+      "compressed_sha256": "3c4882618a152aefdde9bf70b7575e4d722867b93c2edcb28846343248ae44be",
+      "output_sha256": "ac191622a5e07a1b740ed7b7ec45d721af0d5c1384d0014e320b71c31dd4333a"
+    },
+    {
+      "file": "recovery/patches/350addcefaa33e301027cfea8dde703f6fbd6e53624598cb2e7b671b9e48f7cc-e1d52c8ef63a0219934174fc56ce836405816143fa5b33de1ef42dfbfc471e84.zlib",
+      "kind": "xor",
+      "compressed_bytes": 794,
+      "expanded_bytes": 64000,
+      "compressed_sha256": "4c8a0aef6fb9d2c40704a8eabf35dc5849e7d77a7024f34a02ace105432b6c40",
+      "output_sha256": "e1d52c8ef63a0219934174fc56ce836405816143fa5b33de1ef42dfbfc471e84"
+    },
+    {
+      "file": "recovery/patches/36211bdb05d787231c47a9bb823055ede7fa34450389c790fdecbf89d1acaa9d-bc553a0ace2e434f312afd1813d3bf356b3ff3543c6534f0d1c904782e12c9e0.zlib",
+      "kind": "xor",
+      "compressed_bytes": 2122,
+      "expanded_bytes": 1470464,
+      "compressed_sha256": "b1d13c467f1cc825726b65513609b7464c1afb68786a1d135cf48087203609ad",
+      "output_sha256": "bc553a0ace2e434f312afd1813d3bf356b3ff3543c6534f0d1c904782e12c9e0"
+    },
+    {
+      "file": "recovery/patches/4349cf595116cf9ab6a0f9d9b45f31d398d0eb3c1590111078af3d68b57ccd97-9dc470388115bb8af7fd4bfed0f3d347a82b7f55f5a8fbcbb9dd9cc4b710c2ad.zlib",
+      "kind": "xor",
+      "compressed_bytes": 1939,
+      "expanded_bytes": 216064,
+      "compressed_sha256": "9353481afaf23c090a9545ce10818e6aaa50b7780168734c2c1b682a21c8d5e9",
+      "output_sha256": "9dc470388115bb8af7fd4bfed0f3d347a82b7f55f5a8fbcbb9dd9cc4b710c2ad"
+    },
+    {
+      "file": "recovery/patches/45c9cb0604b9da7ba15e8824ff4b446064ab40ffa8412679a49ec16eaf36f7fc-40293e8a65f414a42ae3c38d72ceac1e02aea7c8db28fe2eddb7b29fe8458f45.zlib",
+      "kind": "xor",
+      "compressed_bytes": 3076889,
+      "expanded_bytes": 3649024,
+      "compressed_sha256": "754b6788ca760876ed64c6896f5f7f0957dfc61a2e74ee4701e7cbde7d700053",
+      "output_sha256": "40293e8a65f414a42ae3c38d72ceac1e02aea7c8db28fe2eddb7b29fe8458f45"
+    },
+    {
+      "file": "recovery/patches/4ac91d4633328da0da24c5c944f74132a9d882e013917c49e197b64a3a4bdee3-31d569084d6f56d4fb66d7f44381f861577024846f28c1829a9f73cbf70fb95b.zlib",
+      "kind": "xor",
+      "compressed_bytes": 999,
+      "expanded_bytes": 977920,
+      "compressed_sha256": "4445c7f5f6b49c6ed293a3a18524a8f237467535a719c7b5e4120c5ad4c0dccb",
+      "output_sha256": "31d569084d6f56d4fb66d7f44381f861577024846f28c1829a9f73cbf70fb95b"
+    },
+    {
+      "file": "recovery/patches/4ac91d4633328da0da24c5c944f74132a9d882e013917c49e197b64a3a4bdee3-6389221ab9640f4891e9289d29cdd6aff9f0920af536b7dcda4c2e7917ed1248.zlib",
+      "kind": "xor",
+      "compressed_bytes": 948198,
+      "expanded_bytes": 1044480,
+      "compressed_sha256": "ee57c63635e9297b218b5eaf0c79e9d1a369c7449ebd9e0a29bbdeb3c8a84427",
+      "output_sha256": "6389221ab9640f4891e9289d29cdd6aff9f0920af536b7dcda4c2e7917ed1248"
+    },
+    {
+      "file": "recovery/patches/4dde5ec0c721b22e1d7d55ed3514b60ea07435c232a3a931bb49c7f486b52c18-7cf4a3db4b862626b79f9b9ec8a75dba42513b1996cd6906da3cda5cb2446f25.zlib",
+      "kind": "xor",
+      "compressed_bytes": 3205,
+      "expanded_bytes": 76288,
+      "compressed_sha256": "1a14702bf84dba0598e1697805fcd8c5ff58138b8533de33d505f6b01a075ab1",
+      "output_sha256": "7cf4a3db4b862626b79f9b9ec8a75dba42513b1996cd6906da3cda5cb2446f25"
+    },
+    {
+      "file": "recovery/patches/511e00a3de01ed7ca7da2df94b22ab5e67722828c065e1f0ceaad277f1384052-5040671c117e11e60fd6b0fe2ac44fdeecaf08a1a74be02283464377a97ad44d.zlib",
+      "kind": "xor",
+      "compressed_bytes": 891,
+      "expanded_bytes": 64512,
+      "compressed_sha256": "4f33d5b957763fd8eb8b3e3a292d54d68864be26d0d08f403f669ff1c4e072f8",
+      "output_sha256": "5040671c117e11e60fd6b0fe2ac44fdeecaf08a1a74be02283464377a97ad44d"
+    },
+    {
+      "file": "recovery/patches/582c8264dba6a2324b2d47bbf726adae52a3a45ae0bb2371b72209bb52331f23-3582d41cbf971bdca70deed4ee00d8cfbcc56fa034bf6013560869d8cdfb62ee.zlib",
+      "kind": "xor",
+      "compressed_bytes": 904,
+      "expanded_bytes": 430592,
+      "compressed_sha256": "3d7ac37c457fcf02446b39ae160f93d92d502518b5476ec362efe9ffca6ef39e",
+      "output_sha256": "3582d41cbf971bdca70deed4ee00d8cfbcc56fa034bf6013560869d8cdfb62ee"
+    },
+    {
+      "file": "recovery/patches/582c8264dba6a2324b2d47bbf726adae52a3a45ae0bb2371b72209bb52331f23-99b79e47da70549696606247d6fd6b03e00ab550d36b6b48947c99eca75205cd.zlib",
+      "kind": "xor",
+      "compressed_bytes": 482,
+      "expanded_bytes": 438744,
+      "compressed_sha256": "b6b0713f76d5205ea6dee6fa2c6059b82924625aa10086b6cadbca011d1ab255",
+      "output_sha256": "99b79e47da70549696606247d6fd6b03e00ab550d36b6b48947c99eca75205cd"
+    },
+    {
+      "file": "recovery/patches/6d342574d12b6ada020a2d7b4f5a4d91d711ae52538b6b9c250dbb577dae578b-1ef13c8f46318174d5bec6394013cbcf6620449be6b2b617ac643fc66bb6f561.zlib",
+      "kind": "xor",
+      "compressed_bytes": 12155,
+      "expanded_bytes": 32768,
+      "compressed_sha256": "7c143fc7d4716138c288bbebc62ac46cac947ff664d70fc18b3cb67e4b1f7813",
+      "output_sha256": "1ef13c8f46318174d5bec6394013cbcf6620449be6b2b617ac643fc66bb6f561"
+    },
+    {
+      "file": "recovery/patches/6d342574d12b6ada020a2d7b4f5a4d91d711ae52538b6b9c250dbb577dae578b-d96f390f9db606713dd525ca92e3db1a5af50b358b437d0255fbbf27cbe391ce.zlib",
+      "kind": "xor",
+      "compressed_bytes": 12333,
+      "expanded_bytes": 32768,
+      "compressed_sha256": "853c7d741da7318f0b9fd43cbe73cc145127ec089e261f42f1e32c013629288d",
+      "output_sha256": "d96f390f9db606713dd525ca92e3db1a5af50b358b437d0255fbbf27cbe391ce"
+    },
+    {
+      "file": "recovery/patches/7d5000c8586685ac4863425ad1b3e88a7fdf84448cab9c8da08f7e177b0280a3-0ea0b23afa8c418df80c077159756df51270c0ab0bbee5cc59a38b66f18f5812.zlib",
+      "kind": "xor",
+      "compressed_bytes": 3280609,
+      "expanded_bytes": 5619712,
+      "compressed_sha256": "2518cbf662121024e5ce4edd0dd3065de48bfeeeaba950acb51ec19c9b8520e8",
+      "output_sha256": "0ea0b23afa8c418df80c077159756df51270c0ab0bbee5cc59a38b66f18f5812"
+    },
+    {
+      "file": "recovery/patches/7d5000c8586685ac4863425ad1b3e88a7fdf84448cab9c8da08f7e177b0280a3-82a34e1c39afe113e72ae1de0e015c31d2bb792b79cdd8a13ab51223f1d5ea49.zlib",
+      "kind": "xor",
+      "compressed_bytes": 3280610,
+      "expanded_bytes": 5619712,
+      "compressed_sha256": "c1632ca4ef3a1bdfdd41041a6d4740848f7698d31bbafdbdd2bc21850ee0f920",
+      "output_sha256": "82a34e1c39afe113e72ae1de0e015c31d2bb792b79cdd8a13ab51223f1d5ea49"
+    },
+    {
+      "file": "recovery/patches/82f8aa6ad2b5077898773d4a5814819eaf0e872ffd95894e06fedab6ee92cf99-627053c1782845a8793df1a31033d81390b6e325d93c978909a5a7e7fdaeaa14.zlib",
+      "kind": "xor",
+      "compressed_bytes": 1892,
+      "expanded_bytes": 183296,
+      "compressed_sha256": "6af0b9525a3ed0f33c25a724a63c01384fdd944956c4f2ef51b26be765425677",
+      "output_sha256": "627053c1782845a8793df1a31033d81390b6e325d93c978909a5a7e7fdaeaa14"
+    },
+    {
+      "file": "recovery/patches/84ea2181d16c1d971d7c719603bab2f003ad611305ba9029eddd6bbd1aea275d-5256b3e5452da0b1919009f1c749d38215a9d35f64e0cfb7d1525a1623f8ef19.zlib",
+      "kind": "xor",
+      "compressed_bytes": 134700,
+      "expanded_bytes": 211456,
+      "compressed_sha256": "410a93d0ca2e2a524d1f63ee000dc399383602927db2374256ccfa1b5a42a201",
+      "output_sha256": "5256b3e5452da0b1919009f1c749d38215a9d35f64e0cfb7d1525a1623f8ef19"
+    },
+    {
+      "file": "recovery/patches/84ea2181d16c1d971d7c719603bab2f003ad611305ba9029eddd6bbd1aea275d-936aecd6a79621a65f59d520d0be4b3326e9f111e86de9f51956963adf3b8f37.zlib",
+      "kind": "xor",
+      "compressed_bytes": 821,
+      "expanded_bytes": 132608,
+      "compressed_sha256": "53c82696f3090b0af826af89bea6e90acc65d8d794f107c6755f275942f14fb5",
+      "output_sha256": "936aecd6a79621a65f59d520d0be4b3326e9f111e86de9f51956963adf3b8f37"
+    },
+    {
+      "file": "recovery/patches/8b1ed1314e4c6623824dd6b9c15a0f7f996f4d243bf0b305421251be40850907-64b5923e08f101d396dfccc76d85c712778dba5383b7f8fde314a99ca86cb2a6.zlib",
+      "kind": "xor",
+      "compressed_bytes": 714,
+      "expanded_bytes": 102400,
+      "compressed_sha256": "d8f70e23e89e3f14490fe2f9c743ff3a2ec06bad6f364b08b997e8728094ca56",
+      "output_sha256": "64b5923e08f101d396dfccc76d85c712778dba5383b7f8fde314a99ca86cb2a6"
+    },
+    {
+      "file": "recovery/patches/8fb81d2fe745a267101cd8dbf68a851c26938cb750b850f0b22d423d53546ae3-0a4bed80183a0442b91922ad916d48a1ccadcd3b3e775811d8fad31efbb848d5.zlib",
+      "kind": "xor",
+      "compressed_bytes": 836758,
+      "expanded_bytes": 1605632,
+      "compressed_sha256": "9589f23ade038e4af05d9fe0772bae693e367aceb2bdcfb14659aff5437d1a03",
+      "output_sha256": "0a4bed80183a0442b91922ad916d48a1ccadcd3b3e775811d8fad31efbb848d5"
+    },
+    {
+      "file": "recovery/patches/8fb81d2fe745a267101cd8dbf68a851c26938cb750b850f0b22d423d53546ae3-1377185017002929705d85e579226f17720d7aba08b520e616286438b572c224.zlib",
+      "kind": "xor",
+      "compressed_bytes": 836758,
+      "expanded_bytes": 1605632,
+      "compressed_sha256": "9421006f7dda80f82c162b0bb60ef64b79b150bf2d385be4b527f8fa137177a4",
+      "output_sha256": "1377185017002929705d85e579226f17720d7aba08b520e616286438b572c224"
+    },
+    {
+      "file": "recovery/patches/a4272cb6951c445ea1e6e9d307a76df90bee971ba9e5d5cb7a0aeb29200d26af-960f1a040849d684ad9be6929f20c09261381385a5fb9da29040add81cd0450d.zlib",
+      "kind": "xor",
+      "compressed_bytes": 838776,
+      "expanded_bytes": 1601536,
+      "compressed_sha256": "102daa4e44204f65c4cabf85f4ea384da537e412fb1b28d449f6a561128036e9",
+      "output_sha256": "960f1a040849d684ad9be6929f20c09261381385a5fb9da29040add81cd0450d"
+    },
+    {
+      "file": "recovery/patches/a4272cb6951c445ea1e6e9d307a76df90bee971ba9e5d5cb7a0aeb29200d26af-b91a5a3810c43a1c17dc5907189fd4d906ee1ddb0edc451f42f52bcd31b2ab14.zlib",
+      "kind": "xor",
+      "compressed_bytes": 838777,
+      "expanded_bytes": 1601536,
+      "compressed_sha256": "b14dd09259067fa2837475b68ead5d507bf1a5b16a030c8e005d6560a357b53a",
+      "output_sha256": "b91a5a3810c43a1c17dc5907189fd4d906ee1ddb0edc451f42f52bcd31b2ab14"
+    },
+    {
+      "file": "recovery/patches/asset-282f238dbeaf0f042c65895fcce6280e15b41a7bbec280a70fdb70314ea67e67.zlib",
+      "kind": "full",
+      "compressed_bytes": 4442,
+      "expanded_bytes": 14439,
+      "compressed_sha256": "8ef57028e3d4e663f372d4f16b23392ffa361281ff44bd0f1bada8956801eab5",
+      "output_sha256": "282f238dbeaf0f042c65895fcce6280e15b41a7bbec280a70fdb70314ea67e67"
+    },
+    {
+      "file": "recovery/patches/asset-2bdc7263162c35182495bd59feab49121d0116109e404fc7b606652460972f04.zlib",
+      "kind": "full",
+      "compressed_bytes": 776,
+      "expanded_bytes": 1291,
+      "compressed_sha256": "4c9ace00916b88cb2968fb25e695709a68039e2374633b1180517c332c7d84e2",
+      "output_sha256": "2bdc7263162c35182495bd59feab49121d0116109e404fc7b606652460972f04"
+    },
+    {
+      "file": "recovery/patches/asset-4093a825fdb1ea3712a4cda620783ed9c124df7f263e747c8e1066fbf788c702.zlib",
+      "kind": "full",
+      "compressed_bytes": 293238,
+      "expanded_bytes": 33562624,
+      "compressed_sha256": "34d36cc7cb484a64f6ecef945c50cca39aaf56d4a0ae4dcdec86db8cee44abec",
+      "output_sha256": "4093a825fdb1ea3712a4cda620783ed9c124df7f263e747c8e1066fbf788c702"
+    },
+    {
+      "file": "recovery/patches/asset-44a0ba52562b84cee8bf0e8b96342ca72a30b050c98b2ef3152869d232bdb0f4.zlib",
+      "kind": "full",
+      "compressed_bytes": 43,
+      "expanded_bytes": 35,
+      "compressed_sha256": "7d461e6efdebf74edc39a9240627fa3e287be89657dd26943ec576cbeee34be6",
+      "output_sha256": "44a0ba52562b84cee8bf0e8b96342ca72a30b050c98b2ef3152869d232bdb0f4"
+    },
+    {
+      "file": "recovery/patches/asset-602675eb5b79c1aab3fbd408bcde7caa5574e3f3685e77f0f5178df8ee1d65db.zlib",
+      "kind": "full",
+      "compressed_bytes": 62,
+      "expanded_bytes": 56,
+      "compressed_sha256": "a8232b06eca75ad5180093c1cda5aec713ca449035d32dac96457702288d726d",
+      "output_sha256": "602675eb5b79c1aab3fbd408bcde7caa5574e3f3685e77f0f5178df8ee1d65db"
+    },
+    {
+      "file": "recovery/patches/asset-8030abd6a21df66512a7a889a9c5173e9c87992ef73c399631adc88fb2872df4.zlib",
+      "kind": "full",
+      "compressed_bytes": 520665,
+      "expanded_bytes": 268435456,
+      "compressed_sha256": "d14bd423be9a4646f97f1ad45dc28b1892e6f8192257ae335d1dec34fd7a3eba",
+      "output_sha256": "8030abd6a21df66512a7a889a9c5173e9c87992ef73c399631adc88fb2872df4"
+    },
+    {
+      "file": "recovery/patches/asset-9e3a65c0ae723053a7d70e05f437077446a1045b40e8ca30eb877a3f693483fc.zlib",
+      "kind": "full",
+      "compressed_bytes": 4442,
+      "expanded_bytes": 14439,
+      "compressed_sha256": "09cd7c3b074d0e81fe463eab6ab93dfc6f9bcb80307c84508d5cf8ca511a3181",
+      "output_sha256": "9e3a65c0ae723053a7d70e05f437077446a1045b40e8ca30eb877a3f693483fc"
+    },
+    {
+      "file": "recovery/patches/asset-cc6eb7b1b06dc6b48189da2a177bcac790992507feb407ccc517f9b4294663f0.zlib",
+      "kind": "full",
+      "compressed_bytes": 30826,
+      "expanded_bytes": 33321,
+      "compressed_sha256": "c754af8f320b2ef3c876449c02f029608dc73267aed1aaf432167f5e23a37711",
+      "output_sha256": "cc6eb7b1b06dc6b48189da2a177bcac790992507feb407ccc517f9b4294663f0"
+    },
+    {
+      "file": "recovery/patches/asset-f06cfe0ecb493bcd1dfd0afb47dfdd4609800e2579582ea9fda57b922cf94dfe.zlib",
+      "kind": "full",
+      "compressed_bytes": 65,
+      "expanded_bytes": 59,
+      "compressed_sha256": "4e662f80738f3ccc94fb980562b8c1800ee4878985ce6422151ea8feb93d05c9",
+      "output_sha256": "f06cfe0ecb493bcd1dfd0afb47dfdd4609800e2579582ea9fda57b922cf94dfe"
+    },
+    {
+      "file": "recovery/patches/b3357aa4b3fb0f1dc2a9acd5787d3be7a36d8494ac52b8d385699c376a76af90-1ec4c588b58400c6b61c8fa829420e01307c5f4001ad48b94a110df876c9dfbf.zlib",
+      "kind": "xor",
+      "compressed_bytes": 9682,
+      "expanded_bytes": 20480,
+      "compressed_sha256": "e9c00de4d844692a0dc011544e76a6ef6a33c460b327c2e18c58d90c52f898db",
+      "output_sha256": "1ec4c588b58400c6b61c8fa829420e01307c5f4001ad48b94a110df876c9dfbf"
+    },
+    {
+      "file": "recovery/patches/b3357aa4b3fb0f1dc2a9acd5787d3be7a36d8494ac52b8d385699c376a76af90-5ca7765a50eed70355d9e5891f643e14f508a41d0cf35840751040515c7e0d27.zlib",
+      "kind": "xor",
+      "compressed_bytes": 9989,
+      "expanded_bytes": 20480,
+      "compressed_sha256": "777251ff9fd7d93aadfb60f1184f570c73e98f2b2e30c678a33d11793d2f5915",
+      "output_sha256": "5ca7765a50eed70355d9e5891f643e14f508a41d0cf35840751040515c7e0d27"
+    },
+    {
+      "file": "recovery/patches/b3357aa4b3fb0f1dc2a9acd5787d3be7a36d8494ac52b8d385699c376a76af90-7db5ae645f64490b433a4ac1a4f73ca95da35decf1f5579a747e0bbbed56b71a.zlib",
+      "kind": "xor",
+      "compressed_bytes": 9979,
+      "expanded_bytes": 20480,
+      "compressed_sha256": "d0f1d20eb732a34c3eb26d0886de751b56bcee078b7ca4e5013111d67d5fb999",
+      "output_sha256": "7db5ae645f64490b433a4ac1a4f73ca95da35decf1f5579a747e0bbbed56b71a"
+    },
+    {
+      "file": "recovery/patches/b3357aa4b3fb0f1dc2a9acd5787d3be7a36d8494ac52b8d385699c376a76af90-7dcb1068fd1ebe8ecd2552a89363d8a7a0cd0a1f493c5113a7b77cabfc630ee7.zlib",
+      "kind": "xor",
+      "compressed_bytes": 9690,
+      "expanded_bytes": 20480,
+      "compressed_sha256": "9ed7482377a6b277924ef17c5d148164cb34a8aa0ab55b75a0b5c0423099236e",
+      "output_sha256": "7dcb1068fd1ebe8ecd2552a89363d8a7a0cd0a1f493c5113a7b77cabfc630ee7"
+    },
+    {
+      "file": "recovery/patches/b3357aa4b3fb0f1dc2a9acd5787d3be7a36d8494ac52b8d385699c376a76af90-aea0af4498c9b074235ca35eead5a30fa5cc521635306dec6b12adad6135f6b3.zlib",
+      "kind": "xor",
+      "compressed_bytes": 9695,
+      "expanded_bytes": 20480,
+      "compressed_sha256": "b27de14a320f451493ae16fb1da124a5ab8728dbd883baf8d16e810782d8856e",
+      "output_sha256": "aea0af4498c9b074235ca35eead5a30fa5cc521635306dec6b12adad6135f6b3"
+    },
+    {
+      "file": "recovery/patches/b3357aa4b3fb0f1dc2a9acd5787d3be7a36d8494ac52b8d385699c376a76af90-d1fd7e4a88d9a5e0ec7587da858ce7d99765178fcd72c3b2a53b87e90b35bc45.zlib",
+      "kind": "xor",
+      "compressed_bytes": 9695,
+      "expanded_bytes": 20480,
+      "compressed_sha256": "df1fd8125ef14509776c66a22612eff70bbfcba317d10bb5c07f065cd5c406d3",
+      "output_sha256": "d1fd7e4a88d9a5e0ec7587da858ce7d99765178fcd72c3b2a53b87e90b35bc45"
+    },
+    {
+      "file": "recovery/patches/b3357aa4b3fb0f1dc2a9acd5787d3be7a36d8494ac52b8d385699c376a76af90-dcfa3888bd00a64083568d7062b59513ac0e458cfd627e41dea402777ad2f7a2.zlib",
+      "kind": "xor",
+      "compressed_bytes": 9986,
+      "expanded_bytes": 20480,
+      "compressed_sha256": "20e7aab91b5d8b688f198e513dc6bea63593957851971762c4fb26d75dfacdb6",
+      "output_sha256": "dcfa3888bd00a64083568d7062b59513ac0e458cfd627e41dea402777ad2f7a2"
+    },
+    {
+      "file": "recovery/patches/b3357aa4b3fb0f1dc2a9acd5787d3be7a36d8494ac52b8d385699c376a76af90-ea2f808242d515ef8de440e10f78a59aa704d608f8a3ad09d4402f8a106811d4.zlib",
+      "kind": "xor",
+      "compressed_bytes": 9982,
+      "expanded_bytes": 20480,
+      "compressed_sha256": "e97a1dcd6114613d2cd3f62168cd906801cf5f6bbbfca023535614ef8c6b361c",
+      "output_sha256": "ea2f808242d515ef8de440e10f78a59aa704d608f8a3ad09d4402f8a106811d4"
+    },
+    {
+      "file": "recovery/patches/b38159e6dbff5c559a5ed65e87b1f0971a5c6cfff935cfb5c5a02f2fd8e5936f-6f3e0f417334ba16aa794759e3ac406b7207a7370f1e186e9064c70c2f5af582.zlib",
+      "kind": "xor",
+      "compressed_bytes": 9731,
+      "expanded_bytes": 28672,
+      "compressed_sha256": "f63532aed4541838676d681c343cb1c9ddf5741140467447cc578637250760fa",
+      "output_sha256": "6f3e0f417334ba16aa794759e3ac406b7207a7370f1e186e9064c70c2f5af582"
+    },
+    {
+      "file": "recovery/patches/b38159e6dbff5c559a5ed65e87b1f0971a5c6cfff935cfb5c5a02f2fd8e5936f-78b90fbba68fe0b1f43d5cf05cb9cd8be77789582cf4a72e624720c1ad22f676.zlib",
+      "kind": "xor",
+      "compressed_bytes": 9622,
+      "expanded_bytes": 28672,
+      "compressed_sha256": "89795c6b5cc585927ef6af35c451bc3397f55fef47eb891208bcb3272d5672d2",
+      "output_sha256": "78b90fbba68fe0b1f43d5cf05cb9cd8be77789582cf4a72e624720c1ad22f676"
+    },
+    {
+      "file": "recovery/patches/b38159e6dbff5c559a5ed65e87b1f0971a5c6cfff935cfb5c5a02f2fd8e5936f-c605b2296807b025bc625d304fd27c593a883480050dd2e3dda9310638533f10.zlib",
+      "kind": "xor",
+      "compressed_bytes": 9731,
+      "expanded_bytes": 28672,
+      "compressed_sha256": "c7e5acf2acb63fdb498a049a47e2a51eb668d27156298447c2f31cb14e0b2693",
+      "output_sha256": "c605b2296807b025bc625d304fd27c593a883480050dd2e3dda9310638533f10"
+    },
+    {
+      "file": "recovery/patches/b38159e6dbff5c559a5ed65e87b1f0971a5c6cfff935cfb5c5a02f2fd8e5936f-e665483d4c23bec64afb00b32dae9fcab6c710b3b929f7722a3732057f30d50d.zlib",
+      "kind": "xor",
+      "compressed_bytes": 9640,
+      "expanded_bytes": 28672,
+      "compressed_sha256": "0ace640b4de8436f3e6ccc4d8de062dcbe132e070ce1a4c6c66210b077dccd8f",
+      "output_sha256": "e665483d4c23bec64afb00b32dae9fcab6c710b3b929f7722a3732057f30d50d"
+    },
+    {
+      "file": "recovery/patches/bf5db329ce017ea867c6e6ed00ecd5b7c75e185fc5bf82f15cdd5356487e7c81-042c3b065d61a71a7bac0d04372f5d0192624d9bc7dd1d441841b445fe4f8374.zlib",
+      "kind": "xor",
+      "compressed_bytes": 379651,
+      "expanded_bytes": 433152,
+      "compressed_sha256": "9e8e823f4906fd6abea7d768c1dce854afce45fcfe00684bcd2f72e0189a207b",
+      "output_sha256": "042c3b065d61a71a7bac0d04372f5d0192624d9bc7dd1d441841b445fe4f8374"
+    },
+    {
+      "file": "recovery/patches/c5eeb8dbb7969766002fa7230be3fd5d6364cd64269b21507f0b74eb263c0a98-80b5758e24ff5e697c32a32779ac69d3433a80c56a638b88b7ffcb943cd4e7d6.zlib",
+      "kind": "xor",
+      "compressed_bytes": 721,
+      "expanded_bytes": 100352,
+      "compressed_sha256": "d02ee6f067b7423a0e247a71922a84d813bb0ffd88947bdb03647322fd878e44",
+      "output_sha256": "80b5758e24ff5e697c32a32779ac69d3433a80c56a638b88b7ffcb943cd4e7d6"
+    },
+    {
+      "file": "recovery/patches/cdca7dce68943c09b147b63243ed5c499bb27b5d6e46b3ddabec857272bc1306-dee05718f57ba7fc0f098b94df117dd87cd6ce6aebaf9b84f8189ca87d44cda5.zlib",
+      "kind": "xor",
+      "compressed_bytes": 3395,
+      "expanded_bytes": 890368,
+      "compressed_sha256": "8721a0caf7b9db3d36296b910e9661a3dd484de11c1232f72663d3d6b72ce2c2",
+      "output_sha256": "dee05718f57ba7fc0f098b94df117dd87cd6ce6aebaf9b84f8189ca87d44cda5"
+    },
+    {
+      "file": "recovery/patches/d0efcb665532fed28a4560aeb2d598ded3574c9822a79e4ad71d35525a00cc0d-ba8a4b884902c273c290e9118696228aa605263126bc64e19e7241b0f54afbce.zlib",
+      "kind": "xor",
+      "compressed_bytes": 896,
+      "expanded_bytes": 80896,
+      "compressed_sha256": "dc8820cb72b625090abec0fcbcbee72041a7b538acd999e92d9d63fdd6dc66d6",
+      "output_sha256": "ba8a4b884902c273c290e9118696228aa605263126bc64e19e7241b0f54afbce"
+    },
+    {
+      "file": "recovery/patches/d404ee45efc2557182ddd9c1b7244c10fc5ad3080a57cdfbf2c9d3b890f78852-afcf117cf6d341243a01bbc24cb41d801253dde23bf0010e36a5e928e7c5e20b.zlib",
+      "kind": "xor",
+      "compressed_bytes": 714,
+      "expanded_bytes": 76800,
+      "compressed_sha256": "cfd09f565ef6746f4ea30a55b9f9c5bd18361ee156e7b2a75fbb434d1b713b81",
+      "output_sha256": "afcf117cf6d341243a01bbc24cb41d801253dde23bf0010e36a5e928e7c5e20b"
+    },
+    {
+      "file": "recovery/patches/de86396e22cc2f4ae1035316ddf6e8bbeb2aaba804e4f4d0222cbace6e3d70f1-93b3e3e73e6c1b047887837c607f4bb6e30b639289379369ee3d3220607f4652.zlib",
+      "kind": "xor",
+      "compressed_bytes": 21612,
+      "expanded_bytes": 49152,
+      "compressed_sha256": "bcc200c5f4feb6e337d266dd1adbaec06beb40c231b9bad55e7d0330ee2b4f23",
+      "output_sha256": "93b3e3e73e6c1b047887837c607f4bb6e30b639289379369ee3d3220607f4652"
+    },
+    {
+      "file": "recovery/patches/de86396e22cc2f4ae1035316ddf6e8bbeb2aaba804e4f4d0222cbace6e3d70f1-c1b3598cd1c1cf41b3072afec4bf7647e65670b2fe1f126c1404f31efaf9ce99.zlib",
+      "kind": "xor",
+      "compressed_bytes": 21491,
+      "expanded_bytes": 49152,
+      "compressed_sha256": "98123a7e9905f618ae973d47afaa4cefdff3d35ffbae7bd60a672bda0f076a9b",
+      "output_sha256": "c1b3598cd1c1cf41b3072afec4bf7647e65670b2fe1f126c1404f31efaf9ce99"
+    },
+    {
+      "file": "recovery/patches/e461850e92402912f022817ad66d715ed37b1ac6badf915316a761f0bcb2c7d8-cf7345884443eb6e43c42b97c049c9f1b2900af535a576321e342e3e90c4ba03.zlib",
+      "kind": "xor",
+      "compressed_bytes": 1892,
+      "expanded_bytes": 1188352,
+      "compressed_sha256": "9c6e20e39c0c968f89a4e2543d344aabcaff864ea225246bc59b1ba561f7260c",
+      "output_sha256": "cf7345884443eb6e43c42b97c049c9f1b2900af535a576321e342e3e90c4ba03"
+    },
+    {
+      "file": "recovery/patches/fbe0426e51b83dd973ec08aba4e69e99f54b1c44995e0fd42b68a07549d52d7f-9d6b84a5dc235082e02d915c2528647067102ce0b133144af98f2c9140ed2b39.zlib",
+      "kind": "xor",
+      "compressed_bytes": 19832,
+      "expanded_bytes": 648704,
+      "compressed_sha256": "e1ce1edcbd55eb3ac5b4a57b07c489439eff7de8fa084828bf4d43dc03910b5d",
+      "output_sha256": "9d6b84a5dc235082e02d915c2528647067102ce0b133144af98f2c9140ed2b39"
+    }
+  ]
+}

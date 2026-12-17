@@ -1,7 +1,9 @@
-# Archived portable recovery sources
+# Portable recovery engine and assets
 
-This is a **partial source mirror**, not the complete local recovery package. Its manifest is preserved byte for byte for review; its binary assets and bundled tools are absent.
+This folder now contains the complete frozen 58-asset set referenced by `recovery.json`. Use **[../build_iso.py](../build_iso.py)** from the repo root; it prepares pinned tools and supplies portable tool/scratch paths to this engine.
 
-Read [../REPRODUCING.md](../REPRODUCING.md) before running anything. The original `verificar_paquete.py` expects the complete private/local package inventory. `preparar_recuperacion.py` is a one-time historical capture and must not be used as a clean-checkout builder.
+See [../REPRODUCING.md](../REPRODUCING.md) for the exact original ISO and complete commands. `ASSETS.json` inventories compressed sizes/hashes and reconstructed identities. Microsoft components are reconstructed from the original input; the original ISO is not shipped.
 
-Use `python scripts/verify_publication.py` from the repository root to verify this public snapshot.
+The compressed boot resources retain their upstream licenses. Corresponding source downloads, pinned hashes, our modifications and license texts are provided at [../boot-sources](../boot-sources).
+
+`ARCHIVE-README.md` and `../documentacion/REGENERACION.md` describe the older complete local recovery package. Their old tool paths are historical. The old `verificar_paquete.py` expects that package's original inventory; for this repo use `python scripts/verify_publication.py` from its root. Do not run the one-time capture script `preparar_recuperacion.py` against deleted workspaces.

@@ -18,3 +18,5 @@ __pycache__/
 scratch/
 private/
 .private-assets/
+.cache/
+!recovery/patches/*.zlib

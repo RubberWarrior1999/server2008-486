@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-17",
+  "scope": "Portable packaging validation; no new Windows Server ISO or guest installation test",
+  "offline_contract_tests": {
+    "passed": 7,
+    "failed": 0
+  },
+  "clean_checkout": {
+    "status": "pass",
+    "checks": [
+      {
+        "check": "prepare-online",
+        "status": "pass"
+      },
+      {
+        "check": "prepare-offline",
+        "status": "pass"
+      },
+      {
+        "check": "synthetic-wim",
+        "status": "pass"
+      },
+      {
+        "check": "snapshot-verifier",
+        "status": "pass"
+      }
+    ],
+    "files_exported": 745,
+    "initial_dependency_cache_empty": true,
+    "cwd_outside_checkout": true,
+    "author_project_folders_used_by_commands": false,
+    "windows_server_iso_built": false,
+    "original_server_iso_available": false,
+    "guest_boot_or_installation_test": false
+  },
+  "runtime_matches_historical": {
+    "wimlib_runtime_files": [
+      {
+        "file": "libwim-15.dll",
+        "same_bytes": true
+      },
+      {
+        "file": "wimlib-imagex.exe",
+        "same_bytes": true
+      }
+    ],
+    "pycdlib_modules": 16,
+    "pycdlib_modules_match_historical": true
+  },
+  "checked_runtime_source_sha256": {
+    "build_iso.py": "da582911fa002bdeb0f3a70d2a2cb25621d672cc3b739df8efead5909d13d42f",
+    "scripts/build_dependencies.py": "45b24a62468252d95844a418f98a998b01a0d23cd1b85d60dc0623e2817971e6",
+    "scripts/smoke_wim.py": "9d9790a3973624f4a91b228574b81fef8ee232e20d8941f70d3029fa1faee4aa",
+    "recovery/scripts/regenerar_iso.py": "49ef77462021838d2ca972a685697e7f6d1622ef88d5b3e05a213337bc1ef931",
+    "recovery/scripts/recovery_common.py": "9a0ddea4a4a08608e34cd652b44d3516c0d859e249e27372b16e62a3a5fc25f4",
+    "recovery/scripts/wim_reader.py": "6ad228ac7ddf7a86e49d36c2abdd18472a0f5bdf4048b460f3c820789ddcc80c",
+    "recovery/scripts/iso_reproducible.py": "7b13b8a287f6943b6bc497a1397900d58c62be805024a8fea13f5e741bc5b8a1",
+    "dependencies.lock.json": "e8b1cfd2bf540d5581e53d93c470ae474e54a06124a6d49c7bd1ea9131f3ebf6"
+  },
+  "bundled_assets": {
+    "count": 58,
+    "compressed_bytes": 16394793,
+    "frozen_hashes_unchanged": true
+  },
+  "historical_complete_reconstruction_report": "evidencias/recuperacion-verificacion.json",
+  "new_complete_server_original_build_performed": false,
+  "reason": "Exact original Server 2008 ISO unavailable in local/root-Drive searches",
+  "full_installation_validated": false,
+  "manifest_check": {
+    "method": "Canonical JSON equivalence to tested clean-checkout manifest; source-format-only adjustment preserves the original file layout",
+    "sha256": "70acda84b59e728d8539b62f3a33a03b6e1aea622a5fc01b7b34d66bbbec55fb"
+  }
+}

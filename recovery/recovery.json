@@ -57257,8 +57257,8 @@
         "users/administrator/appdata/roaming/microsoft/windows/recent/desktop.ini": "dabc2f24f4a4e90053743166e5c4175dcf2b2d2d",
         "users/administrator/appdata/roaming/microsoft/windows/cookies/index.dat": "15740b197555ba8e162c37a60ba655151e3bebae",
         "users/administrator/appdata/roaming/microsoft/protect/credhist": "01169803a8e967a67821875a2510f4159938fa78",
-        "users/administrator/appdata/roaming/microsoft/protect/s-1-5-21-2344487726-2816714231-1021384528-500/1582da61-761f-4fb4-9dde-cfae28aea2ac": "4b90cc216ee786397b9b7a30fab3426d4c2b80c1",
-        "users/administrator/appdata/roaming/microsoft/protect/s-1-5-21-2344487726-2816714231-1021384528-500/preferred": "f42d6ef469bfe995a1dbf2d69d642d95cac4b2fc",
+        "users/administrator/appdata/roaming/microsoft/protect/__original_media_admin_sid__/1582da61-761f-4fb4-9dde-cfae28aea2ac": "4b90cc216ee786397b9b7a30fab3426d4c2b80c1",
+        "users/administrator/appdata/roaming/microsoft/protect/__original_media_admin_sid__/preferred": "f42d6ef469bfe995a1dbf2d69d642d95cac4b2fc",
         "users/administrator/appdata/roaming/microsoft/internet explorer/quick launch/desktop.ini": "abadd9dbcfe71b5de58ed9fcc19d20249e1a8335",
         "users/administrator/appdata/roaming/microsoft/internet explorer/quick launch/shows desktop.lnk": "75352f16602df95434040c50014718b635a1eebb",
         "users/administrator/appdata/roaming/microsoft/internet explorer/quick launch/window switcher.lnk": "83cb2da2edc4ae151f61ca27b24bbb84d35e5f0b",
@@ -99109,8 +99109,8 @@
         "users/administrator/appdata/roaming/microsoft/windows/recent/desktop.ini": "dabc2f24f4a4e90053743166e5c4175dcf2b2d2d",
         "users/administrator/appdata/roaming/microsoft/windows/cookies/index.dat": "15740b197555ba8e162c37a60ba655151e3bebae",
         "users/administrator/appdata/roaming/microsoft/protect/credhist": "01169803a8e967a67821875a2510f4159938fa78",
-        "users/administrator/appdata/roaming/microsoft/protect/s-1-5-21-2344487726-2816714231-1021384528-500/1582da61-761f-4fb4-9dde-cfae28aea2ac": "4b90cc216ee786397b9b7a30fab3426d4c2b80c1",
-        "users/administrator/appdata/roaming/microsoft/protect/s-1-5-21-2344487726-2816714231-1021384528-500/preferred": "f42d6ef469bfe995a1dbf2d69d642d95cac4b2fc",
+        "users/administrator/appdata/roaming/microsoft/protect/__original_media_admin_sid__/1582da61-761f-4fb4-9dde-cfae28aea2ac": "4b90cc216ee786397b9b7a30fab3426d4c2b80c1",
+        "users/administrator/appdata/roaming/microsoft/protect/__original_media_admin_sid__/preferred": "f42d6ef469bfe995a1dbf2d69d642d95cac4b2fc",
         "users/administrator/appdata/roaming/microsoft/internet explorer/quick launch/desktop.ini": "abadd9dbcfe71b5de58ed9fcc19d20249e1a8335",
         "users/administrator/appdata/roaming/microsoft/internet explorer/quick launch/shows desktop.lnk": "75352f16602df95434040c50014718b635a1eebb",
         "users/administrator/appdata/roaming/microsoft/internet explorer/quick launch/window switcher.lnk": "83cb2da2edc4ae151f61ca27b24bbb84d35e5f0b",
@@ -106628,5 +106628,12 @@
     "sha256": "8030abd6a21df66512a7a889a9c5173e9c87992ef73c399631adc88fb2872df4",
     "bytes": 268435456,
     "compressed_sha256": "d14bd423be9a4646f97f1ad45dc28b1892e6f8192257ae335d1dec34fd7a3eba"
-  }
+  },
+  "resource_path_masks": [
+    {
+      "placeholder": "__original_media_admin_sid__",
+      "identifier_sha256": "848037b0c0f9f1d60beb709eea90dd94c05d54913aa4723e467b63f5d226c500",
+      "scope": "original-media resource-name comparison only; no guest files renamed"
+    }
+  ]
 }
